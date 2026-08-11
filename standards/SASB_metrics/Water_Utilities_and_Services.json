@@ -1,0 +1,412 @@
+[
+  {
+    "Metric": "Total energy consumed",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Gigajoules (GJ)",
+    "Code": "SASB-IF-WU-130a.1.1",
+    "Topic": "Energy Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of energy consumed from grid electricity",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-IF-WU-130a.1.2",
+    "Topic": "Energy Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of energy consumed from renewable sources",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-IF-WU-130a.1.3",
+    "Topic": "Energy Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Water main replacement rate",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-IF-WU-140a.1",
+    "Topic": "Distribution Network Efficiency",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Volume of non-revenue real water losses",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Thousand cubic metres (m³)",
+    "Code": "SASB-IF-WU-140a.2",
+    "Topic": "Distribution Network Efficiency",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of incidents of non-compliance associated with water effluent quality permits, standards, and regulations",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-IF-WU-140b.1",
+    "Topic": "Effluent Quality Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Discussion of strategies to manage effluents of emerging concern",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-IF-WU-140b.2",
+    "Topic": "Effluent Quality Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Average retail water rate for (1) residential customers",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-IF-WU-240a.1.1",
+    "Topic": "Water Affordability & Access",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Average retail water rate for (2) commercial customers",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-IF-WU-240a.1.2",
+    "Topic": "Water Affordability & Access",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Average retail water rate for (3) industrial customers",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-IF-WU-240a.1.3",
+    "Topic": "Water Affordability & Access",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of residential customer water disconnections for non-payment",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-IF-WU-240a.3.1",
+    "Topic": "Water Affordability & Access",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of residential customer water reconnected within 30 days",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-IF-WU-240a.3.2",
+    "Topic": "Water Affordability & Access",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Discussion of impact of external factors on customer affordability of water, including the economic conditions of the service territory",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-IF-WU-240a.4",
+    "Topic": "Water Affordability & Access",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of incidents of non-compliance associated with drinking water quality standards and regulations",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-IF-WU-250a.1",
+    "Topic": "Drinking Water Quality",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Discussion of strategies to manage drinking water contaminants of emerging concern",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-IF-WU-250a.2",
+    "Topic": "Drinking Water Quality",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of water utility revenue from rate structures designed to promote conservation and revenue resilience",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-IF-WU-420a.1",
+    "Topic": "End-Use Efficiency",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Customer water savings from efficiency measures, by market",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Cubic metres (m³)",
+    "Code": "SASB-IF-WU-420a.2",
+    "Topic": "End-Use Efficiency",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total water sourced from regions with High or Extremely High Baseline Water Stress",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Thousand cubic metres (m³)",
+    "Code": "SASB-IF-WU-440a.1.1",
+    "Topic": "Water Supply Resilience",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of water sourced from regions with High or Extremely High Baseline Water Stress purchased from a third party",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-IF-WU-440a.1.2",
+    "Topic": "Water Supply Resilience",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Volume of recycled water delivered to customers",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Thousand cubic metres (m³)",
+    "Code": "SASB-IF-WU-440a.2",
+    "Topic": "Water Supply Resilience",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Discussion of strategies to manage risks associated with the quality and availability of water resources",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-IF-WU-440a.3",
+    "Topic": "Water Supply Resilience",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Wastewater treatment capacity located in 100-year flood zones",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Cubic metres (m³) per day",
+    "Code": "SASB-IF-WU-450a.1",
+    "Topic": "Network Resiliency & Impacts of Climate Change",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of sanitary sewer overflows (SSO)",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-IF-WU-450a.2.1",
+    "Topic": "Network Resiliency & Impacts of Climate Change",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Volume of sanitary sewer overflows (SSO)",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Cubic metres (m³)",
+    "Code": "SASB-IF-WU-450a.2.2",
+    "Topic": "Network Resiliency & Impacts of Climate Change",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of volume recovered",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-IF-WU-450a.2.3",
+    "Topic": "Network Resiliency & Impacts of Climate Change",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of unplanned service disruptions, by duration category",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-IF-WU-450a.3.1",
+    "Topic": "Network Resiliency & Impacts of Climate Change",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Customers affected by unplanned service disruptions, by duration category",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-IF-WU-450a.3.2",
+    "Topic": "Network Resiliency & Impacts of Climate Change",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of efforts to identify and manage risks and opportunities related to the impact of climate change on distribution and wastewater infrastructure",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-IF-WU-450a.4",
+    "Topic": "Network Resiliency & Impacts of Climate Change",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of (1) residential customers served for water services",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-IF-WU-000.A.1",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of (2) commercial customers served for wastewater services",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-IF-WU-000.A.2",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of (3) industrial customers served for wastewater services",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-IF-WU-000.A.3",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total water sourced",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Cubic metres (m³)",
+    "Code": "SASB-IF-WU-000.B",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total water delivered: (1) residential",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Thousand cubic metres (m³)",
+    "Code": "SASB-IF-WU-000.C.1",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total water delivered: (2) commercial",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Thousand cubic metres (m³)",
+    "Code": "SASB-IF-WU-000.C.2",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total water delivered: (3) industrial",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Thousand cubic metres (m³)",
+    "Code": "SASB-IF-WU-000.C.3",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total water delivered: (4) all other customers",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Thousand cubic metres (m³)",
+    "Code": "SASB-IF-WU-000.C.4",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Average volume of wastewater treated per day, by (1) sanitary sewer",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Cubic metres (m³) per day",
+    "Code": "SASB-IF-WU-000.D.1",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Average volume of wastewater treated per day, by (2) stormwater",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Cubic metres (m³) per day",
+    "Code": "SASB-IF-WU-000.D.2",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Average volume of wastewater treated per day, by (3) combined sewer",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Cubic metres (m³) per day",
+    "Code": "SASB-IF-WU-000.D.3",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total length of water mains",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Kilometres (km)",
+    "Code": "SASB-IF-WU-000.E",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total length of sewer mains",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Kilometres (km)",
+    "Code": "SASB-IF-WU-000.F",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

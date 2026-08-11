@@ -1,0 +1,52 @@
+{
+  "company_id": "L000000004",
+  "asx_code": "RIO",
+  "company_name": "RIO TINTO LIMITED",
+  "report_year": "2025",
+  "report_type": "annual",
+  "file_name": "L000000004_RIO_FY2025_annual.pdf",
+  "sasb_industry": "Metals & Mining",
+  "AASB_S2": {
+    "coverage_score": 59.22,
+    "depth_score": 80.38,
+    "quantification_targetability_score": 33.33,
+    "verifiability_internal_accuracy_score": 72.8,
+    "comparability_reporting_consistency_score": 19.07,
+    "AASB_S2_score": 57.65,
+    "item_count": 236
+  },
+  "AASB_S1": {
+    "coverage_score": 52.26,
+    "depth_score": 72.96,
+    "quantification_targetability_score": 8.89,
+    "verifiability_internal_accuracy_score": 69.9,
+    "comparability_reporting_consistency_score": 12.93,
+    "AASB_S1_score": 48.2,
+    "item_count": 155
+  },
+  "SASB": {
+    "coverage_score": 30.15,
+    "depth_score": 77.03,
+    "quantification_targetability_score": 20.69,
+    "verifiability_internal_accuracy_score": 64.59,
+    "comparability_reporting_consistency_score": 40.14,
+    "SASB_score": 47.24,
+    "item_count": 68
+  },
+  "GRI": {
+    "coverage_score": 36.17,
+    "depth_score": 78.53,
+    "quantification_targetability_score": 30.59,
+    "verifiability_internal_accuracy_score": 66.2,
+    "comparability_reporting_consistency_score": 26.58,
+    "GRI_score": 50.07,
+    "item_count": 132
+  },
+  "overall_score": 54.44,
+  "overall_coverage_score": 52.96,
+  "overall_depth_score": 78.75,
+  "overall_quantification_targetability_score": 28.13,
+  "overall_verifiability_internal_accuracy_score": 70.88,
+  "overall_comparability_reporting_consistency_score": 21.0,
+  "has_gri": true
+}

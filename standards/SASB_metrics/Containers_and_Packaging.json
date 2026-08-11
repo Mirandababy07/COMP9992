@@ -1,0 +1,362 @@
+[
+  {
+    "Metric": "Gross global Scope 1 emissions",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t) CO₂-e",
+    "Code": "SASB-RT-CP-110a.1.1",
+    "Topic": "Greenhouse Gas Emissions",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage covered under emissionslimiting regulations",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-RT-CP-110a.1.2",
+    "Topic": "Greenhouse Gas Emissions",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Discussion of long- and short-term strategy or plan to manage Scope 1 emissions, emissions reduction targets and an analysis of performance against those targets",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-RT-CP-110a.2",
+    "Topic": "Greenhouse Gas Emissions",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Air emissions of the following pollutants: (1) NOx (excluding N2O)",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-RT-CP-120a.1.1",
+    "Topic": "Air Quality",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Air emissions of the following pollutants: (2) SOx ",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-RT-CP-120a.1.2",
+    "Topic": "Air Quality",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Air emissions of the following pollutants: (3) volatile organic compounds (VOCs)",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-RT-CP-120a.1.3",
+    "Topic": "Air Quality",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Air emissions of the following pollutants: (4) particulate matter (PM)",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-RT-CP-120a.1.4",
+    "Topic": "Air Quality",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total energy consumed",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Gigajoules (GJ)",
+    "Code": "SASB-RT-CP-130a.1.1",
+    "Topic": "Energy Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of energy consumed from grid electricity",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-RT-CP-130a.1.2",
+    "Topic": "Energy Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of energy consumed from renewable resources",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-RT-CP-130a.1.3",
+    "Topic": "Energy Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total self-generated energy",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Gigajoules (GJ)",
+    "Code": "SASB-RT-CP-130a.1.4",
+    "Topic": "Energy Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total water withdrawn",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Thousand cubic metres (m³)",
+    "Code": "SASB-RT-CP-140a.1.1",
+    "Topic": "Water Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total water consumed",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Thousand cubic metres (m³)",
+    "Code": "SASB-RT-CP-140a.1.2",
+    "Topic": "Water Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of each in regions with High or Extremely High Baseline Water Stress",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-RT-CP-140a.1.3",
+    "Topic": "Water Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of water management risks and discussion of strategies and practices to mitigate those risks",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-RT-CP-140a.2",
+    "Topic": "Water Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of incidents of non-compliance associated with water quality permits, standards and regulations",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-RT-CP-140a.3",
+    "Topic": "Water Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Amount of hazardous waste generated",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-RT-CP-150a.1.1",
+    "Topic": "Waste Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of waste recycled",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-RT-CP-150a.1.2",
+    "Topic": "Waste Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of recalls issued",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-RT-CP-250a.1.1",
+    "Topic": "Product Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total units recalled",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-RT-CP-250a.1.2",
+    "Topic": "Product Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Discussion of process to identify and manage emerging materials and chemicals of concern",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-RT-CP-250a.2",
+    "Topic": "Product Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of raw materials from: (1) recycled content",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%) by weight",
+    "Code": "SASB-RT-CP-410a.1.1",
+    "Topic": "Product Lifecycle Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of raw materials from: (2) renewable resources",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%) by weight",
+    "Code": "SASB-RT-CP-410a.1.2",
+    "Topic": "Product Lifecycle Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of raw materials from: (3) renewable and recycled content",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%) by weight",
+    "Code": "SASB-RT-CP-410a.1.3",
+    "Topic": "Product Lifecycle Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Revenue from products that are reusable, recyclable, or compostable",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "SASB-RT-CP-410a.2",
+    "Topic": "Product Lifecycle Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Discussion of strategies to reduce the environmental impact of packaging throughout its lifecycle",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-RT-CP-410a.3",
+    "Topic": "Product Lifecycle Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total wood fibre procured",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-RT-CP-430a.1.1",
+    "Topic": "Supply Chain Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage wood fibre from certified sources",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-RT-CP-430a.1.2",
+    "Topic": "Supply Chain Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total aluminium purchased",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-RT-CP-430a.2.1",
+    "Topic": "Supply Chain Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage aluminium purchased from certified sources",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-RT-CP-430a.2.2",
+    "Topic": "Supply Chain Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Amount of production, by substrate2",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-RT-CP-000.A",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of production as: (1) paper/wood",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%) by revenue",
+    "Code": "SASB-RT-CP-000.B.1",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of production as: (2) glass,",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%) by revenue",
+    "Code": "SASB-RT-CP-000.B.2",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of production as: (3) metal",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%) by revenue",
+    "Code": "SASB-RT-CP-000.B.3",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of production as: (4) plastic",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%) by revenue",
+    "Code": "SASB-RT-CP-000.B.4",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of employees",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-RT-CP-000.C",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

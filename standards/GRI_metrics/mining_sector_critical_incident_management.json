@@ -1,0 +1,42 @@
+[
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-14.15.1",
+    "Topic": "Critical incident management",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Significant spills19",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count; volume",
+    "Code": "GRI-306-14.15.2",
+    "Topic": "Critical incident management",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Critical incidents (number of critical incidents in the reporting period, describe their impacts, and actions taken to remediate...)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count",
+    "Code": "GRI-14-14.15.3",
+    "Topic": "Critical incident management",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Sites with emergency preparedness and response plans (percentage of mine sites that have emergency preparedness and response plans in place, and list the sites that...)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "%",
+    "Code": "GRI-14-14.15.4",
+    "Topic": "Critical incident management",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

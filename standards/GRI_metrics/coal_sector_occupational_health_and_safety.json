@@ -1,0 +1,112 @@
+[
+  {
+    "Metric": "Management of material topics (management approach)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-12.14.1",
+    "Topic": "Occupational health and safety",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Occupational health and safety management system (management approach)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-403-12.14.2",
+    "Topic": "Occupational health and safety",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Hazard identification, risk assessment, and incident investigation (describe key policies, actions, scope, and outcomes)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-403-12.14.3",
+    "Topic": "Occupational health and safety",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Occupational health services (describe key policies, actions, scope, and outcomes)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-403-12.14.4",
+    "Topic": "Occupational health and safety",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Worker participation, consultation, and communication on occupational health and safety (describe key policies, actions, scope, and outcomes)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-403-12.14.5",
+    "Topic": "Occupational health and safety",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Worker training on occupational health and safety (describe key policies, actions, scope, and outcomes)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-403-12.14.6",
+    "Topic": "Occupational health and safety",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Promotion of worker health (describe key policies, actions, scope, and outcomes)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-403-12.14.7",
+    "Topic": "Occupational health and safety",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Prevention and mitigation of occupational health and safety impacts directly linked by business relationships (impacts)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-403-12.14.8",
+    "Topic": "Occupational health and safety",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Workers covered by an occupational health and safety management system (management approach)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-403-12.14.9",
+    "Topic": "Occupational health and safety",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Work-related injuries (count)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count",
+    "Code": "GRI-403-12.14.10",
+    "Topic": "Occupational health and safety",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Work-related ill health (count)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count",
+    "Code": "GRI-403-12.14.11",
+    "Topic": "Occupational health and safety",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

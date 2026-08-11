@@ -1,0 +1,302 @@
+[
+  {
+    "Metric": "Percentage of (1) gender for (a) executive management",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-FN-AC-330a.1.1",
+    "Topic": "Employee Diversity & Inclusion",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of (1) gender for (b) non-executive management",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-FN-AC-330a.1.2",
+    "Topic": "Employee Diversity & Inclusion",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of (1) gender for  (c) professionals",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-FN-AC-330a.1.3",
+    "Topic": "Employee Diversity & Inclusion",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of (1) gender for (d) all other employees 3",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-FN-AC-330a.1.4",
+    "Topic": "Employee Diversity & Inclusion",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of (2) diversity group representation for (a) executive management",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-FN-AC-330a.1.5",
+    "Topic": "Employee Diversity & Inclusion",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of (2) diversity group representation for (b) non-executive management",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-FN-AC-330a.1.6",
+    "Topic": "Employee Diversity & Inclusion",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of (2) diversity group representation for (c) professionals",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-FN-AC-330a.1.7",
+    "Topic": "Employee Diversity & Inclusion",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of (2) diversity group representation for (d) all other employees 3",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-FN-AC-330a.1.8",
+    "Topic": "Employee Diversity & Inclusion",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Number of licensed \nemployees and identified decision-makers with a record of investment-related investigations, consumer-initiated complaints, private civil litigations, or other regulatory proceedings 3",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Percentage (%)",
+    "Code": "SASB-FN-IB-510b.1.1",
+    "Topic": "Professional Integrity",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": " (2) percentage of licensed employees and identified decision-makers with a record of investment-related investigations, consumer-initiated complaints, private civil litigations, or other regulatory proceedings 3",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Percentage (%)",
+    "Code": "SASB-FN-IB-510b.1.2",
+    "Topic": "Professional Integrity",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "employees and identified decision-makers with a record of investment-related investigations, consumer-initiated complaints, private civil litigations, or other regulatory proceedings 3",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-FN-IB-510b.2",
+    "Topic": "Professional Integrity",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total amount of monetary losses as a\nresult of legal proceedings associated with\nprofessional integrity, including duty of\ncare 4",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "SASB-FN-IB-510b.3",
+    "Topic": "Professional Integrity",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of approach to ensuring professional integrity, including duty of care",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-FN-IB-510b.4",
+    "Topic": "Professional Integrity",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Global Systemically Important Bank (GSIB) \nscore, by category 5",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Basis points (bps)",
+    "Code": "SASB-FN-IB-550a.1",
+    "Topic": "Systemic Risk Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of approach to integrate results of mandatory and voluntary stress tests into capital adequacy planning, longterm corporate strategy, and other business activities",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-FN-IB-550a.2",
+    "Topic": "Systemic Risk Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of total remuneration that is \nvariable for Material Risk Takers (MRTs) 6",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-FN-IB-550b.1",
+    "Topic": "Employee Incentives & Risk-taking",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of variable remuneration of \nMaterial Risk Takers (MRTs) to which malus or clawback provisions were applied 7",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-FN-IB-550b.2",
+    "Topic": "Employee Incentives & Risk-taking",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Discussion of policies around supervision, \ncontrol, and validation of traders’ pricing of Level 3 assets and liabilities",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-FN-IB-550b.3",
+    "Topic": "Employee Incentives & Risk-taking",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Number  of  (a) underwriting,(b) advisory",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Presentation currency",
+    "Code": "SASB-FN-IB-000.A.1",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Number of  (c) securitisation transactions8",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Presentation currency",
+    "Code": "SASB-FN-IB-000.A.2",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) value of (a) underwriting,(b) advisory",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Presentation currency",
+    "Code": "SASB-FN-IB-000.A.3",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) value of (c) (c) securitisation transactions8",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Presentation currency",
+    "Code": "SASB-FN-IB-000.A.4",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Number of proprietary \ninvestments and loans by sector9",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Presentation currency",
+    "Code": "SASB-FN-IB-000.B.1",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2)value of proprietary \ninvestments and loans by sector9",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Presentation currency",
+    "Code": "SASB-FN-IB-000.B.2",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Number of market making \ntransactions in (a) fixed income, (b) equity, (c) currency, (d) derivatives, and (e) commodity products",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Presentation currency",
+    "Code": "SASB-FN-IB-000.C.1",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": " (2) value of market making \ntransactions in (a) fixed income",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Presentation currency",
+    "Code": "SASB-FN-IB-000.C.2",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": " (2) value of market making \ntransactions in (b) equity,",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Presentation currency",
+    "Code": "SASB-FN-IB-000.C.3",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": " (2) value of market making \ntransactions in  (c) currency.",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Presentation currency",
+    "Code": "SASB-FN-IB-000.C.4",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": " (2) value of market making \ntransactions in (d) derivatives",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Presentation currency",
+    "Code": "SASB-FN-IB-000.C.5",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": " (2) value of market making \ntransactions in (e) commodity products",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Presentation currency",
+    "Code": "SASB-FN-IB-000.C.6",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

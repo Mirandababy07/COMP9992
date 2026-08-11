@@ -1,0 +1,402 @@
+[
+  {
+    "Metric": "Total energy consumed",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Gigajoules (GJ)",
+    "Code": "SASB-FB-RN-130a.1.1",
+    "Topic": "Energy Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of energy from grid electricity",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-FB-RN-130a.1.2",
+    "Topic": "Energy Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage fo energy from renewable resources",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-FB-RN-130a.1.3",
+    "Topic": "Energy Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total water withdrawn",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Thousand cubic metres (m³)",
+    "Code": "SASB-FB-RN-140a.1.1",
+    "Topic": "Water Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total water consumed",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Thousand cubic metres (m³)",
+    "Code": "SASB-FB-RN-140a.1.2",
+    "Topic": "Water Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of total water withdrawn in regions with High or Extremely High Baseline Water Stress",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-FB-RN-140a.1.3",
+    "Topic": "Water Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of total water consumed in regions with High or Extremely High Baseline Water Stress",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-FB-RN-140a.1.4",
+    "Topic": "Water Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total amount of waste",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-FB-RN-150a.1.1",
+    "Topic": "Food & Packaging Waste Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of food waste",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-FB-RN-150a.1.2",
+    "Topic": "Food & Packaging Waste Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of waste diverted",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-FB-RN-150a.1.3",
+    "Topic": "Food & Packaging Waste Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total weight of packaging",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-FB-RN-150a.2.1",
+    "Topic": "Food & Packaging Waste Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of packaging made from recycled or renewable materials",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-FB-RN-150a.2.2",
+    "Topic": "Food & Packaging Waste Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of packaging that is recyclable, reusable, or compostable",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-FB-RN-150a.2.3",
+    "Topic": "Food & Packaging Waste Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of restaurants inspected by a food safety oversight body",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-FB-RN-250a.1.1",
+    "Topic": "Food Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of restaruants receiving critical violations",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-FB-RN-250a.1.2",
+    "Topic": "Food Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of recalls issued",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-FB-RN-250a.2.1",
+    "Topic": "Food Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total amount of food product recalled",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-FB-RN-250a.2.2",
+    "Topic": "Food Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of confirmed foodborne disease outbreaks",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-FB-RN-250a.3.1",
+    "Topic": "Food Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of confirmed foodborne disease outbreaks resulting in public health authority investigation",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-FB-RN-250a.3.2",
+    "Topic": "Food Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of meal options consistent with dietary guidelines",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-FB-RN-260a.1.1",
+    "Topic": "Nutritional Content",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Revenue from meal options",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "SASB-FB-RN-260a.1.2",
+    "Topic": "Nutritional Content",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of children's meal options consistent with dietary guidelines for children",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-FB-RN-260a.2.1",
+    "Topic": "Nutritional Content",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Revenue from children's meal options",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "SASB-FB-RN-260a.2.2",
+    "Topic": "Nutritional Content",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of advertising impressions made on children",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-FB-RN-260a.3.1",
+    "Topic": "Nutritional Content",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage made on children promoting products that meet dietary guidelines for children",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-FB-RN-260a.3.2",
+    "Topic": "Nutritional Content",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Voluntary turnover rate for restaurant employees",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-FB-RN-310a.1.1",
+    "Topic": "Labour Practices",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Involuntary turnover rate for restaurant employees",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-FB-RN-310a.1.2",
+    "Topic": "Labour Practices",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Average hourly wage, by region",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "SASB-FB-RN-310a.2.1",
+    "Topic": "Labour Practices",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of restaurant employees earning minimum wage, by region",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-FB-RN-310a.2.2",
+    "Topic": "Labour Practices",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total amount of monetary losses as a result of legal proceedings associated with (1) labour law violations",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "SASB-FB-RN-310a.3.1",
+    "Topic": "Labour Practices",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total amount of monetary losses as a result of legal proceedings associated with (2) employment discrimination",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "SASB-FB-RN-310a.3.2",
+    "Topic": "Labour Practices",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of food purchased that (1) meets environmental and social sourcing standards",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%) by cost",
+    "Code": "SASB-FB-RN-430a.1.1",
+    "Topic": "Supply Chain Management & Food Sourcing",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of food purchased that (2) is certified to third-party environmental or social standards",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%) by cost",
+    "Code": "SASB-FB-RN-430a.1.2",
+    "Topic": "Supply Chain Management & Food Sourcing",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of (1) eggs that originated from a cage-free environment",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%) by number",
+    "Code": "SASB-FB-RN-430a.2.1",
+    "Topic": "Supply Chain Management & Food Sourcing",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of (2) pork that was produced without the use of gestation crates",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%) by weight",
+    "Code": "SASB-FB-RN-430a.2.2",
+    "Topic": "Supply Chain Management & Food Sourcing",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Discussion of strategy to manage environmental and social risks within the supply chain, including animal welfare",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-FB-RN-430a.3",
+    "Topic": "Supply Chain Management & Food Sourcing",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of (1) entity-owned restaurants",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-FB-RN-000.A.1",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of (2) franchise restaurants",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-FB-RN-000.A.2",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of employees at (1) entity-owned locations",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-FB-RN-000.B.1",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of employees at (2) franchise locations",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-FB-RN-000.B.2",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

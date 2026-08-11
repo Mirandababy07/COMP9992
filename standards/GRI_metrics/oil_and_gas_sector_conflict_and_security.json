@@ -1,0 +1,22 @@
+[
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-11.18.1",
+    "Topic": "Conflict and security",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Security personnel trained in human rights policies or procedures (number/percentage trained)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-410-11.18.2",
+    "Topic": "Conflict and security",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

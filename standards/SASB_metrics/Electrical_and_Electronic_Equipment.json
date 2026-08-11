@@ -1,0 +1,202 @@
+[
+  {
+    "Metric": "Total energy consumed",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Gigajoules (GJ)",
+    "Code": "SASB-RT-EE-130a.1.1",
+    "Topic": "Energy Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of energy consumed from grid electricity",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-RT-EE-130a.1.2",
+    "Topic": "Energy Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of energy consumed from renewable resources",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-RT-EE-130a.1.3",
+    "Topic": "Energy Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Amount of hazardous waste generated",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-RT-EE-150a.1.1",
+    "Topic": "Hazardous Waste Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of waste recycled",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-RT-EE-150a.1.2",
+    "Topic": "Hazardous Waste Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number and aggregate quantity of reportable spills",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-RT-EE-150a.2.1",
+    "Topic": "Hazardous Waste Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Quantity of reportable spills recovered",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Kilogrammes (kg)",
+    "Code": "SASB-RT-EE-150a.2.2",
+    "Topic": "Hazardous Waste Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of recalls issued",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-RT-EE-250a.1.1",
+    "Topic": "Product Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total units recalled",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-RT-EE-250a.1.2",
+    "Topic": "Product Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total amount of monetary losses as a result of legal proceedings associated with product safety",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "SASB-RT-EE-250a.2",
+    "Topic": "Product Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of products by revenue that contain IEC 62474 declarable substances",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%) by revenue",
+    "Code": "SASB-RT-EE-410a.1",
+    "Topic": "Product Lifecycle Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of eligible products, by revenue, certified to an energy efficiency certification",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%) by revenue",
+    "Code": "SASB-RT-EE-410a.2",
+    "Topic": "Product Lifecycle Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Revenue from renewable energy-related and energy efficiency-related products",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "SASB-RT-EE-410a.3",
+    "Topic": "Product Lifecycle Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of the management of risks associated with the use of critical materials",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-RT-EE-440a.1",
+    "Topic": "Materials Sourcing",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of policies and practices for prevention of: (1) corruption and bribery",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-RT-EE-510a.1.1",
+    "Topic": "Business Ethics",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of policies and practices for prevention of: (2) anti-competitive behaviour",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-RT-EE-510a.1.2",
+    "Topic": "Business Ethics",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total amount of monetary losses as a result of legal proceedings associated with bribery or corruption",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "SASB-RT-EE-510a.2",
+    "Topic": "Business Ethics",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total amount of monetary losses as a result of legal proceedings associated with anti-competitive behaviour regulations",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "SASB-RT-EE-510a.3",
+    "Topic": "Business Ethics",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of units produced by product category",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-RT-EE-000.A",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of employees",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-RT-EE-000.B",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

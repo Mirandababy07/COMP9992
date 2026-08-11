@@ -1,0 +1,52 @@
+{
+  "company_id": "L000000045",
+  "asx_code": "WTC",
+  "company_name": "WISETECH GLOBAL LIMITED",
+  "report_year": "2025",
+  "report_type": "annual",
+  "file_name": "L000000045_WTC_FY2025_annual.pdf",
+  "sasb_industry": "Software & IT Services",
+  "AASB_S2": {
+    "coverage_score": 35.0,
+    "depth_score": 64.08,
+    "quantification_targetability_score": 42.0,
+    "verifiability_internal_accuracy_score": 59.26,
+    "comparability_reporting_consistency_score": 13.73,
+    "AASB_S2_score": 46.16,
+    "item_count": 236
+  },
+  "AASB_S1": {
+    "coverage_score": 38.23,
+    "depth_score": 65.87,
+    "quantification_targetability_score": 40.0,
+    "verifiability_internal_accuracy_score": 58.35,
+    "comparability_reporting_consistency_score": 8.26,
+    "AASB_S1_score": 46.14,
+    "item_count": 155
+  },
+  "SASB": {
+    "coverage_score": 17.36,
+    "depth_score": 81.82,
+    "quantification_targetability_score": 53.33,
+    "verifiability_internal_accuracy_score": 60.45,
+    "comparability_reporting_consistency_score": 62.27,
+    "SASB_score": 52.71,
+    "item_count": 36
+  },
+  "GRI": {
+    "coverage_score": 0.0,
+    "depth_score": 0.0,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 0.0,
+    "comparability_reporting_consistency_score": 0.0,
+    "GRI_score": 0.0,
+    "item_count": 0
+  },
+  "overall_score": 47.14,
+  "overall_coverage_score": 33.0,
+  "overall_depth_score": 67.1,
+  "overall_quantification_targetability_score": 43.3,
+  "overall_verifiability_internal_accuracy_score": 59.26,
+  "overall_comparability_reporting_consistency_score": 19.92,
+  "has_gri": false
+}

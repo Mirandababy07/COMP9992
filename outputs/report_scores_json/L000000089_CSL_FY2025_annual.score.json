@@ -1,0 +1,52 @@
+{
+  "company_id": "L000000089",
+  "asx_code": "CSL",
+  "company_name": "CSL LIMITED",
+  "report_year": "2025",
+  "report_type": "annual",
+  "file_name": "L000000089_CSL_FY2025_annual.pdf",
+  "sasb_industry": "Biotechnology & Pharmaceuticals",
+  "AASB_S2": {
+    "coverage_score": 39.0,
+    "depth_score": 69.91,
+    "quantification_targetability_score": 15.71,
+    "verifiability_internal_accuracy_score": 65.66,
+    "comparability_reporting_consistency_score": 11.98,
+    "AASB_S2_score": 44.49,
+    "item_count": 236
+  },
+  "AASB_S1": {
+    "coverage_score": 46.13,
+    "depth_score": 69.2,
+    "quantification_targetability_score": 16.67,
+    "verifiability_internal_accuracy_score": 67.39,
+    "comparability_reporting_consistency_score": 8.7,
+    "AASB_S1_score": 46.42,
+    "item_count": 155
+  },
+  "SASB": {
+    "coverage_score": 18.92,
+    "depth_score": 46.15,
+    "quantification_targetability_score": 11.43,
+    "verifiability_internal_accuracy_score": 66.92,
+    "comparability_reporting_consistency_score": 18.08,
+    "SASB_score": 34.78,
+    "item_count": 37
+  },
+  "GRI": {
+    "coverage_score": 0.0,
+    "depth_score": 0.0,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 0.0,
+    "comparability_reporting_consistency_score": 0.0,
+    "GRI_score": 0.0,
+    "item_count": 0
+  },
+  "overall_score": 43.42,
+  "overall_coverage_score": 37.42,
+  "overall_depth_score": 66.21,
+  "overall_quantification_targetability_score": 15.26,
+  "overall_verifiability_internal_accuracy_score": 66.19,
+  "overall_comparability_reporting_consistency_score": 12.24,
+  "has_gri": false
+}

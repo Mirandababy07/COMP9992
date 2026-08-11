@@ -1,0 +1,52 @@
+{
+  "company_id": "L000000091",
+  "asx_code": "MSB",
+  "company_name": "MESOBLAST LIMITED",
+  "report_year": "2024",
+  "report_type": "annual",
+  "file_name": "L000000091_MSB_FY2024_annual.pdf",
+  "sasb_industry": "Biotechnology & Pharmaceuticals",
+  "AASB_S2": {
+    "coverage_score": 6.48,
+    "depth_score": 37.5,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 53.21,
+    "comparability_reporting_consistency_score": 1.79,
+    "AASB_S2_score": 22.6,
+    "item_count": 236
+  },
+  "AASB_S1": {
+    "coverage_score": 22.08,
+    "depth_score": 49.24,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 56.82,
+    "comparability_reporting_consistency_score": 1.52,
+    "AASB_S1_score": 29.72,
+    "item_count": 155
+  },
+  "SASB": {
+    "coverage_score": 10.0,
+    "depth_score": 57.14,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 55.0,
+    "comparability_reporting_consistency_score": 0.0,
+    "SASB_score": 27.68,
+    "item_count": 37
+  },
+  "GRI": {
+    "coverage_score": 0.0,
+    "depth_score": 0.0,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 0.0,
+    "comparability_reporting_consistency_score": 0.0,
+    "GRI_score": 0.0,
+    "item_count": 0
+  },
+  "overall_score": 24.79,
+  "overall_coverage_score": 10.13,
+  "overall_depth_score": 42.79,
+  "overall_quantification_targetability_score": 0.0,
+  "overall_verifiability_internal_accuracy_score": 54.2,
+  "overall_comparability_reporting_consistency_score": 1.46,
+  "has_gri": false
+}

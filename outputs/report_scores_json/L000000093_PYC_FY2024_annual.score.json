@@ -1,0 +1,52 @@
+{
+  "company_id": "L000000093",
+  "asx_code": "PYC",
+  "company_name": "PYC THERAPEUTICS LIMITED",
+  "report_year": "2024",
+  "report_type": "annual",
+  "file_name": "L000000093_PYC_FY2024_annual.pdf",
+  "sasb_industry": "Biotechnology & Pharmaceuticals",
+  "AASB_S2": {
+    "coverage_score": 1.63,
+    "depth_score": 21.43,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 50.0,
+    "comparability_reporting_consistency_score": 0.0,
+    "AASB_S2_score": 17.19,
+    "item_count": 236
+  },
+  "AASB_S1": {
+    "coverage_score": 12.41,
+    "depth_score": 29.17,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 50.56,
+    "comparability_reporting_consistency_score": 0.0,
+    "AASB_S1_score": 21.58,
+    "item_count": 155
+  },
+  "SASB": {
+    "coverage_score": 14.29,
+    "depth_score": 40.0,
+    "quantification_targetability_score": 26.67,
+    "verifiability_internal_accuracy_score": 50.0,
+    "comparability_reporting_consistency_score": 34.0,
+    "SASB_score": 32.8,
+    "item_count": 37
+  },
+  "GRI": {
+    "coverage_score": 0.0,
+    "depth_score": 0.0,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 0.0,
+    "comparability_reporting_consistency_score": 0.0,
+    "GRI_score": 0.0,
+    "item_count": 0
+  },
+  "overall_score": 20.41,
+  "overall_coverage_score": 5.68,
+  "overall_depth_score": 25.76,
+  "overall_quantification_targetability_score": 4.0,
+  "overall_verifiability_internal_accuracy_score": 50.11,
+  "overall_comparability_reporting_consistency_score": 5.1,
+  "has_gri": false
+}

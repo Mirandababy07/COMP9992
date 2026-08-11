@@ -1,0 +1,252 @@
+[
+  {
+    "Metric": "Material sustainability-related risks explained",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-RPT-01",
+    "Topic": "Reporting Basis and General Requirements",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Material sustainability-related opportunities explained",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-RPT-02",
+    "Topic": "Reporting Basis and General Requirements",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Reporting entity for sustainability-related disclosures is the same as for the related financial statements disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-RPT-03",
+    "Topic": "Reporting Basis and General Requirements",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Financial statements to which the sustainability-related disclosures relate identified",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-RPT-04",
+    "Topic": "Reporting Basis and General Requirements",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Connected information across governance, strategy, risk management, metrics and targets disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-RPT-05",
+    "Topic": "Reporting Basis and General Requirements",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Connections between sustainability-related disclosures and related financial statements disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-RPT-06",
+    "Topic": "Reporting Basis and General Requirements",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Consistency of data and assumptions with related financial statements disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-RPT-07",
+    "Topic": "Reporting Basis and General Requirements",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Presentation currency used for disclosed currency-denominated sustainability information disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-RPT-08",
+    "Topic": "Reporting Basis and General Requirements",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Sources of guidance used in preparing sustainability-related disclosures identified",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-RPT-09",
+    "Topic": "Reporting Basis and General Requirements",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Industry standards, SASB disclosure topics or other industry sources applied identified",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-RPT-10",
+    "Topic": "Reporting Basis and General Requirements",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Location of sustainability-related disclosures within general purpose financial reports disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-RPT-11",
+    "Topic": "Reporting Basis and General Requirements",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Cross-reference to another report used for sustainability disclosures disclosed if applicable",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-RPT-12",
+    "Topic": "Reporting Basis and General Requirements",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Sustainability-related disclosures are reported for the same reporting period as the related financial statements",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-RPT-13",
+    "Topic": "Reporting Basis and General Requirements",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Longer or shorter reporting period and reason disclosed if applicable",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-RPT-14",
+    "Topic": "Reporting Basis and General Requirements",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Comparative information for prior period disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-RPT-15",
+    "Topic": "Reporting Basis and General Requirements",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Explicit and unreserved statement of compliance with AASB S1 disclosed if applicable",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-RPT-16",
+    "Topic": "Reporting Basis and General Requirements",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Legal restriction on disclosure explained if applicable",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-RPT-17",
+    "Topic": "Reporting Basis and General Requirements",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Commercial sensitivity exemption used and explained if applicable",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-RPT-18",
+    "Topic": "Reporting Basis and General Requirements",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Significant judgements made in preparing sustainability-related disclosures disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-RPT-19",
+    "Topic": "Reporting Basis and General Requirements",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Amounts subject to significant measurement uncertainty identified",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-RPT-20",
+    "Topic": "Reporting Basis and General Requirements",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Sources of measurement uncertainty disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-RPT-21",
+    "Topic": "Reporting Basis and General Requirements",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Assumptions, approximations and judgements used in measuring uncertain amounts disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-RPT-22",
+    "Topic": "Reporting Basis and General Requirements",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Correction of prior-period errors disclosed if applicable",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-RPT-23",
+    "Topic": "Reporting Basis and General Requirements",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Nature of prior-period error disclosed if applicable",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-RPT-24",
+    "Topic": "Reporting Basis and General Requirements",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Impracticability of restatement explained if applicable",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-RPT-25",
+    "Topic": "Reporting Basis and General Requirements",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

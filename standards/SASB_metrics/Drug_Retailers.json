@@ -1,0 +1,232 @@
+[
+  {
+    "Metric": "(1) Total energy consumed",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Gigajoules (GJ)",
+    "Code": "SASB-HC-DR-130a.1.1",
+    "Topic": "Energy Management in Retail",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) Percentage grid electricity",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-HC-DR-130a.1.2",
+    "Topic": "Energy Management in Retail",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(3) Percentage renewable",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-HC-DR-130a.1.3",
+    "Topic": "Energy Management in Retail",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of policies and practices to secure customers' personal health data records and other personal data",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-HC-DR-230a.1",
+    "Topic": "Data Security & Privacy",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Number of data breaches",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-HC-DR-230a.2.1",
+    "Topic": "Data Security & Privacy",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) Percentage involving (a) personal data only",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-HC-DR-230a.2.2",
+    "Topic": "Data Security & Privacy",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) Percentage involving (b) personal health data",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-HC-DR-230a.2.3",
+    "Topic": "Data Security & Privacy",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(3) Number of customers affected in category (a) personal data only",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-HC-DR-230a.2.4",
+    "Topic": "Data Security & Privacy",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(3) Number of customers affected in category (b) personal health data",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-HC-DR-230a.2.5",
+    "Topic": "Data Security & Privacy",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total amount of monetary losses as a result of legal proceedings associated with data security and privacy",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "SASB-HC-DR-230a.3",
+    "Topic": "Data Security & Privacy",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of efforts to reduce the occurrence of compromised drugs within the supply chain",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-HC-DR-250a.1",
+    "Topic": "Drug Supply Chain Integrity",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Number of drug recalls issued",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-HC-DR-250a.2.1",
+    "Topic": "Drug Supply Chain Integrity",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) Total units recalled",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-HC-DR-250a.2.2",
+    "Topic": "Drug Supply Chain Integrity",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(3) Percentage for private-label products",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-HC-DR-250a.2.3",
+    "Topic": "Drug Supply Chain Integrity",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total amount of monetary losses as a result of legal proceedings associated with controlled substances",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "SASB-HC-DR-260a.2",
+    "Topic": "Management of Controlled Substances",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "First fill adherence rate",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-HC-DR-260b.1",
+    "Topic": "Patient Health Outcomes",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of policies and practices to prevent prescription dispensing errors",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-HC-DR-260b.2",
+    "Topic": "Patient Health Outcomes",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total amount of monetary losses as a result of legal proceedings associated with prescription dispensing errors",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "SASB-HC-DR-260b.3",
+    "Topic": "Patient Health Outcomes",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of pharmacy locations",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-HC-DR-000.A",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total area of retail space",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Square metres (m²)",
+    "Code": "SASB-HC-DR-000.B",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of prescriptions filled",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-HC-DR-000.C.1",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage for controlled substances",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-HC-DR-000.C.2",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of pharmacists",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-HC-DR-000.D",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

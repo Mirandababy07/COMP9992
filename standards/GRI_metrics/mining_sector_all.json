@@ -1,0 +1,1322 @@
+[
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-14.1.1",
+    "Topic": "Climate change",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Transition plan for climate change mitigation",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-102-14.1.2",
+    "Topic": "Climate change",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Climate change adaptation plan (how changes to operations, revenue, or expenditures due to climate change affect or could affect its...)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-102-14.1.3",
+    "Topic": "Climate change",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Just transition",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-102-14.1.4",
+    "Topic": "Climate change",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "GHG emissions reduction targets and progress",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "%; tCO2e (as applicable)",
+    "Code": "GRI-102-14.1.5",
+    "Topic": "Climate change",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Scope 1 GHG emissions (a breakdown of gross Scope 1 GHG emissions by mine site; unit: tCO2e)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "tCO2e",
+    "Code": "GRI-102-14.1.6",
+    "Topic": "Climate change",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Scope 2 GHG emissions (a breakdown of the gross location-based Scope 2 GHG emissions by mine site; unit: tCO2e)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "tCO2e",
+    "Code": "GRI-102-14.1.7",
+    "Topic": "Climate change",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Scope 3 GHG emissions",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "tCO2e",
+    "Code": "GRI-102-14.1.8",
+    "Topic": "Climate change",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "GHG emissions intensity (a breakdown of emissions intensity ratio(s) by mine site)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "intensity ratio",
+    "Code": "GRI-102-14.1.9",
+    "Topic": "Climate change",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "GHG removals in the value chain",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "tCO2e",
+    "Code": "GRI-102-14.1.10",
+    "Topic": "Climate change",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Carbon credits",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "tCO2e",
+    "Code": "GRI-102-14.1.11",
+    "Topic": "Climate change",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Energy policies and commitments",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-103-14.1.12",
+    "Topic": "Climate change",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Energy consumption and self-generation within the organization",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "MWh; GJ (as applicable)",
+    "Code": "GRI-103-14.1.13",
+    "Topic": "Climate change",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Upstream and downstream energy consumption",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "MWh; GJ (as applicable)",
+    "Code": "GRI-103-14.1.14",
+    "Topic": "Climate change",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Energy intensity",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "intensity ratio",
+    "Code": "GRI-103-14.1.15",
+    "Topic": "Climate change",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-14.3.1",
+    "Topic": "Air emissions",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Nitrogen oxides (NO), sulfur oxides (SO), and other significant (significant air emissions9 relevant for the site, in kilograms or multiples)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "kilograms",
+    "Code": "GRI-305-14.3.2",
+    "Topic": "Air emissions",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-14.4.1",
+    "Topic": "Biodiversity",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Policies to halt and reverse biodiversity loss",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-101-14.4.2",
+    "Topic": "Biodiversity",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of biodiversity impacts",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-101-14.4.3",
+    "Topic": "Biodiversity",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Identification of biodiversity impacts",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-101-14.4.4",
+    "Topic": "Biodiversity",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Locations with biodiversity impacts (information on the ecologically sensitive areas for all mine sites)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-101-14.4.5",
+    "Topic": "Biodiversity",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Direct drivers of biodiversity loss (for all mine sites)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-101-14.4.6",
+    "Topic": "Biodiversity",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Changes to the state of biodiversity (changes in the state of biodiversity for all mine sites)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-101-14.4.7",
+    "Topic": "Biodiversity",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Ecosystem services (information on ecosystem services for all mine sites)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-101-14.4.8",
+    "Topic": "Biodiversity",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-14.5.1",
+    "Topic": "Waste",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Waste generation and significant waste-related impacts",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-306-14.5.2",
+    "Topic": "Waste",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of significant waste-related impacts",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-306-14.5.3",
+    "Topic": "Waste",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Waste generated (a breakdown of the total waste generated and the composition of the waste by mine site; unit: metric tons)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "metric tons",
+    "Code": "GRI-306-14.5.4",
+    "Topic": "Waste",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Waste diverted from disposal (a breakdown of the total waste diverted from disposal and the composition of the waste by mine site; unit:...)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "metric tons",
+    "Code": "GRI-306-14.5.5",
+    "Topic": "Waste",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Waste directed to disposal (a breakdown of the total waste directed to disposal and the composition of the waste by mine site; unit: metric...)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "metric tons",
+    "Code": "GRI-306-14.5.6",
+    "Topic": "Waste",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-14.6.1",
+    "Topic": "Tailings",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Tailings disposal methods (the tailings disposal methods used by)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-14-14.6.2",
+    "Topic": "Tailings",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Tailings facilities (and report the name, location, and ownership status, including whether is the operator; unit: metric tons;...)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "metric tons; date; count",
+    "Code": "GRI-14-14.6.3",
+    "Topic": "Tailings",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-14.7.1",
+    "Topic": "Water and effluents",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Interactions with water as a shared resource",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-303-14.7.2",
+    "Topic": "Water and effluents",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of water discharge-related impacts",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-303-14.7.3",
+    "Topic": "Water and effluents",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Water withdrawal (by mine site; unit: cubic meters)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "cubic meters",
+    "Code": "GRI-303-14.7.4",
+    "Topic": "Water and effluents",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Water discharge (by mine site; unit: cubic meters)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "cubic meters",
+    "Code": "GRI-303-14.7.5",
+    "Topic": "Water and effluents",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Water consumption (by mine site; unit: cubic meters)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "cubic meters",
+    "Code": "GRI-303-14.7.6",
+    "Topic": "Water and effluents",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-14.8.1",
+    "Topic": "Closure and rehabilitation",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Minimum notice periods regarding operational changes",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-402-14.8.2",
+    "Topic": "Closure and rehabilitation",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Programs for upgrading employee skills and transition (assistance programs)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-404-14.8.3",
+    "Topic": "Closure and rehabilitation",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Closure and rehabilitation of sites (whether it:; has a closure and rehabilitation plan in place)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-14-14.8.4",
+    "Topic": "Closure and rehabilitation",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Approval and review of closure and rehabilitation plans (whether the plan has been approved by relevant authorities)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-14-14.8.5",
+    "Topic": "Closure and rehabilitation",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Land disturbed and rehabilitated (in hectares:; total land disturbed and not yet rehabilitated)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "hectares",
+    "Code": "GRI-14-14.8.6",
+    "Topic": "Closure and rehabilitation",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Estimated life of mine (estimated life of the mine (LOM).14; unit: years)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "years",
+    "Code": "GRI-14-14.8.7",
+    "Topic": "Closure and rehabilitation",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Financial provisions for closure and rehabilitation (estimated closure cost, coverage of provision, methodology, and financial instruments)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "currency",
+    "Code": "GRI-14-14.8.8",
+    "Topic": "Closure and rehabilitation",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Post-mining transition (non-financial provisions, collaborative efforts, projects, and programs)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-14-14.8.9",
+    "Topic": "Closure and rehabilitation",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-14.9.1",
+    "Topic": "Economic impacts",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Direct economic value generated and distributed (community investments by mine site; unit: currency)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "currency",
+    "Code": "GRI-201-14.9.2",
+    "Topic": "Economic impacts",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Infrastructure investments and services supported (whether a community needs assessment was conducted to determine the need for infrastructure and services, and...)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-203-14.9.3",
+    "Topic": "Economic impacts",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Significant indirect economic impacts (the number, total spend, and description of education and skills programs deployed for workers who are not...)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-203-14.9.4",
+    "Topic": "Economic impacts",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Proportion of spending on local suppliers (percentage of procurement budget spent on local suppliers by mine site; unit: %)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "%",
+    "Code": "GRI-204-14.9.5",
+    "Topic": "Economic impacts",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Local employment (percentage of workers hired from the local community at the mine-site level, broken down by gender, and...)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "%; count",
+    "Code": "GRI-14-14.9.6",
+    "Topic": "Economic impacts",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-14.10.1",
+    "Topic": "Local communities",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Operations with local community engagement, impact (any formal community development agreements made by by mine site; unit: %)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "%",
+    "Code": "GRI-413-14.10.2",
+    "Topic": "Local communities",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Operations with significant actual and potential negative impacts (impacts on the health and safety of local communities)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-413-14.10.3",
+    "Topic": "Local communities",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Grievances from local communities (number and types, resolution rate, and remediation rate by mine site)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count",
+    "Code": "GRI-14-14.10.4",
+    "Topic": "Local communities",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-14.11.1",
+    "Topic": "Rights of Indigenous Peoples",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Incidents of violations involving rights of indigenous peoples (identified incidents of violations involving the rights of Indigenous Peoples; unit: count)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count",
+    "Code": "GRI-411-14.11.2",
+    "Topic": "Rights of Indigenous Peoples",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Operations where Indigenous Peoples may be affected (the locations of operations and proven reserves where Indigenous Peoples are present and are or may be affected...)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-14-14.11.3",
+    "Topic": "Rights of Indigenous Peoples",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Free, prior, and informed consent (whether has been involved in a process of seeking free, prior, and informed consent (FPIC) from Indigenous...)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-14-14.11.4",
+    "Topic": "Rights of Indigenous Peoples",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-14.12.1",
+    "Topic": "Land and resource rights",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Involuntary resettlement (the mine sites where involuntary resettlement is planned, ongoing, or has taken place)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-14-14.12.2",
+    "Topic": "Land and resource rights",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Violations of land and natural resource rights (locations of operations where conflicts or violations of land and resource rights (including customary,...)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count; hectares",
+    "Code": "GRI-14-14.12.3",
+    "Topic": "Land and resource rights",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-14.13.1",
+    "Topic": "Artisanal and small-scale mining",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Mine sites where ASM is present (the mine sites where ASM occurs on or in close proximity to the site)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-14-14.13.2",
+    "Topic": "Artisanal and small-scale mining",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Incidents involving ASM (total number and nature of incidents involving ASM and actions taken to address them.18; unit: count)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count",
+    "Code": "GRI-14-14.13.3",
+    "Topic": "Artisanal and small-scale mining",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-14.14.1",
+    "Topic": "Security practices",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Security personnel trained in human rights policies or (procedures; unit: %)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "%",
+    "Code": "GRI-410-14.14.2",
+    "Topic": "Security practices",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-14.15.1",
+    "Topic": "Critical incident management",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Significant spills19",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count; volume",
+    "Code": "GRI-306-14.15.2",
+    "Topic": "Critical incident management",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Critical incidents (number of critical incidents in the reporting period, describe their impacts, and actions taken to remediate...)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count",
+    "Code": "GRI-14-14.15.3",
+    "Topic": "Critical incident management",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Sites with emergency preparedness and response plans (percentage of mine sites that have emergency preparedness and response plans in place, and list the sites that...)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "%",
+    "Code": "GRI-14-14.15.4",
+    "Topic": "Critical incident management",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-14.16.1",
+    "Topic": "Occupational health and safety",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Occupational health and safety management system",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-403-14.16.2",
+    "Topic": "Occupational health and safety",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Hazard identification, risk assessment, and incident (how ensures the provision of gender-appropriate personal protective equipment for workers)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-403-14.16.3",
+    "Topic": "Occupational health and safety",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Occupational health services",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-403-14.16.4",
+    "Topic": "Occupational health and safety",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Worker participation, consultation, and communication on (how seeks to ensure women’s participation in formal joint management-worker health and safety committees, and...)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-403-14.16.5",
+    "Topic": "Occupational health and safety",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Worker training on occupational health and safety",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-403-14.16.6",
+    "Topic": "Occupational health and safety",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Promotion of worker health",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-403-14.16.7",
+    "Topic": "Occupational health and safety",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Prevention and mitigation of occupational health and safety (impacts directly linked by business relationships)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-403-14.16.8",
+    "Topic": "Occupational health and safety",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Workers covered by an occupational health and safety (management system; unit: %; count)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "%; count",
+    "Code": "GRI-403-14.16.9",
+    "Topic": "Occupational health and safety",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Work-related injuries",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count; rate",
+    "Code": "GRI-403-14.16.10",
+    "Topic": "Occupational health and safety",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Work-related ill health",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count; rate",
+    "Code": "GRI-403-14.16.11",
+    "Topic": "Occupational health and safety",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-14.17.1",
+    "Topic": "Employment practices",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Ratios of standard entry-level wage by gender compared to (local minimum wage; unit: ratio)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "ratio",
+    "Code": "GRI-202-14.17.2",
+    "Topic": "Employment practices",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "New employee hires and employee turnover",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count; rate",
+    "Code": "GRI-401-14.17.3",
+    "Topic": "Employment practices",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Benefits provided to full-time employees that are not provided (to temporary or part-time employees)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-401-14.17.4",
+    "Topic": "Employment practices",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Parental leave",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count; rate",
+    "Code": "GRI-401-14.17.5",
+    "Topic": "Employment practices",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Minimum notice periods regarding operational changes",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-402-14.17.6",
+    "Topic": "Employment practices",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Average hours of training per year per employee",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "hours",
+    "Code": "GRI-404-14.17.7",
+    "Topic": "Employment practices",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Programs for upgrading employee skills and transition (assistance programs)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-404-14.17.8",
+    "Topic": "Employment practices",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "New suppliers that were screened using social criteria",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "%",
+    "Code": "GRI-414-14.17.9",
+    "Topic": "Employment practices",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Negative social impacts in the supply chain and actions taken",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-414-14.17.10",
+    "Topic": "Employment practices",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-14.18.1",
+    "Topic": "Child labor",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Operations and suppliers at significant risk for incidents of child (labor)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-408-14.18.2",
+    "Topic": "Child labor",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "New suppliers that were screened using social criteria",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-414-14.18.3",
+    "Topic": "Child labor",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-14.19.1",
+    "Topic": "Forced labor and modern slavery",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Operations and suppliers at significant risk for incidents of (forced or compulsory labor)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-409-14.19.2",
+    "Topic": "Forced labor and modern slavery",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "New suppliers that were screened using social criteria",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-414-14.19.3",
+    "Topic": "Forced labor and modern slavery",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-14.20.1",
+    "Topic": "Freedom of association and collective bargaining",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Operations and suppliers in which the right to freedom of (association and collective bargaining may be at risk)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-407-14.20.2",
+    "Topic": "Freedom of association and collective bargaining",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Strikes and lockouts (number of strikes and lockouts involving 1,000 or more workers lasting one full shift or longer, and their...)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count",
+    "Code": "GRI-14-14.20.3",
+    "Topic": "Freedom of association and collective bargaining",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-14.21.1",
+    "Topic": "Non-discrimination and equal opportunity",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Proportion of senior management hired from the local (a breakdown of the percentage of senior management hired from the local community by gender; unit: %)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "%",
+    "Code": "GRI-202-14.21.2",
+    "Topic": "Non-discrimination and equal opportunity",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Parental leave",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count; rate",
+    "Code": "GRI-401-14.21.3",
+    "Topic": "Non-discrimination and equal opportunity",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Average hours of training per year per employee",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "hours",
+    "Code": "GRI-404-14.21.4",
+    "Topic": "Non-discrimination and equal opportunity",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Diversity of governance bodies and employees (composition by gender, age group, and gender equality/equity plan summary)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count; %",
+    "Code": "GRI-405-14.21.5",
+    "Topic": "Non-discrimination and equal opportunity",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Ratio of basic salary and remuneration of women to men (ratio of basic salary and remuneration of women to men by mine site)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "ratio",
+    "Code": "GRI-405-14.21.6",
+    "Topic": "Non-discrimination and equal opportunity",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Incidents of discrimination and corrective actions taken",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count",
+    "Code": "GRI-406-14.21.7",
+    "Topic": "Non-discrimination and equal opportunity",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-14.22.1",
+    "Topic": "Anti-corruption",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Operations assessed for risks related to corruption",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "%",
+    "Code": "GRI-205-14.22.2",
+    "Topic": "Anti-corruption",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Communication and training about anti-corruption policies and (procedures; unit: %)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "%",
+    "Code": "GRI-205-14.22.3",
+    "Topic": "Anti-corruption",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Confirmed incidents of corruption and actions taken",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count",
+    "Code": "GRI-205-14.22.4",
+    "Topic": "Anti-corruption",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Contract transparency (the approach to contract transparency, including:; whether contracts and licenses are made publicly available...)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-14-14.22.5",
+    "Topic": "Anti-corruption",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Beneficial ownership (name, nationality, residence, political exposure, ownership level, and control mechanism)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-14-14.22.6",
+    "Topic": "Anti-corruption",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-14.23.1",
+    "Topic": "Payments to governments",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Direct economic value generated and distributed",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "currency",
+    "Code": "GRI-201-14.23.2",
+    "Topic": "Payments to governments",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Financial assistance received from government (total value and type of assistance; for SOEs, financial relationship with government)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "currency",
+    "Code": "GRI-201-14.23.3",
+    "Topic": "Payments to governments",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Approach to tax",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-207-14.23.4",
+    "Topic": "Payments to governments",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Tax governance, control, and risk management (governance, control framework, and tax risk management processes)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-207-14.23.5",
+    "Topic": "Payments to governments",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Stakeholder engagement and management of concerns related (to tax)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-207-14.23.6",
+    "Topic": "Payments to governments",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Country-by-country reporting (a breakdown of corporate income tax paid and accrued in profit/loss, and other payments to governments, levied...)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "currency",
+    "Code": "GRI-207-14.23.7",
+    "Topic": "Payments to governments",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "State mineral purchases (or from third parties appointed by the state to sell on their behalf, report:; unit: currency)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "currency",
+    "Code": "GRI-14-14.23.8",
+    "Topic": "Payments to governments",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-14.24.1",
+    "Topic": "Public policy",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Political contributions",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "currency",
+    "Code": "GRI-415-14.24.2",
+    "Topic": "Public policy",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-14.25.1",
+    "Topic": "Conflict-affected and high-risk areas",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Operations in conflict-affected and high-risk areas (the locations of operations in conflict-affected or high-risk areas and how these were identified.32)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-14-14.25.2",
+    "Topic": "Conflict-affected and high-risk areas",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Due diligence for conflict-affected and high-risk areas (the due diligence process applied for operations in, or when sourcing from, conflict-affected and high-risk...)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-14-14.25.3",
+    "Topic": "Conflict-affected and high-risk areas",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of impacts in conflict-affected and high-risk areas (the potential negative impacts on workers and local communities, including actions to prevent or mitigate the...)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-14-14.25.4",
+    "Topic": "Conflict-affected and high-risk areas",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

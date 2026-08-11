@@ -1,0 +1,52 @@
+[
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-13.10.1",
+    "Topic": "Food safety",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Assessment of the health and safety impacts of product and service categories",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-416-13.10.2",
+    "Topic": "Food safety",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Incidents of non-compliance concerning the health and safety impacts of products and services",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count",
+    "Code": "GRI-416-13.10.3",
+    "Topic": "Food safety",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Food safety certification (percentage of production volume24 from sites certified to internationally recognized food safety standards, and...)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "%",
+    "Code": "GRI-13-13.10.4",
+    "Topic": "Food safety",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Food safety recalls (number of recalls issued for food safety reasons and the total volume of products recalled; unit: count; metric...)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count; metric tons / kilograms (as applicable)",
+    "Code": "GRI-13-13.10.5",
+    "Topic": "Food safety",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

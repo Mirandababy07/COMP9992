@@ -1,0 +1,252 @@
+[
+  {
+    "Metric": "Average retail gas rate for (1) residential customers",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-IF-GU-240a.1.1",
+    "Topic": "Energy Affordability",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Average retail gas rate for (2) commercial customers",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-IF-GU-240a.1.2",
+    "Topic": "Energy Affordability",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Average retail gas rate for (3) industrial customers",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-IF-GU-240a.1.3",
+    "Topic": "Energy Affordability",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Average retail gas rate for (4) transportation services only",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-IF-GU-240a.1.4",
+    "Topic": "Energy Affordability",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of residential customer gas disconnections for non-payment",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-IF-GU-240a.3.1",
+    "Topic": "Energy Affordability",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of residential customer gas reconnected within 30 days",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-IF-GU-240a.3.2",
+    "Topic": "Energy Affordability",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Discussion of impact of external factors on customer affordability of gas, including the economic conditions of the service territory",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-IF-GU-240a.4",
+    "Topic": "Energy Affordability",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Customer gas savings from efficiency measures, by market",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Million British Thermal Units (MMBtu)",
+    "Code": "SASB-IF-GU-420a.2",
+    "Topic": "End-Use Efficiency",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of (1) reportable pipeline incidents",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-IF-GU-540a.1.1",
+    "Topic": "Integrity of Gas Delivery Infrastructure",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of (2) corrective actions received",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-IF-GU-540a.1.2",
+    "Topic": "Integrity of Gas Delivery Infrastructure",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of (3) violations of pipeline safety statutes",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-IF-GU-540a.1.3",
+    "Topic": "Integrity of Gas Delivery Infrastructure",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of distribution pipeline that is (1) cast or wrought iron",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%) by length",
+    "Code": "SASB-IF-GU-540a.2.1",
+    "Topic": "Integrity of Gas Delivery Infrastructure",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of distribution pipeline that is (2) unprotected steel",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%) by length",
+    "Code": "SASB-IF-GU-540a.2.2",
+    "Topic": "Integrity of Gas Delivery Infrastructure",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of gas (1) transmission pipelines inspected",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%) by length",
+    "Code": "SASB-IF-GU-540a.3.1",
+    "Topic": "Integrity of Gas Delivery Infrastructure",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of gas (2) distribution pipelines inspected",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%) by length",
+    "Code": "SASB-IF-GU-540a.3.2",
+    "Topic": "Integrity of Gas Delivery Infrastructure",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of efforts to manage the integrity of gas delivery infrastructure, including risks related to safety and emissions",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-IF-GU-540a.4",
+    "Topic": "Integrity of Gas Delivery Infrastructure",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of (1) residential customers served",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-IF-GU-000.A.1",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of (2) commercial customers served",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-IF-GU-000.A.2",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of (3) industrial customers served",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-IF-GU-000.A.3",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Amount of natural gas delivered to: (1) residential customers",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Million British Thermal Units (MMBtu)",
+    "Code": "SASB-IF-GU-000.B.1",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Amount of natural gas delivered to: (2) commercial customers",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Million British Thermal Units (MMBtu)",
+    "Code": "SASB-IF-GU-000.B.2",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Amount of natural gas delivered to: (3) industrial customers",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Million British Thermal Units (MMBtu)",
+    "Code": "SASB-IF-GU-000.B.3",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Amount of natural gas delivered to: (4) transferred to a third party",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Million British Thermal Units (MMBtu)",
+    "Code": "SASB-IF-GU-000.B.4",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Length of gas (1) transmission",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Kilometres (km)",
+    "Code": "SASB-IF-GU-000.C.1",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Length of gas (2) distribution pipelines",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Kilometres (km)",
+    "Code": "SASB-IF-GU-000.C.2",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

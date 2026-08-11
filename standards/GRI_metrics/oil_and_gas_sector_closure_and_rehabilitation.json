@@ -1,0 +1,62 @@
+[
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-11.7.1",
+    "Topic": "Closure and rehabilitation",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Minimum notice periods regarding operational changes (minimum notice periods and collective agreement coverage, as applicable)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-402-11.7.2",
+    "Topic": "Closure and rehabilitation",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Programs for upgrading employee skills and transition assistance programs (describe programs and support offered)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-404-11.7.3",
+    "Topic": "Closure and rehabilitation",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Closure and rehabilitation of sites (list sites with plans, closed sites, and sites in closure process)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-11-11.7.4",
+    "Topic": "Closure and rehabilitation",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Decommissioned structures in place (list structures left in place and rationale)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-11-11.7.5",
+    "Topic": "Closure and rehabilitation",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Financial provisions for closure and rehabilitation (total monetary provisions including post-closure monitoring and aftercare)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "currency",
+    "Code": "GRI-11-11.7.6",
+    "Topic": "Closure and rehabilitation",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "Metric": "Total recordable incident rate (TRIR) for (a) direct employees",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-RR-WT-320a.1.1",
+    "Topic": "Workforce Health & Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total recordable incident rate (TRIR) for (b) contract employees",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-RR-WT-320a.1.2",
+    "Topic": "Workforce Health & Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Fatality rate for (a) direct employees",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-RR-WT-320a.1.3",
+    "Topic": "Workforce Health & Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Fatality rate for (b) contract employees",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-RR-WT-320a.1.4",
+    "Topic": "Workforce Health & Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Average A-weighted sound power level of wind turbines, by wind turbine class",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "dB(A)",
+    "Code": "SASB-RR-WT-410a.1",
+    "Topic": "Ecological Impacts of Project Development",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Backlog cancellations associated with community or ecological impacts",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "SASB-RR-WT-410a.2",
+    "Topic": "Ecological Impacts of Project Development",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of efforts to address ecological and community impacts of wind energy production through turbine design",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-RR-WT-410a.3",
+    "Topic": "Ecological Impacts of Project Development",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of the management of risks associated with the use of critical materials",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-RR-WT-440a.1",
+    "Topic": "Materials Sourcing",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Top five materials consumed, by weight",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-RR-WT-440b.1",
+    "Topic": "Materials Efficiency",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Average top head mass per turbine capacity, by wind turbine class",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes per megawatts (t/MW)",
+    "Code": "SASB-RR-WT-440b.2",
+    "Topic": "Materials Efficiency",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of approach to optimise materials efficiency of wind turbine design",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-RR-WT-440b.3",
+    "Topic": "Materials Efficiency",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of delivered wind turbines, by wind turbine class",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-RR-WT-000.A",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Aggregate capacity of delivered wind turbines, by wind turbine class",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Megawatts (MW)",
+    "Code": "SASB-RR-WT-000.B",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Amount of turbine backlog",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "SASB-RR-WT-000.C",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Aggregate capacity of turbine backlog",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Megawatts (MW)",
+    "Code": "SASB-RR-WT-000.D",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

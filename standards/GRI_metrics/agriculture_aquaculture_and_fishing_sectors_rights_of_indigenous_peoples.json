@@ -1,0 +1,42 @@
+[
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-13.14.1",
+    "Topic": "Rights of Indigenous Peoples",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Incidents of violations involving rights of Indigenous Peoples (identified incidents of violations involving the rights of Indigenous Peoples; unit: count)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count",
+    "Code": "GRI-411-13.14.2",
+    "Topic": "Rights of Indigenous Peoples",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Operations where Indigenous Peoples may be affected (the locations of operations where Indigenous Peoples are present or affected by activities of)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-13-13.14.3",
+    "Topic": "Rights of Indigenous Peoples",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Free, prior, and informed consent (FPIC process, implementation, and agreement status)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-13-13.14.4",
+    "Topic": "Rights of Indigenous Peoples",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

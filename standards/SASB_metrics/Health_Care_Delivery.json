@@ -1,0 +1,472 @@
+[
+  {
+    "Metric": "(1) Total energy consumed",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Gigajoules (GJ)",
+    "Code": "SASB-HC-DY-130a.1.1",
+    "Topic": "Energy Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) Percentage grid electricity",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-HC-DY-130a.1.2",
+    "Topic": "Energy Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(3) Percentage renewable",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-HC-DY-130a.1.3",
+    "Topic": "Energy Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total amount of medical waste",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-HC-DY-150a.1.1",
+    "Topic": "Waste Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of medical waste incinerated",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-HC-DY-150a.1.2",
+    "Topic": "Waste Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of medical waste recycled or treated",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-HC-DY-150a.1.3",
+    "Topic": "Waste Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of medical waste landfilled",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-HC-DY-150a.1.4",
+    "Topic": "Waste Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Total amount of hazardous pharmaceutical waste",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-HC-DY-150a.2.1",
+    "Topic": "Waste Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) Total amount of non-hazardous pharmaceutical waste",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-HC-DY-150a.2.2",
+    "Topic": "Waste Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of hazardous pharmaceutical waste incinerated",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-HC-DY-150a.2.3",
+    "Topic": "Waste Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of hazardous pharmaceutical waste recycled or treated",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-HC-DY-150a.2.4",
+    "Topic": "Waste Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of hazardous pharmaceutical waste landfilled",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-HC-DY-150a.2.5",
+    "Topic": "Waste Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of non-hazardous pharmaceutical waste incinerated",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-HC-DY-150a.2.6",
+    "Topic": "Waste Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of non-hazardous pharmaceutical waste recycled or treated",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-HC-DY-150a.2.7",
+    "Topic": "Waste Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of non-hazardous pharmaceutical waste landfilled",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-HC-DY-150a.2.8",
+    "Topic": "Waste Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of policies and practices to secure customers' personal health data records and other personal data",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-HC-DY-230a.2",
+    "Topic": "Patient Privacy & Electronic Health Records",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Number of data breaches",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-HC-DY-230a.3.1",
+    "Topic": "Patient Privacy & Electronic Health Records",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) Percentage involving (a) personal data only",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-HC-DY-230a.3.2",
+    "Topic": "Patient Privacy & Electronic Health Records",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) Percentage involving (b) personal health data",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-HC-DY-230a.3.3",
+    "Topic": "Patient Privacy & Electronic Health Records",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(3) Number of customers affected (a) personal data only",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-HC-DY-230a.3.4",
+    "Topic": "Patient Privacy & Electronic Health Records",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(3) Number of customers affected (b) personal health data",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-HC-DY-230a.3.5",
+    "Topic": "Patient Privacy & Electronic Health Records",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total amount of monetary losses as a result of legal proceedings associated with data security and privacy",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "SASB-HC-DY-230a.4",
+    "Topic": "Patient Privacy & Electronic Health Records",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Discussion of strategy to manage the mix of patient insurance status",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-HC-DY-240a.1",
+    "Topic": "Access for Low-Income Patients",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of serious reportable events",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-HC-DY-250a.2",
+    "Topic": "Quality of Care & Patient Satisfaction",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Hospital-acquired condition rates per hospital",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-HC-DY-250a.3",
+    "Topic": "Quality of Care & Patient Satisfaction",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of (1) unplanned readmissions per hospital",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-HC-DY-250a.6.1",
+    "Topic": "Quality of Care & Patient Satisfaction",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of (2) total readmissions per hospital",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-HC-DY-250a.6.2",
+    "Topic": "Quality of Care & Patient Satisfaction",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of policies and practices to manage the number of prescriptions issued for controlled substances",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-HC-DY-260a.1",
+    "Topic": "Management of Controlled Substances",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of policies or initiatives to ensure that patients are adequately informed about price before undergoing a procedure",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-HC-DY-270a.1",
+    "Topic": "Pricing & Billing Transparency",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Discussion of how pricing information for services is made publicly available",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-HC-DY-270a.2",
+    "Topic": "Pricing & Billing Transparency",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of the entity's 25 most common services for which pricing information is publicly available",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-HC-DY-270a.3.1",
+    "Topic": "Pricing & Billing Transparency",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of total services performed (by volume) that these represent",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-HC-DY-270a.3.2",
+    "Topic": "Pricing & Billing Transparency",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total recordable incident rate (TRIR) for (a) direct employees",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-HC-DY-320a.1.1",
+    "Topic": "Workforce Health & Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total recordable incident rate (TRIR) for (b) contract employees",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-HC-DY-320a.1.2",
+    "Topic": "Workforce Health & Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Voluntary turnover rate for (a) physicians",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-HC-DY-330a.1.1",
+    "Topic": "Employee Recruitment, Development & Retention",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Voluntary turnover rate for (b) non-physician health care practitioners",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-HC-DY-330a.1.2",
+    "Topic": "Employee Recruitment, Development & Retention",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Voluntary turnover rate for (c) all other employees",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-HC-DY-330a.1.3",
+    "Topic": "Employee Recruitment, Development & Retention",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) Involuntary turnover rate for (a) physicians",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-HC-DY-330a.1.4",
+    "Topic": "Employee Recruitment, Development & Retention",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) Involuntary turnover rate for (b) non-physician health care practitioners",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-HC-DY-330a.1.5",
+    "Topic": "Employee Recruitment, Development & Retention",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) Involuntary turnover rate for (c) all other employees",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-HC-DY-330a.1.6",
+    "Topic": "Employee Recruitment, Development & Retention",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of talent recruitment and retention efforts for health care practitioners",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-HC-DY-330a.2",
+    "Topic": "Employee Recruitment, Development & Retention",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of policies and practices to address: (1) the physical risks because of an increased frequency and intensity of extreme weather events, (2) changes in the morbidity and mortality rates of illnesses and diseases associated with climate change and (3) emergency preparedness and response",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-HC-DY-450a.1",
+    "Topic": "Climate Change Impacts on Human Health & Infrastructure",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total amount of monetary losses as a result of legal proceedings associated with medical fraud",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "SASB-HC-DY-510a.1",
+    "Topic": "Fraud & Unnecessary Procedures",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of (1) facilities, by type",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-HC-DY-000.A.1",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of (2) beds, by type",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-HC-DY-000.A.2",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of (1) inpatient admissions",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-HC-DY-000.B.1",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of (2) outpatient visits",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-HC-DY-000.B.2",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

@@ -1,0 +1,1072 @@
+[
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-13.1.1",
+    "Topic": "Emissions",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Transition plan for climate change mitigation",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-102-13.1.2",
+    "Topic": "Emissions",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Just transition",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-102-13.1.3",
+    "Topic": "Emissions",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "GHG emissions reduction targets and progress",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "%; tCO2e (as applicable)",
+    "Code": "GRI-102-13.1.4",
+    "Topic": "Emissions",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Scope 1 GHG emissions (When reporting gross Scope 1 GHG emissions, include land use change emissions.6; unit: tCO2e)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "tCO2e",
+    "Code": "GRI-102-13.1.5",
+    "Topic": "Emissions",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Scope 2 GHG emissions",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "tCO2e",
+    "Code": "GRI-102-13.1.6",
+    "Topic": "Emissions",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Scope 3 GHG emissions (When reporting gross Scope 3 GHG emissions, include land use change emissions; unit: tCO2e)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "tCO2e",
+    "Code": "GRI-102-13.1.7",
+    "Topic": "Emissions",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "GHG emissions intensity",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "intensity ratio",
+    "Code": "GRI-102-13.1.8",
+    "Topic": "Emissions",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "GHG removals in the value chain",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "tCO2e",
+    "Code": "GRI-102-13.1.9",
+    "Topic": "Emissions",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Carbon credits",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "tCO2e",
+    "Code": "GRI-102-13.1.10",
+    "Topic": "Emissions",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Emissions of ozone-depleting substances (ODS)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "metric tons",
+    "Code": "GRI-305-13.1.11",
+    "Topic": "Emissions",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Nitrogen oxides (NOx), sulfur oxides (SOx), and other significant air emissions",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "metric tons",
+    "Code": "GRI-305-13.1.12",
+    "Topic": "Emissions",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-13.2.1",
+    "Topic": "Climate adaptation",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Climate change adaptation plan",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-102-13.2.2",
+    "Topic": "Climate adaptation",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Just transition",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-102-13.2.3",
+    "Topic": "Climate adaptation",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-13.3.1",
+    "Topic": "Biodiversity",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Policies to halt and reverse biodiversity loss",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-101-13.3.2",
+    "Topic": "Biodiversity",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of biodiversity impacts",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-101-13.3.3",
+    "Topic": "Biodiversity",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Access and benefit-sharing",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-101-13.3.4",
+    "Topic": "Biodiversity",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Identification of biodiversity impacts",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-101-13.3.5",
+    "Topic": "Biodiversity",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Locations with biodiversity impacts",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-101-13.3.6",
+    "Topic": "Biodiversity",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Direct drivers of biodiversity loss",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-101-13.3.7",
+    "Topic": "Biodiversity",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Changes to the state of biodiversity",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": null,
+    "Code": "GRI-101-13.3.8",
+    "Topic": "Biodiversity",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Ecosystem services",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-101-13.3.9",
+    "Topic": "Biodiversity",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Aquatic organisms caught or harvested (species name, volume in metric tons, fishing methods, origins, and stock status)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "metric tons",
+    "Code": "GRI-13-13.3.11",
+    "Topic": "Biodiversity",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-13.4.1",
+    "Topic": "Natural ecosystem conversion",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Deforestation- and conversion-free production (percentage of production volume from land owned, leased, or managed by determined to be deforestation- or...)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "%",
+    "Code": "GRI-13-13.4.2",
+    "Topic": "Natural ecosystem conversion",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Deforestation- and conversion-free sourcing (following by product:; the percentage of sourced volume determined to be deforestation- or conversion-free, and...)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "%",
+    "Code": "GRI-13-13.4.3",
+    "Topic": "Natural ecosystem conversion",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Natural ecosystems converted by the organization (size in hectares, location, and type15 of natural ecosystems converted since the cut-off date on land owned,...)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "hectares",
+    "Code": "GRI-13-13.4.4",
+    "Topic": "Natural ecosystem conversion",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Natural ecosystems converted by suppliers (size in hectares, location, and type of natural ecosystems converted since the cut-off date by suppliers or in...)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "hectares",
+    "Code": "GRI-13-13.4.5",
+    "Topic": "Natural ecosystem conversion",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-13.5.1",
+    "Topic": "Soil health",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-13.6.1",
+    "Topic": "Pesticides use",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Pesticides used by toxicity hazard levels (volume and intensity of pesticides used by the following toxicity hazard levels:19; unit: metric tons /...)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "metric tons / kilograms; intensity ratio (as applicable)",
+    "Code": "GRI-13-13.6.2",
+    "Topic": "Pesticides use",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-13.7.1",
+    "Topic": "Water and effluents",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Interactions with water as a shared resource",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-303-13.7.2",
+    "Topic": "Water and effluents",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of water discharge-related impacts",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-303-13.7.3",
+    "Topic": "Water and effluents",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Water withdrawal",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "cubic meters",
+    "Code": "GRI-303-13.7.4",
+    "Topic": "Water and effluents",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Water discharge",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "cubic meters",
+    "Code": "GRI-303-13.7.5",
+    "Topic": "Water and effluents",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Water consumption",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "cubic meters",
+    "Code": "GRI-303-13.7.6",
+    "Topic": "Water and effluents",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-13.8.1",
+    "Topic": "Waste",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Waste generation and significant waste-related impacts",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-306-13.8.2",
+    "Topic": "Waste",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of significant waste-related impacts",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-306-13.8.3",
+    "Topic": "Waste",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Waste generated (a breakdown of the total weight of waste generated on vessels to which the International Convention for the...)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "metric tons",
+    "Code": "GRI-306-13.8.4",
+    "Topic": "Waste",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Waste diverted from disposal",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "metric tons",
+    "Code": "GRI-306-13.8.5",
+    "Topic": "Waste",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Waste directed to disposal",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "metric tons",
+    "Code": "GRI-306-13.8.6",
+    "Topic": "Waste",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-13.9.1",
+    "Topic": "Food security",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Food loss (total weight of food loss in metric tons and the food loss percentage, by main products or product category,...)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "metric tons; %",
+    "Code": "GRI-13-13.9.2",
+    "Topic": "Food security",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-13.10.1",
+    "Topic": "Food safety",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Assessment of the health and safety impacts of product and service categories",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-416-13.10.2",
+    "Topic": "Food safety",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Incidents of non-compliance concerning the health and safety impacts of products and services",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count",
+    "Code": "GRI-416-13.10.3",
+    "Topic": "Food safety",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Food safety certification (percentage of production volume24 from sites certified to internationally recognized food safety standards, and...)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "%",
+    "Code": "GRI-13-13.10.4",
+    "Topic": "Food safety",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Food safety recalls (number of recalls issued for food safety reasons and the total volume of products recalled; unit: count; metric...)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count; metric tons / kilograms (as applicable)",
+    "Code": "GRI-13-13.10.5",
+    "Topic": "Food safety",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-13.11.1",
+    "Topic": "Animal health and welfare",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Animal health and welfare certification (percentage of production volume27 from sites of certified to third-party animal health and welfare standards,...)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "%",
+    "Code": "GRI-13-13.11.2",
+    "Topic": "Animal health and welfare",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Survival of aquatic animals (survival percentage of farmed aquatic animals and the main causes of mortality; unit: %)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "%",
+    "Code": "GRI-13-13.11.3",
+    "Topic": "Animal health and welfare",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-13.12.1",
+    "Topic": "Local communities",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Operations with local community engagement, impact assessments, and development programs",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "%",
+    "Code": "GRI-413-13.12.2",
+    "Topic": "Local communities",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Operations with significant actual and potential negative impacts on local communities",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-413-13.12.3",
+    "Topic": "Local communities",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-13.13.1",
+    "Topic": "Land and resource rights",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Operations where land and natural resource rights may be affected (the locations of operations, where land and natural resource rights (including customary, collective, and...)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-13-13.13.2",
+    "Topic": "Land and resource rights",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Violations of land and natural resource rights (number, size in hectares, and location of operations where violations of land and natural resource rights...)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count; hectares",
+    "Code": "GRI-13-13.13.3",
+    "Topic": "Land and resource rights",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-13.14.1",
+    "Topic": "Rights of Indigenous Peoples",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Incidents of violations involving rights of Indigenous Peoples (identified incidents of violations involving the rights of Indigenous Peoples; unit: count)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count",
+    "Code": "GRI-411-13.14.2",
+    "Topic": "Rights of Indigenous Peoples",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Operations where Indigenous Peoples may be affected (the locations of operations where Indigenous Peoples are present or affected by activities of)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-13-13.14.3",
+    "Topic": "Rights of Indigenous Peoples",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Free, prior, and informed consent (FPIC process, implementation, and agreement status)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-13-13.14.4",
+    "Topic": "Rights of Indigenous Peoples",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-13.15.1",
+    "Topic": "Non-discrimination and equal opportunity",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Diversity of governance bodies and employees (composition by gender, age group, and other diversity indicators)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count; %",
+    "Code": "GRI-405-13.15.2",
+    "Topic": "Non-discrimination and equal opportunity",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Ratio of basic salary and remuneration of women to men (ratio of the basic salary and remuneration of women to men for workers who are not employees and whose work is...)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "ratio",
+    "Code": "GRI-405-13.15.3",
+    "Topic": "Non-discrimination and equal opportunity",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Incidents of discrimination and corrective actions taken",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count",
+    "Code": "GRI-406-13.15.4",
+    "Topic": "Non-discrimination and equal opportunity",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Employment and compensation based on nationality and migrant status (any differences in employment terms and approach to compensation based on workers’ nationality or migrant...)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-13-13.15.5",
+    "Topic": "Non-discrimination and equal opportunity",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-13.16.1",
+    "Topic": "Forced or compulsory labor",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Operations and suppliers at significant risk for incidents of forced or compulsory labor",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-409-13.16.2",
+    "Topic": "Forced or compulsory labor",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-13.17.1",
+    "Topic": "Child labor",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Operations and suppliers at significant risk for incidents of child labor",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-408-13.17.2",
+    "Topic": "Child labor",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-13.18.1",
+    "Topic": "Freedom of association and collective bargaining",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Operations and suppliers in which the right to freedom of association and collective bargaining may be at risk",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-407-13.18.2",
+    "Topic": "Freedom of association and collective bargaining",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-13.19.1",
+    "Topic": "Occupational health and safety",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Occupational health and safety management system",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-403-13.19.2",
+    "Topic": "Occupational health and safety",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Hazard identification, risk assessment, and incident investigation",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-403-13.19.3",
+    "Topic": "Occupational health and safety",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Occupational health services (any occupational health services’ functions that specifically address the occupational health and safety risks...)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-403-13.19.4",
+    "Topic": "Occupational health and safety",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Worker participation, consultation, and communication on occupational health and safety",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-403-13.19.5",
+    "Topic": "Occupational health and safety",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Worker training on occupational health and safety",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-403-13.19.6",
+    "Topic": "Occupational health and safety",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Promotion of worker health",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-403-13.19.7",
+    "Topic": "Occupational health and safety",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Prevention and mitigation of occupational health and safety impacts directly linked by business relationships",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-403-13.19.8",
+    "Topic": "Occupational health and safety",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Workers covered by an occupational health and safety management system",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "%",
+    "Code": "GRI-403-13.19.9",
+    "Topic": "Occupational health and safety",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Work-related injuries",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count; rate",
+    "Code": "GRI-403-13.19.10",
+    "Topic": "Occupational health and safety",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Work-related ill health",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count; rate",
+    "Code": "GRI-403-13.19.11",
+    "Topic": "Occupational health and safety",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-13.20.1",
+    "Topic": "Employment practices",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-13.21.1",
+    "Topic": "Living income and living wage",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Wage and payment terms in collective bargaining agreements (percentage of employees and workers who are not employees and whose work is controlled covered by collective...)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "%",
+    "Code": "GRI-13-13.21.2",
+    "Topic": "Living income and living wage",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Living wage (percentage of employees and workers who are not employees and whose work is controlled paid above living wage,...)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "%",
+    "Code": "GRI-13-13.21.3",
+    "Topic": "Living income and living wage",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-13.22.1",
+    "Topic": "Economic inclusion",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Direct economic value generated and distributed",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "currency",
+    "Code": "GRI-201-13.22.2",
+    "Topic": "Economic inclusion",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Infrastructure investments and services supported",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-203-13.22.3",
+    "Topic": "Economic inclusion",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Significant indirect economic impacts",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-203-13.22.4",
+    "Topic": "Economic inclusion",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-13.23.1",
+    "Topic": "Supply chain traceability",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Traceability of products sourced (the level of traceability in place for each product sourced, for example, whether the product can be traced to...)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-13-13.23.2",
+    "Topic": "Supply chain traceability",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Traceability certification (percentage of sourced volume40 certified to internationally recognized standards that trace the path of...)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "%",
+    "Code": "GRI-13-13.23.3",
+    "Topic": "Supply chain traceability",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Projects for supplier traceability certifications (improvement projects to get suppliers certified to internationally recognized standards that trace the path of...)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-13-13.23.4",
+    "Topic": "Supply chain traceability",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-13.24.1",
+    "Topic": "Public policy",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Political contributions",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "currency",
+    "Code": "GRI-415-13.24.2",
+    "Topic": "Public policy",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-13.25.1",
+    "Topic": "Anti-competitive behavior",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Legal actions for anti-competitive behavior, anti-trust, and monopoly practices",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count",
+    "Code": "GRI-206-13.25.2",
+    "Topic": "Anti-competitive behavior",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-13.26.1",
+    "Topic": "Anti-corruption",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Operations assessed for risks related to corruption",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "%",
+    "Code": "GRI-205-13.26.2",
+    "Topic": "Anti-corruption",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Communication and training about anti-corruption policies and procedures",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "%",
+    "Code": "GRI-205-13.26.3",
+    "Topic": "Anti-corruption",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Confirmed incidents of corruption and actions taken",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count",
+    "Code": "GRI-205-13.26.4",
+    "Topic": "Anti-corruption",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

@@ -1,0 +1,52 @@
+{
+  "company_id": "L000000023",
+  "asx_code": "WDS",
+  "company_name": "WOODSIDE ENERGY GROUP LTD",
+  "report_year": "2024",
+  "report_type": "annual",
+  "file_name": "L000000023_WDS_FY2024_annual.pdf",
+  "sasb_industry": "Oil & Gas – Exploration & Production",
+  "AASB_S2": {
+    "coverage_score": 53.34,
+    "depth_score": 73.98,
+    "quantification_targetability_score": 30.91,
+    "verifiability_internal_accuracy_score": 65.81,
+    "comparability_reporting_consistency_score": 16.35,
+    "AASB_S2_score": 52.4,
+    "item_count": 236
+  },
+  "AASB_S1": {
+    "coverage_score": 51.45,
+    "depth_score": 74.09,
+    "quantification_targetability_score": 22.86,
+    "verifiability_internal_accuracy_score": 65.07,
+    "comparability_reporting_consistency_score": 11.86,
+    "AASB_S1_score": 49.71,
+    "item_count": 155
+  },
+  "SASB": {
+    "coverage_score": 17.21,
+    "depth_score": 83.75,
+    "quantification_targetability_score": 21.82,
+    "verifiability_internal_accuracy_score": 65.5,
+    "comparability_reporting_consistency_score": 32.5,
+    "SASB_score": 45.04,
+    "item_count": 62
+  },
+  "GRI": {
+    "coverage_score": 30.39,
+    "depth_score": 71.01,
+    "quantification_targetability_score": 24.0,
+    "verifiability_internal_accuracy_score": 62.03,
+    "comparability_reporting_consistency_score": 18.48,
+    "GRI_score": 43.95,
+    "item_count": 117
+  },
+  "overall_score": 50.42,
+  "overall_coverage_score": 47.15,
+  "overall_depth_score": 74.68,
+  "overall_quantification_targetability_score": 28.1,
+  "overall_verifiability_internal_accuracy_score": 65.29,
+  "overall_comparability_reporting_consistency_score": 17.5,
+  "has_gri": true
+}

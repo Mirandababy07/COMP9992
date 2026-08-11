@@ -1,0 +1,52 @@
+{
+  "company_id": "L000000002",
+  "asx_code": "NEM",
+  "company_name": "NEWMONT CORPORATION",
+  "report_year": "2024",
+  "report_type": "sustainability",
+  "file_name": "L000000002_NEM_FY2024_sustainability.pdf",
+  "sasb_industry": "Metals & Mining",
+  "AASB_S2": {
+    "coverage_score": 42.63,
+    "depth_score": 70.34,
+    "quantification_targetability_score": 25.71,
+    "verifiability_internal_accuracy_score": 61.72,
+    "comparability_reporting_consistency_score": 10.17,
+    "AASB_S2_score": 46.32,
+    "item_count": 236
+  },
+  "AASB_S1": {
+    "coverage_score": 45.65,
+    "depth_score": 71.43,
+    "quantification_targetability_score": 40.0,
+    "verifiability_internal_accuracy_score": 62.59,
+    "comparability_reporting_consistency_score": 6.02,
+    "AASB_S1_score": 49.95,
+    "item_count": 155
+  },
+  "SASB": {
+    "coverage_score": 32.72,
+    "depth_score": 72.09,
+    "quantification_targetability_score": 5.71,
+    "verifiability_internal_accuracy_score": 61.4,
+    "comparability_reporting_consistency_score": 27.91,
+    "SASB_score": 41.88,
+    "item_count": 68
+  },
+  "GRI": {
+    "coverage_score": 45.08,
+    "depth_score": 73.08,
+    "quantification_targetability_score": 17.87,
+    "verifiability_internal_accuracy_score": 62.09,
+    "comparability_reporting_consistency_score": 16.32,
+    "GRI_score": 46.61,
+    "item_count": 132
+  },
+  "overall_score": 46.45,
+  "overall_coverage_score": 42.33,
+  "overall_depth_score": 70.95,
+  "overall_quantification_targetability_score": 25.07,
+  "overall_verifiability_internal_accuracy_score": 61.86,
+  "overall_comparability_reporting_consistency_score": 11.94,
+  "has_gri": true
+}

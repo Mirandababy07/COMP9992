@@ -1,0 +1,52 @@
+{
+  "company_id": "L000000024",
+  "asx_code": "STO",
+  "company_name": "SANTOS LIMITED",
+  "report_year": "2025",
+  "report_type": "annual",
+  "file_name": "L000000024_STO_FY2025_annual.pdf",
+  "sasb_industry": "Oil & Gas – Exploration & Production",
+  "AASB_S2": {
+    "coverage_score": 55.09,
+    "depth_score": 75.97,
+    "quantification_targetability_score": 32.0,
+    "verifiability_internal_accuracy_score": 65.63,
+    "comparability_reporting_consistency_score": 15.75,
+    "AASB_S2_score": 53.35,
+    "item_count": 236
+  },
+  "AASB_S1": {
+    "coverage_score": 52.26,
+    "depth_score": 69.86,
+    "quantification_targetability_score": 20.0,
+    "verifiability_internal_accuracy_score": 65.96,
+    "comparability_reporting_consistency_score": 10.17,
+    "AASB_S1_score": 48.54,
+    "item_count": 155
+  },
+  "SASB": {
+    "coverage_score": 36.48,
+    "depth_score": 65.12,
+    "quantification_targetability_score": 14.71,
+    "verifiability_internal_accuracy_score": 66.86,
+    "comparability_reporting_consistency_score": 20.93,
+    "SASB_score": 43.89,
+    "item_count": 62
+  },
+  "GRI": {
+    "coverage_score": 39.87,
+    "depth_score": 76.99,
+    "quantification_targetability_score": 23.33,
+    "verifiability_internal_accuracy_score": 68.92,
+    "comparability_reporting_consistency_score": 14.49,
+    "GRI_score": 48.71,
+    "item_count": 117
+  },
+  "overall_score": 51.22,
+  "overall_coverage_score": 51.28,
+  "overall_depth_score": 74.07,
+  "overall_quantification_targetability_score": 27.6,
+  "overall_verifiability_internal_accuracy_score": 66.13,
+  "overall_comparability_reporting_consistency_score": 15.3,
+  "has_gri": true
+}

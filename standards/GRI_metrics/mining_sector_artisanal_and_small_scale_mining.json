@@ -1,0 +1,32 @@
+[
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-14.13.1",
+    "Topic": "Artisanal and small-scale mining",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Mine sites where ASM is present (the mine sites where ASM occurs on or in close proximity to the site)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-14-14.13.2",
+    "Topic": "Artisanal and small-scale mining",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Incidents involving ASM (total number and nature of incidents involving ASM and actions taken to address them.18; unit: count)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count",
+    "Code": "GRI-14-14.13.3",
+    "Topic": "Artisanal and small-scale mining",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "reports": 53,
+  "items": 26654,
+  "expected_consistency": 99.90245366549111,
+  "disclosure_consistency": 94.27853230284386,
+  "all_signal_consistency": 97.77382893237925,
+  "over_rating_count": 426,
+  "under_rating_count": 1069,
+  "signal_group_consistency": {
+    "Depth": 96.65341036992572,
+    "Quantification": 99.09081813861584,
+    "Accuracy_Verifiability": 97.14301793351842,
+    "Comparability": 98.66999324679223
+  },
+  "framework_disclosure_consistency": {
+    "AASB S2": 93.96386312759833,
+    "AASB S1": 94.98478393183201,
+    "SASB": 94.8657187993681,
+    "GRI": 93.29214474845543
+  }
+}

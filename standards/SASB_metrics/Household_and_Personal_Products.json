@@ -1,0 +1,152 @@
+[
+  {
+    "Metric": "(1) Total water withdrawn, (2) total water consumed; percentage of each in regions with High or Extremely High Baseline Water Stress",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Thousand cubic metres (m³), Percentage (%)",
+    "Code": "SASB-CG-HP-140a.1",
+    "Topic": "Water Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of water management risks and discussion of strategies and practices to mitigate those risks",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-CG-HP-140a.2",
+    "Topic": "Water Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Revenue from products that contain substances of high concern",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "SASB-CG-HP-250a.1",
+    "Topic": "Product Environmental, Health and Safety Performance",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Discussion of process to identify and manage emerging materials and chemicals of concern",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-CG-HP-250a.3",
+    "Topic": "Product Environmental, Health and Safety Performance",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Revenue from products designed with green chemistry principles",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "SASB-CG-HP-250a.4",
+    "Topic": "Product Environmental, Health and Safety Performance",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Total weight of packaging",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t), Percentage (%)",
+    "Code": "SASB-CG-HP-410a.1.1",
+    "Topic": "Packaging Lifecycle Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": " (2) percentage made from recycled or renewable materials",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t), Percentage (%)",
+    "Code": "SASB-CG-HP-410a.1.2",
+    "Topic": "Packaging Lifecycle Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(3) percentage that is recyclable, reusable or compostable",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t), Percentage (%)",
+    "Code": "SASB-CG-HP-410a.1.3",
+    "Topic": "Packaging Lifecycle Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Discussion of strategies to reduce the environmental impact of packaging throughout its lifecycle",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-CG-HP-410a.2",
+    "Topic": "Packaging Lifecycle Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Amount of palm oil sourced, percentage certified through the Roundtable on Sustainable Palm Oil (RSPO) supply chains as (a) Identity Preserved",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t), Percentage (%)",
+    "Code": "SASB-CG-HP-430a.1.1",
+    "Topic": "Environmental & Social Impacts of Palm Oil Supply Chain",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Amount of palm oil sourced, percentage certified through the Roundtable on Sustainable Palm Oil (RSPO) supply chains as  (b) Segregated",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t), Percentage (%)",
+    "Code": "SASB-CG-HP-430a.1.2",
+    "Topic": "Environmental & Social Impacts of Palm Oil Supply Chain",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Amount of palm oil sourced, percentage certified through the Roundtable on Sustainable Palm Oil (RSPO) supply chains as (c) Mass Balance ",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t), Percentage (%)",
+    "Code": "SASB-CG-HP-430a.1.3",
+    "Topic": "Environmental & Social Impacts of Palm Oil Supply Chain",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Amount of palm oil sourced, percentage certified through the Roundtable on Sustainable Palm Oil (RSPO) supply chains as  (d) Book & Claim",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t), Percentage (%)",
+    "Code": "SASB-CG-HP-430a.1.4",
+    "Topic": "Environmental & Social Impacts of Palm Oil Supply Chain",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Units of products sold, total weight of products sold",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Metric tonnes (t)",
+    "Code": "SASB-CG-HP-000.A",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of manufacturing facilities",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-CG-HP-000.B",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

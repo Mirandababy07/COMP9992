@@ -1,0 +1,52 @@
+{
+  "company_id": "L000000006",
+  "asx_code": "EVN",
+  "company_name": "EVOLUTION MINING LIMITED",
+  "report_year": "2024",
+  "report_type": "annual",
+  "file_name": "L000000006_EVN_FY2024_annual.pdf",
+  "sasb_industry": "Metals & Mining",
+  "AASB_S2": {
+    "coverage_score": 48.5,
+    "depth_score": 70.62,
+    "quantification_targetability_score": 31.58,
+    "verifiability_internal_accuracy_score": 65.88,
+    "comparability_reporting_consistency_score": 12.89,
+    "AASB_S2_score": 50.32,
+    "item_count": 236
+  },
+  "AASB_S1": {
+    "coverage_score": 49.19,
+    "depth_score": 65.38,
+    "quantification_targetability_score": 15.56,
+    "verifiability_internal_accuracy_score": 63.39,
+    "comparability_reporting_consistency_score": 9.27,
+    "AASB_S1_score": 45.26,
+    "item_count": 155
+  },
+  "SASB": {
+    "coverage_score": 35.82,
+    "depth_score": 65.76,
+    "quantification_targetability_score": 13.16,
+    "verifiability_internal_accuracy_score": 63.04,
+    "comparability_reporting_consistency_score": 22.83,
+    "SASB_score": 42.78,
+    "item_count": 68
+  },
+  "GRI": {
+    "coverage_score": 48.85,
+    "depth_score": 74.79,
+    "quantification_targetability_score": 20.0,
+    "verifiability_internal_accuracy_score": 63.77,
+    "comparability_reporting_consistency_score": 20.55,
+    "GRI_score": 49.17,
+    "item_count": 132
+  },
+  "overall_score": 48.69,
+  "overall_coverage_score": 47.37,
+  "overall_depth_score": 69.76,
+  "overall_quantification_targetability_score": 26.18,
+  "overall_verifiability_internal_accuracy_score": 65.01,
+  "overall_comparability_reporting_consistency_score": 14.1,
+  "has_gri": true
+}

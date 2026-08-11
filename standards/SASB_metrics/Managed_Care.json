@@ -1,0 +1,222 @@
+[
+  {
+    "Metric": "Description of policies and practices to secure customers' personal health data records and other personal data",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-HC-MC-230a.1",
+    "Topic": "Customer Privacy & Technology Standards",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Number of data breaches",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-HC-MC-230a.2.1",
+    "Topic": "Customer Privacy & Technology Standards",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) Percentage involving (a) personal data only",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-HC-MC-230a.2.2",
+    "Topic": "Customer Privacy & Technology Standards",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) Percentage involving (b) personal health data",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-HC-MC-230a.2.3",
+    "Topic": "Customer Privacy & Technology Standards",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(3) Number of customers affected (a) personal data only",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-HC-MC-230a.2.4",
+    "Topic": "Customer Privacy & Technology Standards",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(3) Number of customers affected (b) personal health data",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-HC-MC-230a.2.5",
+    "Topic": "Customer Privacy & Technology Standards",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total amount of monetary losses as a result of legal proceedings associated with data security and privacy",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "SASB-HC-MC-230a.3",
+    "Topic": "Customer Privacy & Technology Standards",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of total health care insurance premiums spent directly on medical claims and efforts to improve the quality of care",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-HC-MC-240a.1",
+    "Topic": "Access to Coverage",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of policies and practices regarding customer access to coverage",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-HC-MC-240a.4",
+    "Topic": "Access to Coverage",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Enrolee retention rate by plan type",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-HC-MC-250a.2",
+    "Topic": "Plan Performance",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of claims denied that were appealed by customers and ultimately reversed",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-HC-MC-250a.3",
+    "Topic": "Plan Performance",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Plan enrolee grievance rate",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-HC-MC-250a.4",
+    "Topic": "Plan Performance",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of plan performance and ratings for offered plan types, by region",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-HC-MC-250a.5",
+    "Topic": "Plan Performance",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of enrolees in wellness programs by type: (1) diet and nutrition",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-HC-MC-260a.1.1",
+    "Topic": "Improved Outcomes",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of enrolees in wellness programs by type: (2) exercise",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-HC-MC-260a.1.2",
+    "Topic": "Improved Outcomes",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of enrolees in wellness programs by type: (3) stress management",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-HC-MC-260a.1.3",
+    "Topic": "Improved Outcomes",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of enrolees in wellness programs by type: (4) mental health",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-HC-MC-260a.1.4",
+    "Topic": "Improved Outcomes",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of enrolees in wellness programs by type: (5) smoking or alcohol cessation",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-HC-MC-260a.1.5",
+    "Topic": "Improved Outcomes",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of enrolees in wellness programs by type: (6) other",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-HC-MC-260a.1.6",
+    "Topic": "Improved Outcomes",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Discussion of initiatives and programmes to maintain and improve enrolee health",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-HC-MC-260a.4",
+    "Topic": "Improved Outcomes",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Discussion of the strategy to address the effects of climate change on business operations and how specific risks presented by changes in the geographical incidence, morbidity and mortality of illnesses and diseases are incorporated into risk models",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-HC-MC-450a.1",
+    "Topic": "Climate Change Impacts on Human Health",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of enrollees by plan type",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-HC-MC-000.A",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

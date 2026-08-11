@@ -1,0 +1,52 @@
+{
+  "company_id": "L000000044",
+  "asx_code": "MEL",
+  "company_name": "METGASCO LTD",
+  "report_year": "2025",
+  "report_type": "annual",
+  "file_name": "L000000044_MEL_FY2025_annual.pdf",
+  "sasb_industry": "Oil & Gas – Exploration & Production",
+  "AASB_S2": {
+    "coverage_score": 11.63,
+    "depth_score": 25.0,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 52.8,
+    "comparability_reporting_consistency_score": 0.0,
+    "AASB_S2_score": 21.11,
+    "item_count": 236
+  },
+  "AASB_S1": {
+    "coverage_score": 18.06,
+    "depth_score": 40.62,
+    "quantification_targetability_score": 33.33,
+    "verifiability_internal_accuracy_score": 57.5,
+    "comparability_reporting_consistency_score": 2.68,
+    "AASB_S1_score": 33.95,
+    "item_count": 155
+  },
+  "SASB": {
+    "coverage_score": 9.65,
+    "depth_score": 31.82,
+    "quantification_targetability_score": 5.0,
+    "verifiability_internal_accuracy_score": 59.55,
+    "comparability_reporting_consistency_score": 13.64,
+    "SASB_score": 26.03,
+    "item_count": 62
+  },
+  "GRI": {
+    "coverage_score": 11.84,
+    "depth_score": 33.33,
+    "quantification_targetability_score": 20.0,
+    "verifiability_internal_accuracy_score": 53.7,
+    "comparability_reporting_consistency_score": 9.26,
+    "GRI_score": 27.98,
+    "item_count": 117
+  },
+  "overall_score": 24.21,
+  "overall_coverage_score": 12.42,
+  "overall_depth_score": 28.86,
+  "overall_quantification_targetability_score": 7.5,
+  "overall_verifiability_internal_accuracy_score": 54.27,
+  "overall_comparability_reporting_consistency_score": 2.69,
+  "has_gri": true
+}

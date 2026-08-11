@@ -1,0 +1,52 @@
+{
+  "company_id": "L000000027",
+  "asx_code": "ALD",
+  "company_name": "AMPOL LIMITED",
+  "report_year": "2025",
+  "report_type": "annual",
+  "file_name": "L000000027_ALD_FY2025_annual.pdf",
+  "sasb_industry": "Oil & Gas – Refining & Marketing",
+  "AASB_S2": {
+    "coverage_score": 50.7,
+    "depth_score": 65.14,
+    "quantification_targetability_score": 34.29,
+    "verifiability_internal_accuracy_score": 67.31,
+    "comparability_reporting_consistency_score": 11.61,
+    "AASB_S2_score": 50.55,
+    "item_count": 236
+  },
+  "AASB_S1": {
+    "coverage_score": 49.01,
+    "depth_score": 57.86,
+    "quantification_targetability_score": 7.5,
+    "verifiability_internal_accuracy_score": 63.57,
+    "comparability_reporting_consistency_score": 4.29,
+    "AASB_S1_score": 41.64,
+    "item_count": 155
+  },
+  "SASB": {
+    "coverage_score": 22.73,
+    "depth_score": 37.5,
+    "quantification_targetability_score": 14.0,
+    "verifiability_internal_accuracy_score": 65.0,
+    "comparability_reporting_consistency_score": 32.14,
+    "SASB_score": 35.45,
+    "item_count": 33
+  },
+  "GRI": {
+    "coverage_score": 25.22,
+    "depth_score": 61.57,
+    "quantification_targetability_score": 41.67,
+    "verifiability_internal_accuracy_score": 61.48,
+    "comparability_reporting_consistency_score": 16.2,
+    "GRI_score": 43.94,
+    "item_count": 117
+  },
+  "overall_score": 47.04,
+  "overall_coverage_score": 45.1,
+  "overall_depth_score": 60.93,
+  "overall_quantification_targetability_score": 28.98,
+  "overall_verifiability_internal_accuracy_score": 65.93,
+  "overall_comparability_reporting_consistency_score": 13.02,
+  "has_gri": true
+}

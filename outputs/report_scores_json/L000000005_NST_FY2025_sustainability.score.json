@@ -1,0 +1,52 @@
+{
+  "company_id": "L000000005",
+  "asx_code": "NST",
+  "company_name": "NORTHERN STAR RESOURCES LTD",
+  "report_year": "2025",
+  "report_type": "sustainability",
+  "file_name": "L000000005_NST_FY2025_sustainability.pdf",
+  "sasb_industry": "Metals & Mining",
+  "AASB_S2": {
+    "coverage_score": 50.47,
+    "depth_score": 66.15,
+    "quantification_targetability_score": 24.0,
+    "verifiability_internal_accuracy_score": 65.13,
+    "comparability_reporting_consistency_score": 16.03,
+    "AASB_S2_score": 48.53,
+    "item_count": 236
+  },
+  "AASB_S1": {
+    "coverage_score": 46.27,
+    "depth_score": 65.76,
+    "quantification_targetability_score": 17.78,
+    "verifiability_internal_accuracy_score": 64.28,
+    "comparability_reporting_consistency_score": 9.42,
+    "AASB_S1_score": 45.29,
+    "item_count": 155
+  },
+  "SASB": {
+    "coverage_score": 34.93,
+    "depth_score": 80.62,
+    "quantification_targetability_score": 23.75,
+    "verifiability_internal_accuracy_score": 67.0,
+    "comparability_reporting_consistency_score": 40.88,
+    "SASB_score": 50.44,
+    "item_count": 68
+  },
+  "GRI": {
+    "coverage_score": 44.4,
+    "depth_score": 83.33,
+    "quantification_targetability_score": 28.37,
+    "verifiability_internal_accuracy_score": 69.62,
+    "comparability_reporting_consistency_score": 30.9,
+    "GRI_score": 53.94,
+    "item_count": 132
+  },
+  "overall_score": 48.78,
+  "overall_coverage_score": 47.67,
+  "overall_depth_score": 69.26,
+  "overall_quantification_targetability_score": 23.48,
+  "overall_verifiability_internal_accuracy_score": 65.64,
+  "overall_comparability_reporting_consistency_score": 19.01,
+  "has_gri": true
+}

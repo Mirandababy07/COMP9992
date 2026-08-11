@@ -1,0 +1,52 @@
+{
+  "company_id": "L000000051",
+  "asx_code": "MP1",
+  "company_name": "MEGAPORT LIMITED",
+  "report_year": "2024",
+  "report_type": "annual",
+  "file_name": "L000000051_MP1_FY2024_annual.pdf",
+  "sasb_industry": "Software & IT Services",
+  "AASB_S2": {
+    "coverage_score": 8.14,
+    "depth_score": 54.29,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 53.29,
+    "comparability_reporting_consistency_score": 0.0,
+    "AASB_S2_score": 26.21,
+    "item_count": 236
+  },
+  "AASB_S1": {
+    "coverage_score": 12.9,
+    "depth_score": 48.12,
+    "quantification_targetability_score": 6.67,
+    "verifiability_internal_accuracy_score": 52.75,
+    "comparability_reporting_consistency_score": 0.0,
+    "AASB_S1_score": 27.37,
+    "item_count": 155
+  },
+  "SASB": {
+    "coverage_score": 8.33,
+    "depth_score": 60.0,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 61.0,
+    "comparability_reporting_consistency_score": 20.0,
+    "SASB_score": 31.33,
+    "item_count": 36
+  },
+  "GRI": {
+    "coverage_score": 0.0,
+    "depth_score": 0.0,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 0.0,
+    "comparability_reporting_consistency_score": 0.0,
+    "GRI_score": 0.0,
+    "item_count": 0
+  },
+  "overall_score": 27.21,
+  "overall_coverage_score": 9.12,
+  "overall_depth_score": 53.91,
+  "overall_quantification_targetability_score": 1.33,
+  "overall_verifiability_internal_accuracy_score": 54.34,
+  "overall_comparability_reporting_consistency_score": 3.0,
+  "has_gri": false
+}

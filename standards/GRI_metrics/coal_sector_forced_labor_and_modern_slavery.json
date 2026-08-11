@@ -1,0 +1,32 @@
+[
+  {
+    "Metric": "Management of material topics (management approach)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-12.17.1",
+    "Topic": "Forced labor and modern slavery",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Operations and suppliers at significant risk for incidents of forced or compulsory labor (count)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count",
+    "Code": "GRI-409-12.17.2",
+    "Topic": "Forced labor and modern slavery",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "New suppliers that were screened using social criteria (describe key policies, actions, scope, and outcomes)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-414-12.17.3",
+    "Topic": "Forced labor and modern slavery",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

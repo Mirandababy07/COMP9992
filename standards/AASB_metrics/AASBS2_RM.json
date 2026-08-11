@@ -1,0 +1,252 @@
+[
+  {
+    "Metric": "Processes used to identify climate-related risks disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RM-01",
+    "Topic": "Climate Risk Management",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Processes used to assess climate-related risks disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RM-02",
+    "Topic": "Climate Risk Management",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Processes used to prioritise climate-related risks disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RM-03",
+    "Topic": "Climate Risk Management",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Processes used to monitor climate-related risks disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RM-04",
+    "Topic": "Climate Risk Management",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Inputs and parameters used in processes to identify, assess, prioritise and monitor climate-related risks disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RM-05",
+    "Topic": "Climate Risk Management",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Whether climate-related scenario analysis informs identification of climate-related risks disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RM-06A",
+    "Topic": "Climate Risk Management",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "How climate-related scenario analysis informs identification of climate-related risks disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RM-06B",
+    "Topic": "Climate Risk Management",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Criteria used to assess nature of climate-related risks disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RM-07",
+    "Topic": "Climate Risk Management",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Criteria used to assess likelihood of climate-related risks disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RM-08",
+    "Topic": "Climate Risk Management",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Criteria used to assess magnitude of climate-related risks disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RM-09",
+    "Topic": "Climate Risk Management",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Whether climate-related risks are prioritised relative to other types of risk disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RM-10A",
+    "Topic": "Climate Risk Management",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "How climate-related risks are prioritised relative to other types of risk disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RM-10B",
+    "Topic": "Climate Risk Management",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Whether climate-related risks are monitored disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RM-11A",
+    "Topic": "Climate Risk Management",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "How climate-related risks are monitored disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RM-11B",
+    "Topic": "Climate Risk Management",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Whether climate risk processes changed compared with the previous reporting period disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RM-12A",
+    "Topic": "Climate Risk Management",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "How climate risk processes changed compared with the previous reporting period disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RM-12B",
+    "Topic": "Climate Risk Management",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Processes used to identify climate-related opportunities disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RM-13",
+    "Topic": "Climate Risk Management",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Processes used to assess climate-related opportunities disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RM-14",
+    "Topic": "Climate Risk Management",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Processes used to prioritise climate-related opportunities disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RM-15",
+    "Topic": "Climate Risk Management",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Processes used to monitor climate-related opportunities disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RM-16",
+    "Topic": "Climate Risk Management",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Whether climate-related scenario analysis informs identification of climate-related opportunities disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RM-17A",
+    "Topic": "Climate Risk Management",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "How climate-related scenario analysis informs identification of climate-related opportunities disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RM-17B",
+    "Topic": "Climate Risk Management",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Extent to which processes for identifying assessing prioritising and monitoring climate-related risks and opportunities are integrated into the overall risk management process disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RM-18",
+    "Topic": "Climate Risk Management",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "How processes for identifying assessing prioritising and monitoring climate-related risks and opportunities are integrated into the overall risk management process disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RM-19",
+    "Topic": "Climate Risk Management",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Integrated risk management disclosures used to avoid unnecessary duplication disclosed if applicable",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RM-20",
+    "Topic": "Climate Risk Management",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

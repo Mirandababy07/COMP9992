@@ -1,0 +1,52 @@
+{
+  "company_id": "L000000155",
+  "asx_code": "BXB",
+  "company_name": "BRAMBLES LIMITED",
+  "report_year": "2025",
+  "report_type": "sustainability",
+  "file_name": "L000000155_BXB_FY2025_sustainability.pdf",
+  "sasb_industry": "Professional & Commercial Services",
+  "AASB_S2": {
+    "coverage_score": 40.81,
+    "depth_score": 50.9,
+    "quantification_targetability_score": 35.79,
+    "verifiability_internal_accuracy_score": 55.99,
+    "comparability_reporting_consistency_score": 12.57,
+    "AASB_S2_score": 42.8,
+    "item_count": 236
+  },
+  "AASB_S1": {
+    "coverage_score": 46.29,
+    "depth_score": 62.87,
+    "quantification_targetability_score": 24.0,
+    "verifiability_internal_accuracy_score": 63.68,
+    "comparability_reporting_consistency_score": 8.82,
+    "AASB_S1_score": 45.75,
+    "item_count": 155
+  },
+  "SASB": {
+    "coverage_score": 26.19,
+    "depth_score": 13.64,
+    "quantification_targetability_score": 50.0,
+    "verifiability_internal_accuracy_score": 54.09,
+    "comparability_reporting_consistency_score": 50.0,
+    "SASB_score": 37.8,
+    "item_count": 22
+  },
+  "GRI": {
+    "coverage_score": 0.0,
+    "depth_score": 0.0,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 0.0,
+    "comparability_reporting_consistency_score": 0.0,
+    "GRI_score": 0.0,
+    "item_count": 0
+  },
+  "overall_score": 42.64,
+  "overall_coverage_score": 39.72,
+  "overall_depth_score": 47.7,
+  "overall_quantification_targetability_score": 35.56,
+  "overall_verifiability_internal_accuracy_score": 57.24,
+  "overall_comparability_reporting_consistency_score": 17.44,
+  "has_gri": false
+}

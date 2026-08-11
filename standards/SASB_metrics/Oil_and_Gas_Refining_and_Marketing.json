@@ -1,0 +1,332 @@
+[
+  {
+    "Metric": "(1) Gross global Scope 1 emissions",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t) CO2-e",
+    "Code": "SASB-EM-RM-110a.1.1",
+    "Topic": "Greenhouse Gas Emissions",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) Percentage covered under emissions-limiting regulations",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-EM-RM-110a.1.2",
+    "Topic": "Greenhouse Gas Emissions",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Discussion of long- and short-term strategy or plan to manage Scope 1 emissions, emissions reduction targets, and an analysis of performance against those targets",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-EM-RM-110a.2",
+    "Topic": "Greenhouse Gas Emissions",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Air emissions of the following pollutants: (1) NOx (excluding N2O)",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-EM-RM-120a.1.1",
+    "Topic": "Air Quality",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Air emissions of the following pollutants: (2) SOx",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-EM-RM-120a.1.2",
+    "Topic": "Air Quality",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Air emissions of the following pollutants: (3) particulate matter (PM10)",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-EM-RM-120a.1.3",
+    "Topic": "Air Quality",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Air emissions of the following pollutants: (4) H2S",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-EM-RM-120a.1.4",
+    "Topic": "Air Quality",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Air emissions of the following pollutants: (5) volatile organic compounds (VOCs)",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-EM-RM-120a.1.5",
+    "Topic": "Air Quality",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of refineries in or near areas of dense population",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-EM-RM-120a.2",
+    "Topic": "Air Quality",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Total water withdrawn",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Thousand cubic metres (m3), Percentage (%)",
+    "Code": "SASB-EM-RM-140a.1.1",
+    "Topic": "Water Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) Total water consumed; percentage of each in regions with High or Extremely High Baseline Water Stress",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Thousand cubic metres (m3), Percentage (%)",
+    "Code": "SASB-EM-RM-140a.1.2",
+    "Topic": "Water Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of incidents of non-compliance associated with water quality permits, standards, and regulations",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-EM-RM-140a.2",
+    "Topic": "Water Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Amount of hazardous waste generated",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t), Percentage (%)",
+    "Code": "SASB-EM-RM-150a.1.1",
+    "Topic": "Hazardous Materials Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) Percentage recycled",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t), Percentage (%)",
+    "Code": "SASB-EM-RM-150a.1.2",
+    "Topic": "Hazardous Materials Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Number of underground storage tanks (USTs)",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Percentage (%)",
+    "Code": "SASB-EM-RM-150a.2.1",
+    "Topic": "Hazardous Materials Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) Number of UST releases requiring clean up",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Percentage (%)",
+    "Code": "SASB-EM-RM-150a.2.2",
+    "Topic": "Hazardous Materials Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(3) Percentage in jurisdictions with UST financial assurance funds",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Percentage (%)",
+    "Code": "SASB-EM-RM-150a.2.3",
+    "Topic": "Hazardous Materials Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Total recordable incident rate (TRIR) for (a) direct employees",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-EM-RM-320a.1.1",
+    "Topic": "Workforce Health & Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Total recordable incident rate (TRIR) for (b) contract employees",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-EM-RM-320a.1.2",
+    "Topic": "Workforce Health & Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) Fatality rate for (a) direct employees",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-EM-RM-320a.1.3",
+    "Topic": "Workforce Health & Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) Fatality rate for (b) contract employees",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-EM-RM-320a.1.4",
+    "Topic": "Workforce Health & Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(3) Near miss frequency rate (NMFR) for (a) direct employees",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-EM-RM-320a.1.5",
+    "Topic": "Workforce Health & Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(3) Near miss frequency rate (NMFR) for (b) contract employees",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-EM-RM-320a.1.6",
+    "Topic": "Workforce Health & Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Discussion of management systems used to integrate a culture of safety",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-EM-RM-320a.2",
+    "Topic": "Workforce Health & Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total addressable market and share of market for advanced biofuels and associated infrastructure",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency, Percentage (%)",
+    "Code": "SASB-EM-RM-410a.2",
+    "Topic": "Product Specifications & Clean Fuel Blends",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Volumes of renewable fuels for fuel blending: (1) net amount produced",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Barrels of oil equivalent (BOE)",
+    "Code": "SASB-EM-RM-410a.3.1",
+    "Topic": "Product Specifications & Clean Fuel Blends",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Volumes of renewable fuels for fuel blending: (2) net amount purchased",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Barrels of oil equivalent (BOE)",
+    "Code": "SASB-EM-RM-410a.3.2",
+    "Topic": "Product Specifications & Clean Fuel Blends",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total amount of monetary losses as a result of legal proceedings associated with price fixing or price manipulation",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "SASB-EM-RM-520a.1",
+    "Topic": "Pricing Integrity & Transparency",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Discussion of corporate positions related to government regulations or policy proposals that address environmental and social factors affecting the industry",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-EM-RM-530a.1",
+    "Topic": "Management of the Legal & Regulatory Environment",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Process Safety Event (PSE) rates for Loss of Primary Containment (LOPC) of greater consequence (Tier 1)",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-EM-RM-540a.1.1",
+    "Topic": "Critical Incident Risk Management",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Process Safety Event (PSE) rates for Loss of Primary Containment (LOPC) of lesser consequence (Tier 2)",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-EM-RM-540a.1.2",
+    "Topic": "Critical Incident Risk Management",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Challenges to Safety Systems indicator rate (Tier 3)",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-EM-RM-540a.2",
+    "Topic": "Critical Incident Risk Management",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Discussion of measurement of Operating Discipline and Management System Performance through Tier 4 Indicators",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-EM-RM-540a.3",
+    "Topic": "Critical Incident Risk Management",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

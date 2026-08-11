@@ -1,0 +1,1121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ESG Database Viewer</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <style>
+    :root {
+      --bg: #f4f8f6;
+      --panel: #fff;
+      --text: #1a1f2e;
+      --muted: #5c6578;
+      --border: #d8e3dc;
+      --accent: #067647;
+      --accent-soft: #ecfdf3;
+      --up: #067647;
+      --down: #b42318;
+      --flat: #5c6578;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, sans-serif; background: var(--bg); color: var(--text); }
+    header {
+      background: var(--panel);
+      border-bottom: 1px solid var(--border);
+      padding: 16px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 { margin: 0; font-size: 1.25rem; }
+    .stats { color: var(--muted); font-size: 0.875rem; }
+    .layout { display: grid; grid-template-columns: 260px 1fr; min-height: calc(100vh - 57px); }
+    aside { background: var(--panel); border-right: 1px solid var(--border); padding: 16px; }
+    main { padding: 20px 24px; overflow-x: auto; }
+    .mode-btn {
+      display: block; width: 100%; text-align: left;
+      padding: 10px 12px; margin-bottom: 6px;
+      border: 1px solid var(--border); background: var(--panel);
+      border-radius: 8px; cursor: pointer; font-size: 0.875rem;
+    }
+    .mode-btn.active { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); font-weight: 600; }
+    .mode-desc { font-size: 0.75rem; color: var(--muted); margin: -2px 0 10px 2px; }
+    .panel { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 16px; margin-bottom: 16px; }
+    .panel h2 { margin: 0 0 12px; font-size: 1rem; }
+    .form-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 12px; }
+    label { display: block; font-size: 0.75rem; color: var(--muted); margin-bottom: 4px; }
+    input, select { width: 100%; padding: 8px 10px; border: 1px solid var(--border); border-radius: 6px; font-size: 0.875rem; }
+    input[type="checkbox"] { width: auto; accent-color: var(--accent); }
+    button.primary { margin-top: 12px; background: var(--accent); color: #fff; border: 0; border-radius: 6px; padding: 10px 16px; cursor: pointer; }
+    button.secondary { background: var(--panel); border: 1px solid var(--border); border-radius: 6px; padding: 10px 16px; cursor: pointer; margin-top: 24px; }
+    .hint { color: var(--muted); font-size: 0.75rem; line-height: 1.4; margin-top: 6px; }
+    .detail-link {
+      background: none;
+      border: none;
+      color: var(--accent);
+      cursor: pointer;
+      font-size: 0.875rem;
+      text-decoration: underline;
+      padding: 0;
+    }
+    .detail-link:hover { opacity: 0.85; }
+    .detail-link:disabled { color: var(--muted); cursor: default; text-decoration: none; opacity: 1; }
+    td.detail-cell { white-space: nowrap; }
+    .full-width { grid-column: 1 / -1; }
+    .picker-row { display: flex; gap: 12px; align-items: flex-end; flex-wrap: wrap; grid-column: 1 / -1; }
+    .picker-row > div { flex: 1; min-width: 160px; }
+    .tag-list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; min-height: 32px; }
+    .tag { display: inline-flex; align-items: center; gap: 6px; background: var(--accent-soft); border: 1px solid var(--border); border-radius: 999px; padding: 6px 10px; font-size: 0.8125rem; }
+    .tag button { border: 0; background: transparent; cursor: pointer; color: var(--muted); font-size: 1rem; padding: 0; }
+    .options-field { min-width: 260px; }
+    .checkbox-row { display: flex; align-items: center; gap: 8px; font-size: 0.875rem; cursor: pointer; white-space: nowrap; margin-top: 2px; }
+    .cards { display: flex; flex-direction: column; gap: 12px; margin-bottom: 16px; }
+    .cards > h3 { margin: 0; font-size: 14px; color: var(--muted); }
+    .card-row { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; }
+    .card { background: var(--accent-soft); border-radius: 8px; padding: 12px; }
+    .card .label { font-size: 0.75rem; color: var(--muted); }
+    .card .value { font-size: 1.25rem; font-weight: 600; margin-top: 4px; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.8125rem; }
+    th, td { border-bottom: 1px solid var(--border); padding: 8px 10px; text-align: left; vertical-align: top; }
+    th { background: #f6fbf8; position: sticky; top: 0; }
+    th.split, td.split { border-left: 2px solid var(--border); padding-left: 14px; }
+    th.num, td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    td.company { max-width: 180px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    td.wrap, th.wrap { min-width: 260px; max-width: 420px; white-space: normal; line-height: 1.45; }
+    .table-wrap { max-height: min(75vh, 880px); overflow: auto; border: 1px solid var(--border); border-radius: 8px; }
+    .error { color: #b42318; padding: 12px; background: #fef3f2; border-radius: 8px; }
+    .chart-box { height: 320px; min-height: 320px; max-height: 720px; margin-bottom: 16px; }
+    .chart-note { font-size: 0.75rem; color: var(--muted); margin: -8px 0 12px; }
+    .delta-up { color: var(--up); font-weight: 600; }
+    .delta-down { color: var(--down); font-weight: 600; }
+    .yoy-tip {
+      position: fixed;
+      z-index: 1000;
+      background: #1a1f2e;
+      color: #fff;
+      padding: 10px 12px;
+      border-radius: 8px;
+      font-size: 0.8125rem;
+      line-height: 1.55;
+      pointer-events: none;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.18);
+      font-variant-numeric: tabular-nums;
+    }
+    .yoy-tip .tip-title { font-weight: 600; margin-bottom: 4px; }
+    .yoy-tip .delta-up { color: #6ce9a6; }
+    .yoy-tip .delta-down { color: #fda29b; }
+    td.yoy-delta { cursor: help; }
+    #chartTip {
+      min-width: 340px;
+      max-width: min(420px, 92vw);
+      max-height: min(70vh, 520px);
+      overflow-y: auto;
+      line-height: 1.5;
+    }
+    #chartTip .muted { color: #a8b0bd; font-size: 0.75rem; }
+    .hidden { display: none !important; }
+    @media (max-width: 900px) {
+      .layout { grid-template-columns: 1fr; }
+      aside { border-right: 0; border-bottom: 1px solid var(--border); }
+      .card-row { grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ESG Database Viewer</h1>
+    <div class="stats" id="headerStats"></div>
+  </header>
+  <div class="layout">
+    <aside id="modeNav"></aside>
+    <main>
+      <section class="panel">
+        <h2 id="modeTitle">Query</h2>
+        <div class="form-grid" id="formFields"></div>
+        <button class="primary" id="runBtn">Run query</button>
+      </section>
+      <div id="errorBox" class="error hidden"></div>
+      <div class="cards hidden" id="summaryCards"></div>
+      <div class="chart-box hidden" id="chartWrap"><canvas id="scoreChart"></canvas></div>
+      <div class="chart-note hidden" id="chartNote"></div>
+      <section class="panel">
+        <h2><span id="resultTitle">Results</span> <span id="resultCount" class="stats"></span></h2>
+        <div class="table-wrap">
+          <table id="resultTable"><thead></thead><tbody></tbody></table>
+        </div>
+      </section>
+    </main>
+  </div>
+  <div id="yoyTip" class="yoy-tip hidden" aria-hidden="true"></div>
+  <div id="chartTip" class="yoy-tip hidden" aria-hidden="true"></div>
+
+  <script>
+    const MODES = [
+      { id: "report", label: "Report scores", desc: "Compare reports by ASX and year" },
+      { id: "yoy_compare", label: "YoY compare", desc: "Same company, two years" },
+      { id: "avg_scores", label: "Average scores", desc: "Filtered averages" },
+      { id: "score_ranking", label: "Score ranking", desc: "Rank by score metric" },
+      { id: "industry_scores", label: "Industry scores", desc: "Compare industries" },
+      { id: "code_compare", label: "Code compare", desc: "One metric code across reports" },
+      { id: "low_items", label: "Low disclosure items", desc: "Lowest-disclosure metrics in sample" },
+      { id: "item_detail", label: "Item detail", desc: "Item-level rows" },
+    ];
+
+    const YOY_METRICS = [
+      "overall_score", "aasb_s2_score", "aasb_s1_score", "sasb_score", "gri_score",
+      "overall_coverage_score", "overall_depth_score",
+      "overall_quantification_targetability_score",
+      "overall_verifiability_internal_accuracy_score",
+      "overall_comparability_reporting_consistency_score",
+    ];
+    const ID_COLS = ["asx_code", "company_name", "report_year", "report_type", "sasb_industry"];
+    const YOY_ID_COLS = ["asx_code", "company_name", "report_type_from", "report_type_to", "sasb_industry"];
+    const SCORE_COLS = [
+      "overall_score", "aasb_s2_score", "aasb_s1_score", "sasb_score", "gri_score",
+      "overall_coverage_score", "overall_depth_score",
+      "overall_quantification_targetability_score",
+      "overall_verifiability_internal_accuracy_score",
+      "overall_comparability_reporting_consistency_score",
+    ];
+    const INDUSTRY_CHART_METRICS = [
+      { key: "overall_score", label: "Overall" },
+      { key: "aasb_s2_score", label: "AASB S2" },
+      { key: "aasb_s1_score", label: "AASB S1" },
+      { key: "sasb_score", label: "SASB" },
+      { key: "gri_score", label: "GRI" },
+    ];
+    const INDUSTRY_PALETTE = ["#067647", "#2563eb", "#d97706", "#7c3aed", "#db2777", "#0891b2"];
+    const LOW_METRIC_COLS = [
+      "rank", "framework", "code", "metric", "expected_count",
+      "not_disclosed_count", "partially_disclosed_count", "disclosed_count",
+      "high_quality_disclosed_count", "avg_disclosure_score",
+    ];
+    const ITEM_COLS = [
+      "asx_code", "company_name", "report_year", "report_type", "framework", "code", "metric",
+      "disclosure", "expected", "value", "report_unit", "page", "context",
+    ];
+    const ITEM_FLAG_COLS = [
+      "depth_definition_present", "depth_boundary_present", "depth_method_present", "depth_disaggregation_present",
+      "quant_baseline_present", "quant_target_present", "quant_time_series_present",
+      "accuracy_internal_consistency_present", "accuracy_external_assurance_present",
+      "comp_standardized_metric_present", "comp_time_series_present",
+    ];
+    const LABELS = {
+      asx_code: "ASX", company_name: "Company", report_year: "Year", report_type: "Type",
+      report_type_from: "Type (from)", report_type_to: "Type (to)",
+      sasb_industry: "Industry", framework: "Framework", code: "Code", metric: "Metric",
+      disclosure: "Disclosure", expected: "Expected", value: "Value", report_unit: "Unit",
+      page: "Page", context: "Context",
+      overall_score: "Overall", aasb_s2_score: "AASB S2", aasb_s1_score: "AASB S1",
+      sasb_score: "SASB", gri_score: "GRI",
+      overall_coverage_score: "Coverage", overall_depth_score: "Depth",
+      overall_quantification_targetability_score: "QT",
+      overall_verifiability_internal_accuracy_score: "VI",
+      overall_comparability_reporting_consistency_score: "CR",
+      dimension_score: "Dimension",
+      score_value: "Score",
+      coverage: "Coverage", depth: "Depth", qt: "QT", vi: "VI", cr: "CR",
+      depth_definition_present: "Depth def", depth_boundary_present: "Depth boundary",
+      depth_method_present: "Depth method", depth_disaggregation_present: "Depth disagg",
+      quant_baseline_present: "Quant baseline", quant_target_present: "Quant target",
+      quant_time_series_present: "Quant series",
+      accuracy_internal_consistency_present: "Acc internal",
+      accuracy_external_assurance_present: "Acc assurance",
+      comp_standardized_metric_present: "Comp metric", comp_time_series_present: "Comp series",
+      rank: "Rank",
+      expected_count: "Expected Reports",
+      not_disclosed_count: "Not Disclosed",
+      partially_disclosed_count: "Partially Disclosed",
+      disclosed_count: "Disclosed",
+      high_quality_disclosed_count: "High-quality Disclosed",
+      avg_disclosure_score: "Average Disclosure Score",
+    };
+    const HIDE = new Set(["company_id", "file_name"]);
+    const SCORE_FIELD_OPTS = [
+      { id: "overall", label: "Overall" },
+      { id: "aasb_s2", label: "AASB S2" },
+      { id: "aasb_s1", label: "AASB S1" },
+      { id: "sasb", label: "SASB" },
+      { id: "gri", label: "GRI" },
+      { id: "coverage", label: "Coverage" },
+      { id: "depth", label: "Depth" },
+      { id: "qt", label: "QT" },
+      { id: "vi", label: "VI" },
+      { id: "cr", label: "CR" },
+    ];
+    const CHART_MODES = new Set(["report", "avg_scores", "yoy_compare", "score_ranking", "industry_scores", "low_items"]);
+    const DETAIL_TABLE_MODES = new Set(["report", "avg_scores", "score_ranking", "industry_scores"]);
+    const ITEM_DETAIL_ALL_LIMIT = 5000;
+    const MAX_CHART = 60;
+
+    let meta = {};
+    let mode = "report";
+    let chart = null;
+    let pairs = [];
+    let industryTags = [];
+    let rows = [];
+    let filtered = false;
+    let scoreField = "overall";
+    let rankOrder = "highest";
+    let pendingItemDetail = null;
+    let itemDetailFileName = "";
+    let yoyChartMetric = "overall_score";
+    let yoyYears = { from: "2024", to: "2025" };
+
+    const $ = id => document.getElementById(id);
+    const cssVar = name => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+
+    function deltaBarColor(v) {
+      if (v == null) return cssVar("--flat");
+      if (v > 0.005) return cssVar("--up");
+      if (v < -0.005) return cssVar("--down");
+      return cssVar("--flat");
+    }
+
+    function scoreFieldLabel(fieldId) {
+      return SCORE_FIELD_OPTS.find(o => o.id === fieldId)?.label || fieldId;
+    }
+
+    function label(col) {
+      if (col === "_detail") return "Detail";
+      if (col === "score_value" && mode === "score_ranking") return scoreFieldLabel(scoreField);
+      return LABELS[col] || col;
+    }
+
+    function isNumCol(col) {
+      return SCORE_COLS.includes(col) || col.endsWith("_from") || col.endsWith("_to") || col.endsWith("_delta")
+        || col === "score_value" || col === "dimension_score" || col === "overall_score"
+        || col === "rank" || col.endsWith("_count") || col === "avg_disclosure_score";
+    }
+
+    function yoyTableCols() {
+      const cols = [...YOY_ID_COLS];
+      for (const m of YOY_METRICS) {
+        LABELS[`${m}_delta`] = `Δ ${label(m)}`;
+        cols.push(`${m}_delta`);
+      }
+      return cols;
+    }
+
+    function fmtScore(v) {
+      return v == null ? "-" : Number(v).toFixed(2);
+    }
+
+    function shortIndustry(name, max = 24) {
+      if (!name || name.length <= max) return name;
+      return name.slice(0, max - 1) + "…";
+    }
+
+    function computeIndustryAverages(data) {
+      const map = new Map();
+      for (const r of data) {
+        const k = r.sasb_industry || "Unknown";
+        if (!map.has(k)) {
+          map.set(k, {
+            industry: k,
+            n: 0,
+            sums: Object.fromEntries(INDUSTRY_CHART_METRICS.map(m => [m.key, 0])),
+          });
+        }
+        const e = map.get(k);
+        e.n += 1;
+        for (const m of INDUSTRY_CHART_METRICS) e.sums[m.key] += Number(r[m.key]) || 0;
+      }
+      return [...map.values()].map(e => {
+        const out = { industry: e.industry, report_count: e.n };
+        for (const m of INDUSTRY_CHART_METRICS) out[m.key] = e.sums[m.key] / e.n;
+        return out;
+      }).sort((a, b) => a.industry.localeCompare(b.industry));
+    }
+
+    function industryChartYScale(avgs) {
+      let lo = Infinity;
+      let hi = -Infinity;
+      for (const a of avgs) {
+        for (const m of INDUSTRY_CHART_METRICS) {
+          const v = a[m.key];
+          if (v != null && !Number.isNaN(v)) {
+            lo = Math.min(lo, v);
+            hi = Math.max(hi, v);
+          }
+        }
+      }
+      if (!Number.isFinite(lo)) return { min: 0, max: 100, step: 10 };
+      const pad = Math.max(1.5, (hi - lo) * 0.12 || 2);
+      const min = Math.max(0, Math.floor((lo - pad) * 2) / 2);
+      const max = Math.min(100, Math.ceil((hi + pad) * 2) / 2);
+      const span = max - min;
+      const step = span <= 8 ? 1 : span <= 20 ? 2 : 5;
+      return { min, max, step };
+    }
+
+    function paintIndustryChart(data) {
+      const wrap = $("chartWrap");
+      const note = $("chartNote");
+      const avgs = computeIndustryAverages(data);
+      if (!avgs.length) {
+        wrap.classList.add("hidden");
+        note.classList.add("hidden");
+        if (chart) { chart.destroy(); chart = null; }
+        return;
+      }
+      const yScale = industryChartYScale(avgs);
+      note.textContent = `Industry averages by metric (Y ${yScale.min}–${yScale.max}). Table below lists reports.`;
+      note.classList.remove("hidden");
+      wrap.style.height = "380px";
+      wrap.classList.remove("hidden");
+      if (chart) chart.destroy();
+      const tipEl = $("chartTip");
+      tipEl.classList.add("hidden");
+      chart = new Chart($("scoreChart"), {
+        type: "bar",
+        data: {
+          labels: INDUSTRY_CHART_METRICS.map(m => m.label),
+          datasets: avgs.map((a, i) => ({
+            label: a.industry,
+            data: INDUSTRY_CHART_METRICS.map(m => a[m.key]),
+            backgroundColor: INDUSTRY_PALETTE[i % INDUSTRY_PALETTE.length],
+          })),
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          interaction: { mode: "index", intersect: false },
+          plugins: {
+            legend: { display: true, position: "bottom" },
+            tooltip: {
+              enabled: false,
+              external(ctx) {
+                const { chart, tooltip } = ctx;
+                if (tooltip.opacity === 0) {
+                  tipEl.classList.add("hidden");
+                  tipEl.setAttribute("aria-hidden", "true");
+                  return;
+                }
+                const mi = tooltip.dataPoints[0]?.dataIndex;
+                const m = INDUSTRY_CHART_METRICS[mi];
+                if (!m) return;
+                const rows = avgs
+                  .map(a => ({ name: a.industry, score: a[m.key], n: a.report_count }))
+                  .filter(a => m.key !== "gri_score" || (a.score != null && a.score > 0.005))
+                  .sort((a, b) => (b.score ?? 0) - (a.score ?? 0));
+                const body = rows.length
+                  ? rows.map(a =>
+                    `<div>${a.name}: <strong>${fmtScore(a.score)}</strong>`
+                    + ` <span class="muted">(${a.n} reports)</span></div>`
+                  ).join("")
+                  : `<div class="muted">No GRI score in this selection</div>`;
+                tipEl.innerHTML = `<div class="tip-title">${m.label}</div>${body}`;
+                tipEl.classList.remove("hidden");
+                tipEl.removeAttribute("aria-hidden");
+                const rect = chart.canvas.getBoundingClientRect();
+                const pad = 12;
+                const preferLeft = m.key === "gri_score";
+                tipEl.style.left = "-9999px";
+                tipEl.style.top = "0";
+                const tr = tipEl.getBoundingClientRect();
+                let x = preferLeft
+                  ? rect.left + tooltip.caretX - tr.width - pad
+                  : rect.left + tooltip.caretX + pad;
+                let y = rect.top + tooltip.caretY + pad;
+                if (x + tr.width > window.innerWidth - 8) {
+                  x = rect.left + tooltip.caretX - tr.width - pad;
+                }
+                if (x < 8) {
+                  x = rect.left + tooltip.caretX + pad;
+                }
+                if (y + tr.height > window.innerHeight - 8) {
+                  y = rect.top + tooltip.caretY - tr.height - pad;
+                }
+                tipEl.style.left = Math.max(8, x) + "px";
+                tipEl.style.top = Math.max(8, y) + "px";
+              },
+            },
+          },
+          scales: {
+            x: { ticks: { autoSkip: false, font: { size: 11 } } },
+            y: {
+              min: yScale.min,
+              max: yScale.max,
+              ticks: { stepSize: yScale.step },
+            },
+          },
+        },
+      });
+    }
+
+    function yoyTipHtml(col, row) {
+      if (!col.endsWith("_delta") || !row) return "";
+      const m = col.slice(0, -"_delta".length);
+      const d = row[`${m}_delta`];
+      const dc = d > 0.005 ? "delta-up" : d < -0.005 ? "delta-down" : "";
+      return `<div class="tip-title">${row.asx_code} · ${label(m)}</div>
+        <div>${yoyYears.from}: <strong>${fmtScore(row[`${m}_from`])}</strong></div>
+        <div>${yoyYears.to}: <strong>${fmtScore(row[`${m}_to`])}</strong></div>
+        <div class="${dc}">Δ: ${fmtScore(d)}</div>`;
+    }
+
+    let yoyTipBound = false;
+    function bindYoyTableTips() {
+      if (yoyTipBound) return;
+      yoyTipBound = true;
+      const wrap = document.querySelector(".table-wrap");
+      const tip = $("yoyTip");
+      wrap.addEventListener("mousemove", e => {
+        if (mode !== "yoy_compare") {
+          tip.classList.add("hidden");
+          return;
+        }
+        const td = e.target.closest("td.yoy-delta");
+        if (!td) {
+          tip.classList.add("hidden");
+          return;
+        }
+        const row = rows[Number(td.dataset.i)];
+        tip.innerHTML = yoyTipHtml(td.dataset.c, row);
+        tip.classList.remove("hidden");
+        tip.removeAttribute("aria-hidden");
+        const pad = 12;
+        let x = e.clientX + pad;
+        let y = e.clientY + pad;
+        tip.style.left = x + "px";
+        tip.style.top = y + "px";
+        const r = tip.getBoundingClientRect();
+        if (x + r.width > window.innerWidth - 8) x = e.clientX - r.width - pad;
+        if (y + r.height > window.innerHeight - 8) y = e.clientY - r.height - pad;
+        tip.style.left = Math.max(8, x) + "px";
+        tip.style.top = Math.max(8, y) + "px";
+      });
+      wrap.addEventListener("mouseleave", () => {
+        tip.classList.add("hidden");
+        tip.setAttribute("aria-hidden", "true");
+      });
+    }
+
+    function tableCols(data) {
+      if (!data.length) return [];
+      const keys = new Set(Object.keys(data[0]));
+      let cols;
+      if (mode === "report" || mode === "avg_scores" || mode === "industry_scores") {
+        cols = [...ID_COLS, ...SCORE_COLS].filter(c => keys.has(c));
+      } else if (mode === "score_ranking") {
+        cols = [...ID_COLS.filter(c => keys.has(c)), ...(keys.has("score_value") ? ["score_value"] : [])];
+      } else {
+        cols = null;
+      }
+      if (cols) {
+        if (DETAIL_TABLE_MODES.has(mode)) cols.push("_detail");
+        return cols;
+      }
+      if (mode === "low_items") return LOW_METRIC_COLS.filter(c => keys.has(c));
+      if (mode === "yoy_compare") return yoyTableCols();
+      if (mode === "item_detail") {
+        const cols = ITEM_COLS.filter(c => keys.has(c));
+        const box = $("formFields")?.querySelector('[name="show_item_flags"]');
+        if (box?.checked) cols.push(...ITEM_FLAG_COLS.filter(c => keys.has(c)));
+        return cols;
+      }
+      return Object.keys(data[0]).filter(c => !HIDE.has(c));
+    }
+
+    function applyPendingItemDetail() {
+      if (!pendingItemDetail || mode !== "item_detail") return;
+      const form = $("formFields");
+      const asx = form?.querySelector('[name="asx_code"]');
+      const year = form?.querySelector('[name="year"]');
+      const code = form?.querySelector('[name="code"]');
+      const limit = form?.querySelector('[name="item_limit"]');
+      if (asx) asx.value = pendingItemDetail.asx_code;
+      if (year) year.value = pendingItemDetail.year;
+      if (code) code.value = "";
+      if (limit) limit.value = pendingItemDetail.item_limit;
+      itemDetailFileName = pendingItemDetail.file_name || "";
+      pendingItemDetail = null;
+    }
+
+    function openItemDetail(row) {
+      const asx = row?.asx_code || "";
+      const year = row?.report_year || "";
+      if (!asx || !year) return;
+      pendingItemDetail = {
+        asx_code: asx,
+        year: year,
+        file_name: row.file_name || "",
+        item_limit: String(ITEM_DETAIL_ALL_LIMIT),
+      };
+      mode = "item_detail";
+      pairs = [];
+      industryTags = [];
+      buildNav();
+      buildForm();
+      $("errorBox").classList.add("hidden");
+      paintSummary(null);
+      paintChart([]);
+      $("resultTitle").textContent = `Item detail · ${asx} ${year}`;
+      $("resultCount").textContent = "";
+      runQuery();
+    }
+
+    function tdClass(col) {
+      if (col === "_detail") return "detail-cell";
+      if (col === "company_name") return "company";
+      if (col === "metric" || col === "context") return "wrap";
+      if (col.endsWith("_delta")) return "num";
+      if (isNumCol(col)) return "num";
+      return "";
+    }
+
+    function cellText(col, text, row) {
+      if (col.endsWith("_delta") && row && typeof row[col] === "number") {
+        const v = row[col];
+        if (v > 0.005) return `<span class="delta-up">${text}</span>`;
+        if (v < -0.005) return `<span class="delta-down">${text}</span>`;
+      }
+      if (col === "metric" || col === "context") return text;
+      return text.length > 120 ? text.slice(0, 120) + "…" : text;
+    }
+
+    function field(name, lbl, type = "text", opts = [], val = "", all = true) {
+      if (type !== "select") {
+        return `<div><label>${lbl}</label><input name="${name}" type="${type}" value="${val}"></div>`;
+      }
+      const head = '<option value="">Select</option>';
+      const body = opts.map(o => `<option value="${o}"${o === val ? " selected" : ""}>${o}</option>`).join("");
+      return `<div><label>${lbl}</label><select name="${name}">${head}${body}</select></div>`;
+    }
+
+    function yearsFor(asx) {
+      return [...new Set(meta.reports.filter(r => r.asx_code === asx).map(r => r.report_year))].sort();
+    }
+
+    function asxFor(year) {
+      return [...new Set(meta.reports.filter(r => r.report_year === year).map(r => r.asx_code))].sort();
+    }
+
+    function setOptions(sel, opts, ph, keep) {
+      const cur = keep ? sel.value : "";
+      sel.innerHTML = `<option value="">${ph}</option>` + opts.map(o => `<option value="${o}">${o}</option>`).join("");
+      sel.value = opts.includes(cur) ? cur : "";
+    }
+
+    function linkAsxYear(asxName, yearName, phAsx = "Select", phYear = "Select") {
+      const form = $("formFields");
+      const asx = form.querySelector(`[name="${asxName}"]`);
+      const year = form.querySelector(`[name="${yearName}"]`);
+      if (!asx || !year) return;
+
+      const allAsx = meta.companies.map(c => c.asx_code);
+      const allYears = meta.years;
+
+      function onAsxChange() {
+        if (asx.value) setOptions(year, yearsFor(asx.value), phYear, true);
+        else if (year.value) {
+          const y = year.value;
+          setOptions(asx, asxFor(y), phAsx, true);
+          setOptions(year, allYears, phYear, false);
+          year.value = y;
+        } else {
+          setOptions(asx, allAsx, phAsx, true);
+          setOptions(year, allYears, phYear, true);
+        }
+        $("errorBox").classList.add("hidden");
+      }
+
+      function onYearChange() {
+        if (year.value) {
+          setOptions(asx, asxFor(year.value), phAsx, true);
+          if (asx.value) setOptions(year, yearsFor(asx.value), phYear, true);
+        } else if (asx.value) {
+          const a = asx.value;
+          setOptions(asx, allAsx, phAsx, false);
+          asx.value = a;
+          setOptions(year, yearsFor(a), phYear, true);
+        } else {
+          setOptions(asx, allAsx, phAsx, true);
+          setOptions(year, allYears, phYear, true);
+        }
+        $("errorBox").classList.add("hidden");
+      }
+
+      asx.addEventListener("change", onAsxChange);
+      year.addEventListener("change", onYearChange);
+    }
+
+    const FORMS = {
+      report() {
+        const cos = meta.companies.map(c => c.asx_code);
+        const yrs = meta.years.map(y => `<option value="${y}">${y}</option>`).join("");
+        return [`
+          <div class="picker-row">
+            ${field("pick_asx", "ASX code", "select", cos, "", false)}
+            <div><label>Year</label><select name="pick_year"><option value="">Select year…</option>${yrs}</select></div>
+            <div><button type="button" class="secondary" id="addBtn">Add</button></div>
+          </div>
+          <div class="full-width">
+            <label>Selected</label>
+            <div id="pairTags" class="tag-list"></div>
+            <div class="hint">Empty selection returns all reports.</div>
+          </div>`];
+      },
+      avg_scores: () => [
+        field("filter_year", "Year", "select", meta.years),
+        field("filter_report_type", "Report type", "select", meta.report_types),
+        field("filter_sasb_industry", "SASB industry", "select", meta.sasb_industries),
+      ],
+      yoy_compare: () => {
+        const mOpts = YOY_METRICS.map(m =>
+          `<option value="${m}"${m === yoyChartMetric ? " selected" : ""}>${LABELS[m] || m}</option>`
+        ).join("");
+        return [
+          field("year_from", "From year", "select", meta.years, "2024", false),
+          field("year_to", "To year", "select", meta.years, "2025", false),
+          field("filter_report_type", "Report type", "select", meta.report_types),
+          field("filter_sasb_industry", "SASB industry", "select", meta.sasb_industries),
+          `<div><label>Score metric</label><select name="score_metric">${mOpts}</select></div>`,
+          `<div class="full-width hint">Pairs match on ASX code. Report type must match only when filtered.</div>`,
+        ];
+      },
+      score_ranking: () => {
+        const sfOpts = SCORE_FIELD_OPTS.map(o =>
+          `<option value="${o.id}"${o.id === "overall" ? " selected" : ""}>${o.label}</option>`
+        ).join("");
+        return [
+          field("filter_year", "Year", "select", meta.years),
+          field("filter_report_type", "Report type", "select", meta.report_types),
+          field("filter_sasb_industry", "SASB industry", "select", meta.sasb_industries),
+          `<div><label>Score metric</label><select name="score_metric">${sfOpts}</select></div>`,
+          `<div><label>Order</label><select name="rank_order"><option value="highest" selected>Highest</option><option value="lowest">Lowest</option></select></div>`,
+          field("avg_limit", "Top N", "number", [], "100"),
+        ];
+      },
+      industry_scores: () => {
+        const indOpts = meta.sasb_industries.map(o =>
+          `<option value="${o.replace(/"/g, "&quot;")}">${o}</option>`
+        ).join("");
+        return [
+          `<div class="picker-row">
+            <div><label>SASB industry</label><select name="pick_industry"><option value="">Select industry…</option>${indOpts}</select></div>
+            <button type="button" class="secondary" id="addIndustryBtn">Add</button>
+          </div>`,
+          `<div class="full-width">
+            <label>Selected industries</label>
+            <div id="industryTags" class="tag-list"></div>
+            <div class="hint">Empty selection includes all industries.</div>
+          </div>`,
+          field("filter_year", "Year", "select", meta.years),
+          field("filter_report_type", "Report type", "select", meta.report_types),
+          field("avg_limit", "Limit", "number", [], "100"),
+        ];
+      },
+      code_compare: () => [
+        field("code", "Metric code", "text", [], "AASBS2-MT-03"),
+        field("compare_limit", "Limit", "number", [], "100"),
+      ],
+      low_items: () => [
+        field("filter_year", "Year", "select", meta.years),
+        field("filter_report_type", "Report type", "select", meta.report_types),
+        field("filter_sasb_industry", "SASB industry", "select", meta.sasb_industries),
+        field("framework", "Framework", "select", meta.frameworks, "AASB S2"),
+        field("low_items_limit", "Top N", "number", [], "20"),
+        `<div class="full-width hint">Aggregates expected items only; ranks metrics by average disclosure score (lowest first).</div>`,
+      ],
+      item_detail: () => [
+        field("asx_code", "ASX code", "select", meta.companies.map(c => c.asx_code)),
+        field("year", "Year", "select", meta.years),
+        field("code", "Metric code (optional)", "text"),
+        field("item_limit", "Limit", "number", [], "10"),
+        `<div class="options-field">
+          <label>Options</label>
+          <label class="checkbox-row"><input type="checkbox" name="show_item_flags"> Show scoring detail fields</label>
+          <div class="hint">1 = present, 0 = absent.</div>
+        </div>`,
+      ],
+    };
+
+    function drawIndustryTags() {
+      const box = $("industryTags");
+      if (!box) return;
+      if (!industryTags.length) {
+        box.innerHTML = '<span class="hint">No industries selected.</span>';
+        return;
+      }
+      box.innerHTML = industryTags.map(t =>
+        `<span class="tag">${t.label}<button type="button" data-k="${t.key.replace(/"/g, "&quot;")}">×</button></span>`
+      ).join("");
+      box.querySelectorAll("button[data-k]").forEach(btn => {
+        btn.onclick = () => {
+          industryTags = industryTags.filter(t => t.key !== btn.dataset.k);
+          drawIndustryTags();
+        };
+      });
+    }
+
+    function bindIndustryForm() {
+      const add = $("addIndustryBtn");
+      const sel = $("formFields")?.querySelector('[name="pick_industry"]');
+      if (!add || !sel) return;
+      add.onclick = () => {
+        if (!sel.value) {
+          $("errorBox").textContent = "Select an industry";
+          $("errorBox").classList.remove("hidden");
+          return;
+        }
+        $("errorBox").classList.add("hidden");
+        const key = sel.value;
+        if (industryTags.some(t => t.key === key)) return;
+        industryTags.push({ key, label: key });
+        drawIndustryTags();
+        sel.value = "";
+      };
+      drawIndustryTags();
+    }
+
+    function drawPairs() {
+      const box = $("pairTags");
+      if (!box) return;
+      if (!pairs.length) {
+        box.innerHTML = '<span class="hint">No pairs selected.</span>';
+        return;
+      }
+      box.innerHTML = pairs.map(p =>
+        `<span class="tag">${p.label}<button type="button" data-k="${p.key}">×</button></span>`
+      ).join("");
+      box.querySelectorAll("button[data-k]").forEach(btn => {
+        btn.onclick = () => {
+          pairs = pairs.filter(p => p.key !== btn.dataset.k);
+          drawPairs();
+        };
+      });
+    }
+
+    function bindReportForm() {
+      const add = $("addBtn");
+      const asx = $("formFields").querySelector('[name="pick_asx"]');
+      const year = $("formFields").querySelector('[name="pick_year"]');
+      if (!add || !asx || !year) return;
+
+      const allAsx = meta.companies.map(c => c.asx_code);
+      const allYears = meta.years;
+      linkAsxYear("pick_asx", "pick_year", "Select ASX…", "Select year…");
+
+      add.onclick = () => {
+        if (!asx.value || !year.value) {
+          $("errorBox").textContent = "Select ASX and year.";
+          $("errorBox").classList.remove("hidden");
+          return;
+        }
+        $("errorBox").classList.add("hidden");
+        const key = `${asx.value}|${year.value}`;
+        if (pairs.some(p => p.key === key)) return;
+        pairs.push({ key, asx: asx.value, year: year.value, label: `${asx.value} · ${year.value}` });
+        drawPairs();
+        setOptions(asx, allAsx, "Select ASX…", false);
+        setOptions(year, allYears, "Select year…", false);
+      };
+      drawPairs();
+    }
+
+    function buildForm() {
+      const m = MODES.find(x => x.id === mode);
+      $("modeTitle").textContent = m ? m.label : "Query";
+      $("formFields").innerHTML = (FORMS[mode] || (() => []))().join("");
+
+      if (mode === "report") bindReportForm();
+      if (mode === "industry_scores") bindIndustryForm();
+      if (mode === "item_detail") {
+        linkAsxYear("asx_code", "year");
+        const clearFile = () => { itemDetailFileName = ""; };
+        $("formFields").querySelector('[name="asx_code"]')?.addEventListener("change", clearFile);
+        $("formFields").querySelector('[name="year"]')?.addEventListener("change", clearFile);
+        const cb = $("formFields").querySelector('[name="show_item_flags"]');
+        if (cb) cb.onchange = () => { if (rows.length) paintTable(rows); };
+        applyPendingItemDetail();
+      }
+      if (mode === "yoy_compare") {
+        const sel = $("formFields").querySelector('[name="score_metric"]');
+        if (sel) sel.onchange = () => {
+          yoyChartMetric = sel.value;
+          if (rows.length) paintChart(rows);
+        };
+      }
+    }
+
+    function queryParams() {
+      const p = new URLSearchParams();
+      p.set("mode", mode);
+      if (mode === "report") {
+        if (pairs.length) p.set("report_pairs", pairs.map(x => `${x.asx}:${x.year}`).join("|"));
+        return p;
+      }
+      if (mode === "industry_scores" && industryTags.length) {
+        p.set("filter_sasb_industry", industryTags.map(t => t.key).join("|"));
+      }
+      if (mode === "item_detail" && itemDetailFileName) {
+        p.set("file_name", itemDetailFileName);
+      }
+      $("formFields").querySelectorAll("input, select").forEach(n => {
+        if (!n.value) return;
+        if (mode === "yoy_compare" && n.name === "score_metric") return;
+        if (mode === "score_ranking" && n.name === "score_metric") {
+          p.set("score_field", n.value);
+          return;
+        }
+        p.set(n.name, n.value);
+      });
+      return p;
+    }
+
+    function paintSummary(summary) {
+      const box = $("summaryCards");
+      if (!summary || (mode !== "avg_scores" && mode !== "yoy_compare")) {
+        box.classList.add("hidden");
+        box.innerHTML = "";
+        return;
+      }
+      const row = items => items.map(([k, v]) =>
+        `<div class="card"><div class="label">${k}</div><div class="value">${v ?? "-"}</div></div>`
+      ).join("");
+      const fmt = n => n?.toFixed?.(2);
+      if (mode === "yoy_compare") {
+        box.innerHTML = `
+          <h3>${summary.year_from} → ${summary.year_to}</h3>
+          <div class="card-row">${row([
+            ["Pairs", summary.pair_count], ["Avg Δ Overall", fmt(summary.avg_overall_delta)],
+            ["Up", summary.up_count], ["Down", summary.down_count], ["Flat", summary.flat_count],
+          ])}</div>`;
+      } else {
+        box.innerHTML = `
+          <h3>Average (aggregate)</h3>
+          <div class="card-row">${row([
+            ["Reports", summary.report_count], ["Overall", fmt(summary.avg_overall_score)],
+            ["AASB S2", fmt(summary.avg_aasb_s2_score)], ["AASB S1", fmt(summary.avg_aasb_s1_score)], ["SASB", fmt(summary.avg_sasb_score)],
+          ])}</div>
+          <div class="card-row">${row([
+            ["Coverage", fmt(summary.avg_overall_coverage_score)], ["Depth", fmt(summary.avg_overall_depth_score)],
+            ["QT", fmt(summary.avg_overall_quantification_targetability_score)],
+            ["VI", fmt(summary.avg_overall_verifiability_internal_accuracy_score)],
+            ["CR", fmt(summary.avg_overall_comparability_reporting_consistency_score)],
+          ])}</div>`;
+      }
+      box.classList.remove("hidden");
+    }
+
+    function paintChart(data) {
+      $("chartTip")?.classList.add("hidden");
+      if (mode === "industry_scores") {
+        paintIndustryChart(data);
+        return;
+      }
+      const wrap = $("chartWrap");
+      const note = $("chartNote");
+      if (!data.length || !CHART_MODES.has(mode)) {
+        wrap.classList.add("hidden");
+        note.classList.add("hidden");
+        if (chart) { chart.destroy(); chart = null; }
+        return;
+      }
+
+      let labels, values, colors;
+      if (mode === "yoy_compare") {
+        const m = yoyChartMetric;
+        labels = data.map(r => r.asx_code);
+        values = data.map(r => r[`${m}_delta`]);
+        colors = values.map(deltaBarColor);
+      } else if (mode === "score_ranking") {
+        labels = data.map(r => `${r.asx_code} ${r.report_year}`);
+        values = data.map(r => r.score_value);
+        colors = cssVar("--accent");
+      } else if (mode === "low_items") {
+        labels = data.map(r => r.code);
+        values = data.map(r => r.avg_disclosure_score);
+        colors = cssVar("--accent");
+      } else {
+        labels = data.map(r => `${r.asx_code} ${r.report_year || ""}`.trim());
+        values = data.map(r => r.overall_score);
+        colors = cssVar("--accent");
+      }
+
+      const n = values.length;
+      if (mode === "yoy_compare") {
+        note.textContent = `Delta ${label(yoyChartMetric)}. Green = up, red = down.`;
+        note.classList.remove("hidden");
+      } else if (mode === "low_items") {
+        note.textContent = `Top ${values.length} lowest average disclosure scores (expected items only).`;
+        note.classList.remove("hidden");
+      } else if (n > MAX_CHART) {
+        labels = labels.slice(0, MAX_CHART);
+        values = values.slice(0, MAX_CHART);
+        note.textContent = `Top ${MAX_CHART} of ${n}; see table.`;
+        note.classList.remove("hidden");
+      } else if (mode === "report" && filtered) {
+        note.textContent = `${n} selected.`;
+        note.classList.remove("hidden");
+      } else if (n > 20) {
+        note.textContent = `${n} reports.`;
+        note.classList.remove("hidden");
+      } else {
+        note.classList.add("hidden");
+      }
+
+      wrap.style.height = Math.max(320, Math.min(720, values.length * 12)) + "px";
+      wrap.classList.remove("hidden");
+      if (chart) chart.destroy();
+      const yAxis = mode === "yoy_compare"
+        ? { grace: "10%" }
+        : { beginAtZero: true, max: 100 };
+      chart = new Chart($("scoreChart"), {
+        type: "bar",
+        data: {
+          labels,
+          datasets: [{
+            label: mode === "yoy_compare" ? `Δ ${label(yoyChartMetric)}`
+              : (mode === "score_ranking" ? label("score_value")
+              : (mode === "low_items" ? label("avg_disclosure_score") : "Score")),
+            data: values,
+            backgroundColor: colors,
+          }],
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { display: false },
+            tooltip: mode === "yoy_compare" ? {
+              callbacks: {
+                title(items) {
+                  const r = data[items[0].dataIndex];
+                  return `${r.asx_code} · ${r.company_name}`;
+                },
+                label(item) {
+                  const r = data[item.dataIndex];
+                  const m = yoyChartMetric;
+                  return [
+                    `${yoyYears.from}: ${fmtScore(r[`${m}_from`])}`,
+                    `${yoyYears.to}: ${fmtScore(r[`${m}_to`])}`,
+                    `Δ: ${fmtScore(r[`${m}_delta`])}`,
+                  ];
+                },
+              },
+            } : {},
+          },
+          scales: {
+            x: { ticks: { autoSkip: false, maxRotation: n > 12 ? 45 : 0, minRotation: n > 12 ? 45 : 0, font: { size: n > 30 ? 10 : 11 } } },
+            y: yAxis,
+          },
+        },
+      });
+    }
+
+    function paintTable(data) {
+      const thead = $("resultTable").querySelector("thead");
+      const tbody = $("resultTable").querySelector("tbody");
+      $("resultCount").textContent = data.length
+        ? `(${data.length} ${mode === "avg_scores" ? "reports" : mode === "low_items" ? "metrics" : "rows"})`
+        : "";
+
+      if (!data.length) {
+        thead.innerHTML = "";
+        tbody.innerHTML = "<tr><td>No results</td></tr>";
+        return;
+      }
+
+      const cols = tableCols(data);
+      const split = cols.find(c => isNumCol(c));
+      thead.innerHTML = "<tr>" + cols.map(c => {
+        const cl = [tdClass(c), c === split ? "split" : ""].filter(Boolean).join(" ");
+        return `<th class="${cl}">${label(c)}</th>`;
+      }).join("") + "</tr>";
+
+      tbody.innerHTML = data.map((row, rowIdx) => "<tr>" + cols.map(c => {
+        if (c === "_detail") {
+          const disabled = !(row.asx_code && row.report_year);
+          return `<td class="detail-cell"><button type="button" class="detail-link" data-i="${rowIdx}"${disabled ? " disabled" : ""}>Detail</button></td>`;
+        }
+        let v = row[c];
+        if (v == null) v = "";
+        else if (typeof v === "number" && !Number.isInteger(v)) v = v.toFixed(2);
+        const text = String(v);
+        const cl = [tdClass(c), c === split ? "split" : ""].filter(Boolean).join(" ");
+        const isYoyDelta = mode === "yoy_compare" && c.endsWith("_delta");
+        const attrs = isYoyDelta ? ` data-i="${rowIdx}" data-c="${c}"` : "";
+        return `<td class="${cl}${isYoyDelta ? " yoy-delta" : ""}"${attrs}>${cellText(c, text, row)}</td>`;
+      }).join("") + "</tr>").join("");
+      tbody.querySelectorAll(".detail-link:not([disabled])").forEach(btn => {
+        btn.onclick = () => openItemDetail(data[Number(btn.dataset.i)]);
+      });
+    }
+
+    async function runQuery() {
+      $("errorBox").classList.add("hidden");
+      const res = await fetch("/api/query?" + queryParams());
+      const data = await res.json();
+      if (!res.ok) {
+        $("errorBox").textContent = data.error || "query failed";
+        $("errorBox").classList.remove("hidden");
+        filtered = false;
+        rows = [];
+        paintSummary(null);
+        paintChart([]);
+        paintTable([]);
+        return;
+      }
+      filtered = !!data.filtered;
+      rows = data.rows || [];
+      scoreField = data.score_field || $("formFields")?.querySelector('[name="score_metric"]')?.value || "overall";
+      rankOrder = data.rank_order || $("formFields")?.querySelector('[name="rank_order"]')?.value || "highest";
+      if (data.summary?.year_from) yoyYears = { from: data.summary.year_from, to: data.summary.year_to };
+      yoyChartMetric = $("formFields")?.querySelector('[name="score_metric"]')?.value || yoyChartMetric;
+      const titles = {
+        avg_scores: "Individual reports",
+        yoy_compare: "YoY pairs",
+        industry_scores: "Industry comparison",
+        score_ranking: `Score ranking · ${scoreFieldLabel(scoreField)} · ${rankOrder === "lowest" ? "Lowest" : "Highest"}`,
+        low_items: "Lowest-disclosure metrics",
+        item_detail: `Item detail · ${$("formFields")?.querySelector('[name="asx_code"]')?.value || ""} ${$("formFields")?.querySelector('[name="year"]')?.value || ""}`.trim(),
+      };
+      $("resultTitle").textContent = titles[mode] || "Results";
+      paintSummary(data.summary);
+      paintChart(rows);
+      paintTable(rows);
+    }
+
+    function buildNav() {
+      $("modeNav").innerHTML = MODES.map(m =>
+        `<button class="mode-btn${m.id === mode ? " active" : ""}" data-m="${m.id}">${m.label}</button><div class="mode-desc">${m.desc}</div>`
+      ).join("");
+      $("modeNav").querySelectorAll(".mode-btn").forEach(btn => {
+        btn.onclick = () => {
+          if (btn.dataset.m === mode) return;
+          mode = btn.dataset.m;
+          pairs = [];
+          industryTags = [];
+          pendingItemDetail = null;
+          itemDetailFileName = "";
+          buildNav();
+          buildForm();
+          $("errorBox").classList.add("hidden");
+          paintSummary(null);
+          paintChart([]);
+          paintTable([]);
+          $("resultTitle").textContent = mode === "avg_scores" ? "Individual reports" : "Results";
+          $("resultCount").textContent = "";
+          runQuery();
+        };
+      });
+    }
+
+    async function boot() {
+      meta = await (await fetch("/api/meta")).json();
+      $("headerStats").textContent = `${meta.stats.report_count} reports · ${meta.stats.item_count} items`;
+      buildNav();
+      buildForm();
+      bindYoyTableTips();
+      $("runBtn").onclick = runQuery;
+      runQuery();
+    }
+
+    boot();
+  </script>
+</body>
+</html>

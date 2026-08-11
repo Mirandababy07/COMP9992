@@ -1,0 +1,662 @@
+[
+  {
+    "Metric": "Absolute gross Scope 1 greenhouse gas emissions disclosed",
+    "Framework": "AASB S2",
+    "Category": "Quantitative",
+    "Unit": "metric tonnes CO2e",
+    "Code": "AASBS2-MT-01",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Absolute gross Scope 2 greenhouse gas emissions disclosed",
+    "Framework": "AASB S2",
+    "Category": "Quantitative",
+    "Unit": "metric tonnes CO2e",
+    "Code": "AASBS2-MT-02",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Absolute gross Scope 3 greenhouse gas emissions disclosed",
+    "Framework": "AASB S2",
+    "Category": "Quantitative",
+    "Unit": "metric tonnes CO2e",
+    "Code": "AASBS2-MT-03",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Measurement approach used for greenhouse gas emissions disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-04",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Inputs used to measure greenhouse gas emissions disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-05",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Assumptions used to measure greenhouse gas emissions disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-06",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Reason for chosen greenhouse gas measurement approach disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-07",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Changes made to greenhouse gas measurement approach, inputs or assumptions disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-08",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Reason for changes made to greenhouse gas measurement approach, inputs or assumptions disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-09",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Scope 1 greenhouse gas emissions for the consolidated accounting group disclosed",
+    "Framework": "AASB S2",
+    "Category": "Quantitative",
+    "Unit": "metric tonnes CO2e",
+    "Code": "AASBS2-MT-10",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Scope 1 greenhouse gas emissions for other investees excluded from the consolidated accounting group disclosed",
+    "Framework": "AASB S2",
+    "Category": "Quantitative",
+    "Unit": "metric tonnes CO2e",
+    "Code": "AASBS2-MT-11",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Scope 2 greenhouse gas emissions for the consolidated accounting group disclosed",
+    "Framework": "AASB S2",
+    "Category": "Quantitative",
+    "Unit": "metric tonnes CO2e",
+    "Code": "AASBS2-MT-12",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Scope 2 greenhouse gas emissions for other investees excluded from the consolidated accounting group disclosed",
+    "Framework": "AASB S2",
+    "Category": "Quantitative",
+    "Unit": "metric tonnes CO2e",
+    "Code": "AASBS2-MT-13",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Location-based Scope 2 greenhouse gas emissions disclosed",
+    "Framework": "AASB S2",
+    "Category": "Quantitative",
+    "Unit": "metric tonnes CO2e",
+    "Code": "AASBS2-MT-14",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Contractual instruments relevant to understanding Scope 2 greenhouse gas emissions disclosed, if applicable",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-15",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Scope 3 categories included within the entity’s measure of Scope 3 greenhouse gas emissions disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-16",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Category 15 greenhouse gas emissions total disclosed, if applicable",
+    "Framework": "AASB S2",
+    "Category": "Quantitative",
+    "Unit": "metric tonnes CO2e",
+    "Code": "AASBS2-MT-17",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Financed emissions subtotal included in Category 15 greenhouse gas emissions disclosed, if applicable",
+    "Framework": "AASB S2",
+    "Category": "Quantitative",
+    "Unit": "metric tonnes CO2e",
+    "Code": "AASBS2-MT-18",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Amount of assets or business activities vulnerable to climate-related transition risks disclosed",
+    "Framework": "AASB S2",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency / entity-specific amount",
+    "Code": "AASBS2-MT-19",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Percentage of assets or business activities vulnerable to climate-related transition risks disclosed",
+    "Framework": "AASB S2",
+    "Category": "Quantitative",
+    "Unit": "%",
+    "Code": "AASBS2-MT-20",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Amount of assets or business activities vulnerable to climate-related physical risks disclosed",
+    "Framework": "AASB S2",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency / entity-specific amount",
+    "Code": "AASBS2-MT-21",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Percentage of assets or business activities vulnerable to climate-related physical risks disclosed",
+    "Framework": "AASB S2",
+    "Category": "Quantitative",
+    "Unit": "%",
+    "Code": "AASBS2-MT-22",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Amount of assets or business activities aligned with climate-related opportunities disclosed",
+    "Framework": "AASB S2",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency / entity-specific amount",
+    "Code": "AASBS2-MT-23",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Percentage of assets or business activities aligned with climate-related opportunities disclosed",
+    "Framework": "AASB S2",
+    "Category": "Quantitative",
+    "Unit": "%",
+    "Code": "AASBS2-MT-24",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Capital expenditure deployed toward climate-related risks and opportunities disclosed",
+    "Framework": "AASB S2",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "AASBS2-MT-25",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Financing deployed toward climate-related risks and opportunities disclosed",
+    "Framework": "AASB S2",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "AASBS2-MT-26",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Investment deployed toward climate-related risks and opportunities disclosed",
+    "Framework": "AASB S2",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "AASBS2-MT-27",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Whether the entity applies an internal carbon price disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-28",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "How the entity applies an internal carbon price in decision-making disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-29",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Internal carbon price used to assess the costs of greenhouse gas emissions disclosed",
+    "Framework": "AASB S2",
+    "Category": "Quantitative",
+    "Unit": "price per metric tonne",
+    "Code": "AASBS2-MT-30",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Whether climate-related considerations are factored into executive remuneration disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-31A",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "How climate-related considerations are factored into executive remuneration disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-31B",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of executive management remuneration linked to climate-related considerations disclosed",
+    "Framework": "AASB S2",
+    "Category": "Quantitative",
+    "Unit": "%",
+    "Code": "AASBS2-MT-32",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Quantitative or qualitative climate-related target disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-33",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Metric used to set climate-related target disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-34",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Objective of climate-related target disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-35",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Part of entity to which climate-related target applies disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-36",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Period over which climate-related target applies disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-37",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Base period from which climate-related target progress is measured disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-38",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Milestones and interim climate-related targets disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-39",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Whether climate-related target is an absolute target or an intensity target disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-40",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "How the latest international agreement on climate change informed the target disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-41",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Approach to setting and reviewing climate-related target disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-42",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Whether target or target-setting methodology has been validated by a third party disclosed, if applicable",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-43",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Process for reviewing climate-related target disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-44",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Metrics used to monitor progress toward climate-related target disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-45",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Target revision disclosed, if applicable",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-46",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Explanation for climate-related target revision disclosed, if applicable",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-47",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Narrative performance against each climate-related target disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-48",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Quantified performance against each climate-related target disclosed",
+    "Framework": "AASB S2",
+    "Category": "Quantitative",
+    "Unit": "Entity-specific quantitative unit",
+    "Code": "AASBS2-MT-49",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Analysis of trends or changes in performance against climate-related targets disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-50",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Greenhouse gases covered by greenhouse gas emissions target disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-51",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Whether Scope 1 greenhouse gas emissions are covered by target disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-52",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Whether Scope 2 greenhouse gas emissions are covered by target disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-53",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Whether Scope 3 greenhouse gas emissions are covered by target disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-54",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Whether greenhouse gas emissions target is a gross target or a net target disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-55",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Associated gross greenhouse gas emissions target disclosed when a net target is used",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-56",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Whether greenhouse gas emissions target was derived using a sectoral decarbonisation approach disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-57",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Extent to which achieving a net greenhouse gas emissions target relies on carbon credits disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-58",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Third-party scheme that will verify or certify planned carbon credits disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-59",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Type of carbon credit planned to be used disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-60",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Whether planned carbon credits are nature-based or technological removals disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-61",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Whether planned carbon credits are achieved through carbon reduction or removal disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-62",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Other factors necessary to understand credibility and integrity of planned carbon credits disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-63",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Extent to which Scope 3 greenhouse gas emissions are measured using inputs from specific value chain activities disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-64",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Extent to which Scope 3 greenhouse gas emissions are measured using verified data inputs disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-MT-65",
+    "Topic": "Climate Metrics and Targets",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  }
+]

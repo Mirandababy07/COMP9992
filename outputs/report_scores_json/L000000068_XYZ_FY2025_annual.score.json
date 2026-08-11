@@ -1,0 +1,52 @@
+{
+  "company_id": "L000000068",
+  "asx_code": "XYZ",
+  "company_name": "BLOCK, INC.",
+  "report_year": "2025",
+  "report_type": "annual",
+  "file_name": "L000000068_XYZ_FY2025_annual.pdf",
+  "sasb_industry": "Consumer Finance",
+  "AASB_S2": {
+    "coverage_score": 19.38,
+    "depth_score": 37.5,
+    "quantification_targetability_score": 17.14,
+    "verifiability_internal_accuracy_score": 51.19,
+    "comparability_reporting_consistency_score": 2.38,
+    "AASB_S2_score": 28.81,
+    "item_count": 236
+  },
+  "AASB_S1": {
+    "coverage_score": 19.84,
+    "depth_score": 45.08,
+    "quantification_targetability_score": 20.0,
+    "verifiability_internal_accuracy_score": 55.9,
+    "comparability_reporting_consistency_score": 0.0,
+    "AASB_S1_score": 31.95,
+    "item_count": 155
+  },
+  "SASB": {
+    "coverage_score": 18.18,
+    "depth_score": 34.38,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 50.0,
+    "comparability_reporting_consistency_score": 0.0,
+    "SASB_score": 23.92,
+    "item_count": 23
+  },
+  "GRI": {
+    "coverage_score": 0.0,
+    "depth_score": 0.0,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 0.0,
+    "comparability_reporting_consistency_score": 0.0,
+    "GRI_score": 0.0,
+    "item_count": 0
+  },
+  "overall_score": 28.7,
+  "overall_coverage_score": 19.29,
+  "overall_depth_score": 38.55,
+  "overall_quantification_targetability_score": 15.14,
+  "overall_verifiability_internal_accuracy_score": 51.95,
+  "overall_comparability_reporting_consistency_score": 1.55,
+  "has_gri": false
+}

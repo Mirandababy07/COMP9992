@@ -1,0 +1,62 @@
+[
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-13.8.1",
+    "Topic": "Waste",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Waste generation and significant waste-related impacts",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-306-13.8.2",
+    "Topic": "Waste",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of significant waste-related impacts",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-306-13.8.3",
+    "Topic": "Waste",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Waste generated (a breakdown of the total weight of waste generated on vessels to which the International Convention for the...)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "metric tons",
+    "Code": "GRI-306-13.8.4",
+    "Topic": "Waste",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Waste diverted from disposal",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "metric tons",
+    "Code": "GRI-306-13.8.5",
+    "Topic": "Waste",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Waste directed to disposal",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "metric tons",
+    "Code": "GRI-306-13.8.6",
+    "Topic": "Waste",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

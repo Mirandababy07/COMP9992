@@ -1,0 +1,22 @@
+[
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-13.25.1",
+    "Topic": "Anti-competitive behavior",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Legal actions for anti-competitive behavior, anti-trust, and monopoly practices",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count",
+    "Code": "GRI-206-13.25.2",
+    "Topic": "Anti-competitive behavior",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

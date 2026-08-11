@@ -1,0 +1,54 @@
+﻿company_id,asx_code,sasb_industry,report_year,report_type,file_name,AASB_S2_score,AASB_S1_score,SASB_score,GRI_score,overall_coverage_score,overall_depth_score,overall_quantification_targetability_score,overall_verifiability_internal_accuracy_score,overall_comparability_reporting_consistency_score,overall_score
+L000000001,BHP,Metals & Mining,2024,annual,L000000001_BHP_FY2024_annual.pdf,45.91,45.74,33.49,43.67,44.11,66.57,12.68,65.19,12.45,44.42
+L000000001,BHP,Metals & Mining,2025,annual,L000000001_BHP_FY2025_annual.pdf,50.53,49.39,45.93,45.07,47.36,73.29,23.2,67.56,13.3,49.35
+L000000002,NEM,Metals & Mining,2024,sustainability,L000000002_NEM_FY2024_sustainability.pdf,46.32,49.95,41.88,46.61,42.33,70.95,25.07,61.86,11.94,46.45
+L000000003,FMG,Metals & Mining,2025,annual,L000000003_FMG_FY2025_annual.pdf,50.15,47.09,36.79,40.6,46.33,70.26,19.83,64.21,17.48,47.4
+L000000004,RIO,Metals & Mining,2024,annual,L000000004_RIO_FY2024_annual.pdf,56.62,51.31,46.53,51.12,52.9,74.92,33.92,69.01,20.22,54.27
+L000000004,RIO,Metals & Mining,2025,annual,L000000004_RIO_FY2025_annual.pdf,57.65,48.2,47.24,50.07,52.96,78.75,28.13,70.88,21.0,54.44
+L000000005,NST,Metals & Mining,2025,sustainability,L000000005_NST_FY2025_sustainability.pdf,48.53,45.29,50.44,53.94,47.67,69.26,23.48,65.64,19.01,48.78
+L000000006,EVN,Metals & Mining,2024,annual,L000000006_EVN_FY2024_annual.pdf,50.32,45.26,42.78,49.17,47.37,69.76,26.18,65.01,14.1,48.69
+L000000006,EVN,Metals & Mining,2025,sustainability,L000000006_EVN_FY2025_sustainability.pdf,51.39,45.97,46.55,52.27,48.85,75.37,23.72,66.84,14.38,50.18
+L000000007,AMC,Containers & Packaging,2025,sustainability,L000000007_AMC_FY2025_sustainability.pdf,52.77,45.11,59.92,0.0,43.78,63.87,49.03,65.54,24.02,52.31
+L000000008,AAI,Metals & Mining,2025,annual,L000000008_AAI_FY2025_annual.pdf,27.57,37.82,31.29,33.05,19.81,36.72,18.52,53.59,6.26,30.03
+L000000011,LGM,Metals & Mining,2024,annual,L000000011_LGM_FY2024_annual.pdf,24.6,24.3,20.08,22.01,11.32,39.32,0.0,51.72,2.19,23.84
+L000000014,LMS,Metals & Mining,2024,annual,L000000014_LMS_FY2024_annual.pdf,25.82,22.77,28.47,31.6,7.5,52.52,1.33,54.1,0.38,26.21
+L000000014,LMS,Metals & Mining,2025,annual,L000000014_LMS_FY2025_annual.pdf,23.57,23.23,29.63,34.29,9.48,43.07,1.71,55.3,0.46,25.2
+L000000018,RBR,Professional & Commercial Services,2025,annual,L000000018_RBR_FY2025_annual.pdf,20.32,20.95,21.82,0.0,7.41,31.31,0.0,49.76,1.16,20.67
+L000000023,WDS,Oil & Gas – Exploration & Production,2024,annual,L000000023_WDS_FY2024_annual.pdf,52.4,49.71,45.04,43.95,47.15,74.68,28.1,65.29,17.5,50.42
+L000000023,WDS,Oil & Gas – Exploration & Production,2025,annual,L000000023_WDS_FY2025_annual.pdf,49.17,44.18,38.04,42.03,47.05,69.37,19.0,63.31,13.29,46.6
+L000000024,STO,Oil & Gas – Exploration & Production,2024,annual,L000000024_STO_FY2024_annual.pdf,49.42,45.42,45.37,49.62,49.22,68.64,21.22,66.91,14.29,48.43
+L000000024,STO,Oil & Gas – Exploration & Production,2025,annual,L000000024_STO_FY2025_annual.pdf,53.35,48.54,43.89,48.71,51.28,74.07,27.6,66.13,15.3,51.22
+L000000025,NXG,Metals & Mining,2025,annual,L000000025_NXG_FY2025_annual.pdf,25.91,29.75,37.38,30.82,19.03,45.83,2.44,53.54,3.27,28.12
+L000000027,ALD,Oil & Gas – Refining & Marketing,2025,annual,L000000027_ALD_FY2025_annual.pdf,50.55,41.64,35.45,43.94,45.1,60.93,28.98,65.93,13.02,47.04
+L000000031,HHR,Oil & Gas – Exploration & Production,2024,annual,L000000031_HHR_FY2024_annual.pdf,29.07,31.92,28.83,32.23,28.73,43.97,0.0,53.3,4.85,29.79
+L000000031,HHR,Oil & Gas – Exploration & Production,2025,annual,L000000031_HHR_FY2025_annual.pdf,32.37,30.19,28.92,31.74,26.96,44.77,7.51,56.34,3.5,31.63
+L000000032,ALM,Metals & Mining,2024,annual,L000000032_ALM_FY2024_annual.pdf,12.56,22.76,37.93,30.04,0.95,24.25,0.0,53.15,0.0,18.38
+L000000032,ALM,Metals & Mining,2025,annual,L000000032_ALM_FY2025_annual.pdf,26.3,25.9,30.1,33.39,9.67,49.28,0.25,58.1,4.77,27.33
+L000000034,JPR,Oil & Gas – Exploration & Production,2025,annual,L000000034_JPR_FY2025_annual.pdf,32.77,28.82,31.41,41.55,9.35,67.05,4.5,61.97,7.76,32.92
+L000000035,P1E,Fuel Cells & Industrial Batteries,2025,annual,L000000035_P1E_FY2025_annual.pdf,37.44,33.0,25.91,0.0,18.17,49.65,30.38,54.75,5.87,34.82
+L000000037,ATS,Oil & Gas – Exploration & Production,2025,annual,L000000037_ATS_FY2025_annual.pdf,41.76,40.63,40.89,38.59,41.33,57.9,18.46,57.39,12.35,41.18
+L000000038,MAY,Oil & Gas – Exploration & Production,2025,annual,L000000038_MAY_FY2025_annual.pdf,31.92,32.55,21.21,29.85,17.54,56.41,0.67,59.32,1.06,30.73
+L000000044,MEL,Oil & Gas – Exploration & Production,2025,annual,L000000044_MEL_FY2025_annual.pdf,21.11,33.95,26.03,27.98,12.42,28.86,7.5,54.27,2.69,24.21
+L000000045,WTC,Software & IT Services,2024,annual,L000000045_WTC_FY2024_annual.pdf,44.17,43.88,47.7,0.0,33.9,64.49,31.0,60.66,19.09,44.64
+L000000045,WTC,Software & IT Services,2025,annual,L000000045_WTC_FY2025_annual.pdf,46.16,46.14,52.71,0.0,33.0,67.1,43.3,59.26,19.92,47.14
+L000000046,XRO,Software & IT Services,2025,sustainability,L000000046_XRO_FY2025_sustainability.pdf,43.51,41.46,42.26,0.0,40.7,61.84,12.74,66.24,12.65,42.91
+L000000050,MAQ,Software & IT Services,2024,annual,L000000050_MAQ_FY2024_annual.pdf,28.45,27.59,38.0,0.0,20.25,40.69,8.57,54.74,11.12,29.71
+L000000050,MAQ,Software & IT Services,2025,annual,L000000050_MAQ_FY2025_annual.pdf,38.3,37.4,37.74,0.0,22.36,60.06,25.21,56.9,11.66,38.04
+L000000051,MP1,Software & IT Services,2024,annual,L000000051_MP1_FY2024_annual.pdf,26.21,27.37,31.33,0.0,9.12,53.91,1.33,54.34,3.0,27.21
+L000000051,MP1,Software & IT Services,2025,annual,L000000051_MP1_FY2025_annual.pdf,26.59,29.52,34.54,0.0,21.74,42.54,4.29,51.12,7.89,28.37
+L000000052,IRE,Software & IT Services,2024,annual,L000000052_IRE_FY2024_annual.pdf,49.92,47.34,40.65,0.0,42.11,65.96,32.96,63.83,17.46,48.01
+L000000052,IRE,Software & IT Services,2025,annual,L000000052_IRE_FY2025_annual.pdf,50.03,48.06,38.66,0.0,49.81,70.83,13.1,68.96,14.51,47.93
+L000000067,MQG,Investment Banking & Brokerage,2024,annual,L000000067_MQG_FY2024_annual.pdf,44.28,48.4,44.46,0.0,43.35,60.51,31.1,58.89,12.49,45.13
+L000000067,MQG,Asset Management & Custody Activities,2025,annual,L000000067_MQG_FY2025_annual.pdf,51.74,43.3,40.37,0.0,39.94,73.37,27.66,65.1,18.79,48.35
+L000000068,XYZ,Consumer Finance,2025,annual,L000000068_XYZ_FY2025_annual.pdf,28.81,31.95,23.92,0.0,19.29,38.55,15.14,51.95,1.55,28.7
+L000000073,CGF,Asset Management & Custody Activities,2024,annual,L000000073_CGF_FY2024_annual.pdf,45.31,39.5,41.4,0.0,39.74,62.38,20.9,60.97,17.27,43.56
+L000000073,CGF,Asset Management & Custody Activities,2025,annual,L000000073_CGF_FY2025_annual.pdf,51.37,47.72,42.35,0.0,48.29,75.29,18.41,66.61,18.21,49.28
+L000000089,CSL,Biotechnology & Pharmaceuticals,2024,annual,L000000089_CSL_FY2024_annual.pdf,49.12,46.17,31.73,0.0,46.17,66.35,17.98,64.93,12.78,45.92
+L000000089,CSL,Biotechnology & Pharmaceuticals,2025,annual,L000000089_CSL_FY2025_annual.pdf,44.49,46.42,34.78,0.0,37.42,66.21,15.26,66.19,12.24,43.42
+L000000091,MSB,Biotechnology & Pharmaceuticals,2024,annual,L000000091_MSB_FY2024_annual.pdf,22.6,29.72,27.68,0.0,10.13,42.79,0.0,54.2,1.46,24.79
+L000000091,MSB,Biotechnology & Pharmaceuticals,2025,annual,L000000091_MSB_FY2025_annual.pdf,28.9,34.8,27.58,0.0,12.59,45.8,19.6,54.42,0.53,29.88
+L000000093,PYC,Biotechnology & Pharmaceuticals,2024,annual,L000000093_PYC_FY2024_annual.pdf,17.19,21.58,32.8,0.0,5.68,25.76,4.0,50.11,5.1,20.41
+L000000111,RMD,Medical Equipment & Supplies,2025,sustainability,L000000111_RMD_FY2025_sustainability.pdf,41.52,40.94,52.79,0.0,39.57,67.2,12.65,64.18,11.9,43.1
+L000000133,SGH,Industrial Machinery & Goods,2025,annual,L000000133_SGH_FY2025_annual.pdf,43.91,45.48,41.73,0.0,38.84,66.41,20.71,61.52,13.81,43.89
+L000000155,BXB,Professional & Commercial Services,2025,sustainability,L000000155_BXB_FY2025_sustainability.pdf,42.8,45.75,37.8,0.0,39.72,47.7,35.56,57.24,17.44,42.64
+L000000177,ALL,Casinos & Gaming,2025,sustainability,L000000177_ALL_FY2025_sustainability.pdf,45.72,43.8,32.74,0.0,41.81,73.86,2.79,63.97,16.11,43.39

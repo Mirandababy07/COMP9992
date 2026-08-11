@@ -1,0 +1,272 @@
+[
+  {
+    "Metric": "(1) Total energy consumed",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Gigajoules (GJ), ",
+    "Code": "SASB-TC-IM-130a.1.1",
+    "Topic": "Environmental Footprint of Hardware Infrastructure",
+    "Type": "Discolosure Topics & metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) percentage grid electricity",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-TC-IM-130a.1.2",
+    "Topic": "Environmental Footprint of Hardware Infrastructure",
+    "Type": "Discolosure Topics & metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(3) percentage renewable",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-TC-IM-130a.1.3",
+    "Topic": "Environmental Footprint of Hardware Infrastructure",
+    "Type": "Discolosure Topics & metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Total water withdrawn",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Thousand cubic metres (m³),",
+    "Code": "SASB-TC-SI-130a.2",
+    "Topic": "Environmental Footprint of Hardware Infrastructure",
+    "Type": "Discolosure Topics & metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) total water consumed",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Thousand cubic metres (m³),",
+    "Code": "SASB-TC-IM-130a.2.1",
+    "Topic": "Environmental Footprint of Hardware Infrastructure",
+    "Type": "Discolosure Topics & metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(3) percentage of each in regions with High or Extremely High Baseline Water Stress",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": " Percentage (%)",
+    "Code": "SASB-TC-IM-130a.2.2",
+    "Topic": "Environmental Footprint of Hardware Infrastructure",
+    "Type": "Discolosure Topics & metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Discussion of the integration of environmental considerations into strategic planning for data centre needs",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-TC-IM-130a.3",
+    "Topic": "Environmental Footprint of Hardware Infrastructure",
+    "Type": "Discolosure Topics & metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of policies and practices relating to targeted advertising and user privacy",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-TC-SI-220a.1",
+    "Topic": "Data Privacy, Advertising Standards & Freedom of Expression",
+    "Type": "Discolosure Topics & metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of users whose information is used for secondary purposes",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-TC-IM-220a.2",
+    "Topic": "Data Privacy & Freedom of Expression",
+    "Type": "Discolosure Topics & metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total amount of monetary losses as a result of legal proceedings associated with user privacy",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "SASB-TC-IM-220a.3",
+    "Topic": "Data Privacy, Advertising Standards & Freedom of Expression",
+    "Type": "Discolosure Topics & metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Number of law enforcement requests for user information",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, ",
+    "Code": "SASB-TC-IM-220a.4.1",
+    "Topic": "Data Privacy, Advertising Standards & Freedom of Expression",
+    "Type": "Discolosure Topics & metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) number of users whose information was requested",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, ",
+    "Code": "SASB-TC-IM-220a.4.2",
+    "Topic": "Data Privacy, Advertising Standards & Freedom of Expression",
+    "Type": "Discolosure Topics & metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": " (3) percentage resulting in disclosure",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-TC-IM-220a.4.3",
+    "Topic": "Data Privacy, Advertising Standards & Freedom of Expression",
+    "Type": "Discolosure Topics & metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "List of countries where core products or services are subject to government-required monitoring, blocking, content filtering, or censoring",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-TC-IM-220a.5",
+    "Topic": "Data Privacy, Advertising Standards & Freedom of Expression",
+    "Type": "Discolosure Topics & metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of government requests to remove content, percentage compliance with requests",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Percentage (%)",
+    "Code": "SASB-TC - IM - 220a.6",
+    "Topic": "Data Privacy, Advertising Standards & Freedom of Expression",
+    "Type": "Discolosure Topics & metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Number of data breaches",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number,",
+    "Code": "SASB-TC-IM-230a.1.1",
+    "Topic": "Data Security",
+    "Type": "Discolosure Topics & metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) percentage that are personal data breaches",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number,",
+    "Code": "SASB-TC-IM-230a.1.2",
+    "Topic": "Data Security",
+    "Type": "Discolosure Topics & metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(3) number of users affected",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": " Percentage (%)",
+    "Code": "SASB-TC-IM-230a.1.3",
+    "Topic": "Data Security",
+    "Type": "Discolosure Topics & metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of approach to identifying and addressing data security risks, including use of third-party cybersecurity standards",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-TC-IM-230a.2",
+    "Topic": "Data Security",
+    "Type": "Discolosure Topics & metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of employees that require a work visa",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-TC - IM - 330a.1.1",
+    "Topic": "Employee Recruitment, Inclusion & Performance",
+    "Type": "Discolosure Topics & metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Employee engagement as a percentage",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-TC - IM - 330a.2",
+    "Topic": "Employee Recruitment, Inclusion & Performance",
+    "Type": "Discolosure Topics & metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of (1) gender and (2) diversity group representation for (a) executive management, (b) non - executive management, (c) technical employees and (d) all other employees",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-TC - IM - 330a.1.2",
+    "Topic": "Employee Diversity & Inclusion",
+    "Type": "Discolosure Topics & metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total amount of monetary losses as a result of legal proceedings associated with anti-competitive behaviour regulations",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "SASB-TC-IM-520a.1",
+    "Topic": "Intellectual Property Protection & Competitive Behaviour",
+    "Type": "Discolosure Topics & metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Entity - defined measure of user activity",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": null,
+    "Code": "SASB-TC - IM - 000.A",
+    "Topic": null,
+    "Type": "Activity metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Data processing capacity",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Petabytes",
+    "Code": "SASB-TC - IM - 000.B.1",
+    "Topic": null,
+    "Type": "Activity metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "percentage outsourced",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-TC - IM - 000.B.2",
+    "Topic": null,
+    "Type": "Activity metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Amount of data storage",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Petabytes",
+    "Code": "SASB-TC - IM - 000.C",
+    "Topic": null,
+    "Type": "Activity metrics",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

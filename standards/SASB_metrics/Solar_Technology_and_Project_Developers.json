@@ -1,0 +1,282 @@
+[
+  {
+    "Metric": "Total energy consumed",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Gigajoules (GJ)",
+    "Code": "SASB-RR-ST-130a.1.1",
+    "Topic": "Energy Management in Manufacturing",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of energy consumed from grid electricity",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-RR-ST-130a.1.2",
+    "Topic": "Energy Management in Manufacturing",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of energy consumed from renewable resources",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-RR-ST-130a.1.3",
+    "Topic": "Energy Management in Manufacturing",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total water withdrawn",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Thousand cubic metres (m³)",
+    "Code": "SASB-RR-ST-140a.1.1",
+    "Topic": "Water Management in Manufacturing",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total water consumed",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Thousand cubic metres (m³)",
+    "Code": "SASB-RR-ST-140a.1.2",
+    "Topic": "Water Management in Manufacturing",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of total water withdrawn in regions with High or Extremely High Baseline Water Stress",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-RR-ST-140a.1.3",
+    "Topic": "Water Management in Manufacturing",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of total water consumed in regions with High or Extremely High Baseline Water Stress",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-RR-ST-140a.1.4",
+    "Topic": "Water Management in Manufacturing",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of water management risks and discussion of strategies and practices to mitigate those risks",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-RR-ST-140a.2",
+    "Topic": "Water Management in Manufacturing",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Amount of hazardous waste generated",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-RR-ST-150a.1.1",
+    "Topic": "Hazardous Waste Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of waste recycled",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-RR-ST-150a.1.2",
+    "Topic": "Hazardous Waste Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of reportable spills",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-RR-ST-150a.2.1",
+    "Topic": "Hazardous Waste Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Aggregate quantity of reportable spills",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Kilogrammes (kg)",
+    "Code": "SASB-RR-ST-150a.2.2",
+    "Topic": "Hazardous Waste Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Quantity of reportable spills recovered",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Kilogrammes (kg)",
+    "Code": "SASB-RR-ST-150a.2.3",
+    "Topic": "Hazardous Waste Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of project delays related to ecological impacts",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-RR-ST-160a.1.1",
+    "Topic": "Ecological Impacts of Project Development",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Duration of project delays related to ecological impacts",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Days",
+    "Code": "SASB-RR-ST-160a.1.2",
+    "Topic": "Ecological Impacts of Project Development",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of efforts in solar energy system project development to address community and ecological impacts",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-RR-ST-160a.2",
+    "Topic": "Ecological Impacts of Project Development",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of risks associated with integration of solar energy into existing energy infrastructure and discussion of efforts to manage those risks",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-RR-ST-410a.1",
+    "Topic": "Management of Energy Infrastructure Integration & Related Regulations",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of risks and opportunities associated with energy policy and its effect on the integration of solar energy into existing energy infrastructure",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-RR-ST-410a.2",
+    "Topic": "Management of Energy Infrastructure Integration & Related Regulations",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of products sold that are recyclable or reusable",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-RR-ST-410b.1",
+    "Topic": "Product End-of-life Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Weight of end-of-life material recovered",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-RR-ST-410b.2.1",
+    "Topic": "Product End-of-life Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of end-of-life material recycled",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-RR-ST-410b.2.2",
+    "Topic": "Product End-of-life Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of products by revenue that contain IEC 62474 declarable substances, arsenic compounds, antimony compounds, or beryllium compounds",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-RR-ST-410b.3",
+    "Topic": "Product End-of-life Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of approach and strategies to design products for high-value recycling",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-RR-ST-410b.4",
+    "Topic": "Product End-of-life Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of the management of risks associated with the use of critical materials",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-RR-ST-440a.1",
+    "Topic": "Materials Sourcing",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of the management of environmental risks associated with the polysilicon supply chain",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-RR-ST-440a.2",
+    "Topic": "Materials Sourcing",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total capacity of photovoltaic (PV) solar modules produced",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Megawatts (MW)",
+    "Code": "SASB-RR-ST-000.A",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total capacity of completed solar energy systems",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Megawatts (MW)",
+    "Code": "SASB-RR-ST-000.B",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total project development assets",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "SASB-RR-ST-000.C",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

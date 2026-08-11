@@ -1,0 +1,82 @@
+[
+  {
+    "Metric": "Management of material topics (management approach)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-12.5.1",
+    "Topic": "Biodiversity",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Policies to halt and reverse biodiversity loss (describe key policies, actions, scope, and outcomes)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-101-12.5.2",
+    "Topic": "Biodiversity",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of biodiversity impacts (management approach, impacts)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-101-12.5.3",
+    "Topic": "Biodiversity",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Identification of biodiversity impacts (impacts)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-101-12.5.4",
+    "Topic": "Biodiversity",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Locations with biodiversity impacts (impacts)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-101-12.5.5",
+    "Topic": "Biodiversity",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Direct drivers of biodiversity loss (describe key policies, actions, scope, and outcomes)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-101-12.5.6",
+    "Topic": "Biodiversity",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Changes to the state of biodiversity (describe key policies, actions, scope, and outcomes)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-101-12.5.7",
+    "Topic": "Biodiversity",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Ecosystem services (describe key policies, actions, scope, and outcomes)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-101-12.5.8",
+    "Topic": "Biodiversity",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

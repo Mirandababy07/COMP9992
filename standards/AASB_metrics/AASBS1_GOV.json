@@ -1,0 +1,262 @@
+[
+  {
+    "Metric": "Governance body or individual responsible for oversight of sustainability-related risks identified",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-GOV-01",
+    "Topic": "General Sustainability Governance",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Governance body or individual responsible for oversight of sustainability-related opportunities identified",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-GOV-02",
+    "Topic": "General Sustainability Governance",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "How responsibilities for sustainability-related risks are reflected in terms of reference, mandates, role descriptions or policies disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-GOV-03",
+    "Topic": "General Sustainability Governance",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "How responsibilities for sustainability-related opportunities are reflected in terms of reference, mandates, role descriptions or policies disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-GOV-04",
+    "Topic": "General Sustainability Governance",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "How governance body determines whether appropriate skills and competencies are available or will be developed disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-GOV-05",
+    "Topic": "General Sustainability Governance",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "How governance body is informed about sustainability-related risks disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-GOV-06A",
+    "Topic": "General Sustainability Governance",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "How often governance body is informed about sustainability-related risks disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-GOV-06B",
+    "Topic": "General Sustainability Governance",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "How governance body is informed about sustainability-related opportunities disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-GOV-06C",
+    "Topic": "General Sustainability Governance",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "How often governance body is informed about sustainability-related opportunities disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-GOV-06D",
+    "Topic": "General Sustainability Governance",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "How governance body considers sustainability-related risks in overseeing strategy disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-GOV-07A",
+    "Topic": "General Sustainability Governance",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "How governance body considers sustainability-related risks in overseeing major transactions disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-GOV-07B",
+    "Topic": "General Sustainability Governance",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "How governance body considers sustainability-related risks in overseeing risk management disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-GOV-07C",
+    "Topic": "General Sustainability Governance",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "How governance body considers sustainability-related opportunities in overseeing strategy disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-GOV-07D",
+    "Topic": "General Sustainability Governance",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "How governance body considers sustainability-related opportunities in overseeing major transactions disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-GOV-07E",
+    "Topic": "General Sustainability Governance",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "How governance body considers sustainability-related opportunities in overseeing risk management disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-GOV-07F",
+    "Topic": "General Sustainability Governance",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "How governance body considers trade-offs associated with sustainability-related risks and opportunities disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-GOV-08",
+    "Topic": "General Sustainability Governance",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "How governance body oversees target-setting for sustainability-related targets disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-GOV-09A",
+    "Topic": "General Sustainability Governance",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "How governance body monitors progress toward sustainability-related targets disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-GOV-09B",
+    "Topic": "General Sustainability Governance",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Whether related performance metrics are included in remuneration policies disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-GOV-10A",
+    "Topic": "General Sustainability Governance",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "How related performance metrics are included in remuneration policies disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-GOV-10B",
+    "Topic": "General Sustainability Governance",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management role in governance processes for sustainability-related risks disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-GOV-11",
+    "Topic": "General Sustainability Governance",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management role in governance processes for sustainability-related opportunities disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-GOV-12",
+    "Topic": "General Sustainability Governance",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Whether management role is delegated to a specific position or committee disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-GOV-13",
+    "Topic": "General Sustainability Governance",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "How oversight is exercised over delegated management position or committee disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-GOV-14",
+    "Topic": "General Sustainability Governance",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Whether management uses controls and procedures to support oversight of sustainability-related risks and opportunities disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-GOV-15",
+    "Topic": "General Sustainability Governance",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "How management controls and procedures are integrated with other internal functions disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-GOV-16",
+    "Topic": "General Sustainability Governance",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

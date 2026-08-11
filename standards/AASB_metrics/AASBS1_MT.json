@@ -1,0 +1,262 @@
+[
+  {
+    "Metric": "Metrics required by applicable Australian Sustainability Reporting Standards disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-MT-01",
+    "Topic": "Sustainability Metrics and Targets",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Entity-used metrics to measure and monitor sustainability-related risks disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-MT-02A",
+    "Topic": "Sustainability Metrics and Targets",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Entity-used metrics to measure and monitor sustainability-related opportunities disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-MT-02B",
+    "Topic": "Sustainability Metrics and Targets",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Industry-based metrics associated with particular business models, activities or other common industry features disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-MT-03",
+    "Topic": "Sustainability Metrics and Targets",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Source of externally sourced metric identified",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-MT-04",
+    "Topic": "Sustainability Metrics and Targets",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Definition of entity-developed metric disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-MT-05",
+    "Topic": "Sustainability Metrics and Targets",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Whether entity-developed metric is absolute, relative or qualitative disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-MT-06",
+    "Topic": "Sustainability Metrics and Targets",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Whether entity-developed metric is validated by a third party disclosed if applicable",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-MT-07",
+    "Topic": "Sustainability Metrics and Targets",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Method used to calculate entity-developed metric disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-MT-08",
+    "Topic": "Sustainability Metrics and Targets",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Inputs used to calculate entity-developed metric disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-MT-09A",
+    "Topic": "Sustainability Metrics and Targets",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Significant assumptions used to calculate entity-developed metric disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-MT-09B",
+    "Topic": "Sustainability Metrics and Targets",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Specific quantitative or qualitative target disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-MT-10",
+    "Topic": "Sustainability Metrics and Targets",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Metric used to set the target disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-MT-11A",
+    "Topic": "Sustainability Metrics and Targets",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Metric used to monitor progress toward the target disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-MT-11B",
+    "Topic": "Sustainability Metrics and Targets",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Target period disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-MT-12",
+    "Topic": "Sustainability Metrics and Targets",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Base period disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-MT-13",
+    "Topic": "Sustainability Metrics and Targets",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Milestones or interim targets disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-MT-14",
+    "Topic": "Sustainability Metrics and Targets",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Narrative performance against target disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-MT-15",
+    "Topic": "Sustainability Metrics and Targets",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Quantified performance against target disclosed",
+    "Framework": "AASB S1",
+    "Category": "Quantitative",
+    "Unit": "Entity-specific quantitative unit",
+    "Code": "AASBS1-MT-16",
+    "Topic": "Sustainability Metrics and Targets",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Analysis of trends or changes in performance against target disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-MT-17",
+    "Topic": "Sustainability Metrics and Targets",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Target revision disclosed if applicable",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-MT-18",
+    "Topic": "Sustainability Metrics and Targets",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Explanation for target revision disclosed if applicable",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-MT-19",
+    "Topic": "Sustainability Metrics and Targets",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Consistency of metric definition and calculation over time disclosed",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-MT-20",
+    "Topic": "Sustainability Metrics and Targets",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Comparative prior-period information for sustainability-related metrics disclosed where relevant",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-MT-21",
+    "Topic": "Sustainability Metrics and Targets",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Comparative prior-period information for sustainability-related targets disclosed where relevant",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-MT-22",
+    "Topic": "Sustainability Metrics and Targets",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Metrics and targets labelled and defined using meaningful, clear and precise names and descriptions",
+    "Framework": "AASB S1",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS1-MT-23",
+    "Topic": "Sustainability Metrics and Targets",
+    "Type": "Sustainability-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

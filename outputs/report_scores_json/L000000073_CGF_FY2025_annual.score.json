@@ -1,0 +1,52 @@
+{
+  "company_id": "L000000073",
+  "asx_code": "CGF",
+  "company_name": "CHALLENGER LIMITED",
+  "report_year": "2025",
+  "report_type": "annual",
+  "file_name": "L000000073_CGF_FY2025_annual.pdf",
+  "sasb_industry": "Asset Management & Custody Activities",
+  "AASB_S2": {
+    "coverage_score": 50.11,
+    "depth_score": 80.28,
+    "quantification_targetability_score": 19.2,
+    "verifiability_internal_accuracy_score": 68.24,
+    "comparability_reporting_consistency_score": 18.84,
+    "AASB_S2_score": 51.37,
+    "item_count": 236
+  },
+  "AASB_S1": {
+    "coverage_score": 47.08,
+    "depth_score": 73.13,
+    "quantification_targetability_score": 20.0,
+    "verifiability_internal_accuracy_score": 65.26,
+    "comparability_reporting_consistency_score": 10.07,
+    "AASB_S1_score": 47.72,
+    "item_count": 155
+  },
+  "SASB": {
+    "coverage_score": 42.0,
+    "depth_score": 56.58,
+    "quantification_targetability_score": 12.86,
+    "verifiability_internal_accuracy_score": 61.32,
+    "comparability_reporting_consistency_score": 26.32,
+    "SASB_score": 42.35,
+    "item_count": 25
+  },
+  "GRI": {
+    "coverage_score": 0.0,
+    "depth_score": 0.0,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 0.0,
+    "comparability_reporting_consistency_score": 0.0,
+    "GRI_score": 0.0,
+    "item_count": 0
+  },
+  "overall_score": 49.28,
+  "overall_coverage_score": 48.29,
+  "overall_depth_score": 75.29,
+  "overall_quantification_targetability_score": 18.41,
+  "overall_verifiability_internal_accuracy_score": 66.61,
+  "overall_comparability_reporting_consistency_score": 18.21,
+  "has_gri": false
+}

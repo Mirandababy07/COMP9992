@@ -1,0 +1,82 @@
+[
+  {
+    "Metric": "(1) Number of recalls",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-CG-TS-250a.1.1",
+    "Topic": "Chemical & Safety Hazards of Products",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) Total units recalled",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-CG-TS-250a.1.2",
+    "Topic": "Chemical & Safety Hazards of Products",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total amount of monetary losses as a result of legal proceedings associated with product safety",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "SASB-CG-TS-250a.3",
+    "Topic": "Chemical & Safety Hazards of Products",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Discussion of processes to assess and manage risks or hazards associated with chemicals in products",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-CG-TS-250a.4",
+    "Topic": "Chemical & Safety Hazards of Products",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of facilities audited to a social responsibility code of conduct",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-CG-TS-430a.1",
+    "Topic": "Labour Conditions in the Supply Chain",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Direct suppliers' social responsibility audit (1) non-conformance rate",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-CG-TS-430a.2.1",
+    "Topic": "Labour Conditions in the Supply Chain",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Direct suppliers' social responsibility audit (2) associated corrective action rate for (a) priority non-conformances",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-CG-TS-430a.2.2",
+    "Topic": "Labour Conditions in the Supply Chain",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Direct suppliers' social responsibility audit (2) associated corrective action rate for (b) other non-conformances",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-CG-TS-430a.2.3",
+    "Topic": "Labour Conditions in the Supply Chain",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

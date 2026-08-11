@@ -1,0 +1,52 @@
+{
+  "company_id": "L000000018",
+  "asx_code": "RBR",
+  "company_name": "RBR GROUP LIMITED",
+  "report_year": "2025",
+  "report_type": "annual",
+  "file_name": "L000000018_RBR_FY2025_annual.pdf",
+  "sasb_industry": "Professional & Commercial Services",
+  "AASB_S2": {
+    "coverage_score": 6.45,
+    "depth_score": 29.46,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 50.54,
+    "comparability_reporting_consistency_score": 1.79,
+    "AASB_S2_score": 20.32,
+    "item_count": 236
+  },
+  "AASB_S1": {
+    "coverage_score": 14.38,
+    "depth_score": 23.3,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 50.8,
+    "comparability_reporting_consistency_score": 0.0,
+    "AASB_S1_score": 20.95,
+    "item_count": 155
+  },
+  "SASB": {
+    "coverage_score": 2.27,
+    "depth_score": 50.0,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 45.0,
+    "comparability_reporting_consistency_score": 0.0,
+    "SASB_score": 21.82,
+    "item_count": 22
+  },
+  "GRI": {
+    "coverage_score": 0.0,
+    "depth_score": 0.0,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 0.0,
+    "comparability_reporting_consistency_score": 0.0,
+    "GRI_score": 0.0,
+    "item_count": 0
+  },
+  "overall_score": 20.67,
+  "overall_coverage_score": 7.41,
+  "overall_depth_score": 31.31,
+  "overall_quantification_targetability_score": 0.0,
+  "overall_verifiability_internal_accuracy_score": 49.76,
+  "overall_comparability_reporting_consistency_score": 1.16,
+  "has_gri": false
+}

@@ -1,0 +1,202 @@
+[
+  {
+    "Metric": "(1) Total energy consumed ",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Gigajoules (GJ), Percentage (%)",
+    "Code": "SASB-CG-MR-130a.1.1",
+    "Topic": "Energy Management in Retail & Distribution",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) percentage grid electricity",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Gigajoules (GJ), Percentage (%)",
+    "Code": "SASB-CG-MR-130a.1.2",
+    "Topic": "Energy Management in Retail & Distribution",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(3) percentage renewable",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Gigajoules (GJ), Percentage (%)",
+    "Code": "SASB-CG-MR-130a.1.3",
+    "Topic": "Energy Management in Retail & Distribution",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of policies and practices\nrelating to targeted advertising and user\nprivacy",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-CG-EC-220a.2",
+    "Topic": "Data Privacy & Advertising Standards",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of approach to identifying and addressing data security risks",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-CG-EC-230a.1",
+    "Topic": "Data Security",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Number of data breaches",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Percentage (%)",
+    "Code": "SASB-CG-MR-230a.2.1",
+    "Topic": "Data Security",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": " (2) percentage that are personal data breaches",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Percentage (%)",
+    "Code": "SASB-CG-MR-230a.2.2",
+    "Topic": "Data Security",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": " (3) number of customers affected 1",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Percentage (%)",
+    "Code": "SASB-CG-MR-230a.2.3",
+    "Topic": "Data Security",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Employee engagement as a percentage 2",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-CG-EC-330a.1",
+    "Topic": "Employee Recruitment, Inclusion & Performance",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Voluntary turnover rate for all employees",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-CG-EC-330a.2.1",
+    "Topic": "Employee Recruitment, Inclusion & Performance",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) involuntary turnover rate for all employees",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-CG-EC-330a.2.2",
+    "Topic": "Employee Recruitment, Inclusion & Performance",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of (1) gender and for (a) executive management",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-CG-MR-330a.1.1",
+    "Topic": "Workforce Diversity & Inclusion",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of (1) gender and for (b) non-executive management",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-CG-MR-330a.1.2",
+    "Topic": "Workforce Diversity & Inclusion",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of (1) gender and  (c) all other employees 3",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-CG-MR-330a.1.3",
+    "Topic": "Workforce Diversity & Inclusion",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of technical employees that require a work visa 4",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-CG-EC-330a.4",
+    "Topic": "Employee Recruitment, Inclusion & Performance",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total greenhouse gas (GHG) footprint of product shipments",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t) CO₂-e",
+    "Code": "SASB-CG-EC-410a.1",
+    "Topic": "Product Packaging & Distribution",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Discussion of strategies to reduce the environmental impact of product delivery",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-CG-EC-410a.2",
+    "Topic": "Product Packaging & Distribution",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Entity-defined measure of user activity5",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-CG-EC-000.A",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Data processing capacity, percentage outsourced6",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "See note",
+    "Code": "SASB-CG-EC-000.B",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of shipments",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-CG-EC-000.C",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

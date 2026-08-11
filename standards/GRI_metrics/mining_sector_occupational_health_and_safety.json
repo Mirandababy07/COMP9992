@@ -1,0 +1,112 @@
+[
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-14.16.1",
+    "Topic": "Occupational health and safety",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Occupational health and safety management system",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-403-14.16.2",
+    "Topic": "Occupational health and safety",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Hazard identification, risk assessment, and incident (how ensures the provision of gender-appropriate personal protective equipment for workers)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-403-14.16.3",
+    "Topic": "Occupational health and safety",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Occupational health services",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-403-14.16.4",
+    "Topic": "Occupational health and safety",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Worker participation, consultation, and communication on (how seeks to ensure women’s participation in formal joint management-worker health and safety committees, and...)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-403-14.16.5",
+    "Topic": "Occupational health and safety",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Worker training on occupational health and safety",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-403-14.16.6",
+    "Topic": "Occupational health and safety",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Promotion of worker health",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-403-14.16.7",
+    "Topic": "Occupational health and safety",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Prevention and mitigation of occupational health and safety (impacts directly linked by business relationships)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-403-14.16.8",
+    "Topic": "Occupational health and safety",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Workers covered by an occupational health and safety (management system; unit: %; count)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "%; count",
+    "Code": "GRI-403-14.16.9",
+    "Topic": "Occupational health and safety",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Work-related injuries",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count; rate",
+    "Code": "GRI-403-14.16.10",
+    "Topic": "Occupational health and safety",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Work-related ill health",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count; rate",
+    "Code": "GRI-403-14.16.11",
+    "Topic": "Occupational health and safety",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

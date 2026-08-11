@@ -1,0 +1,52 @@
+{
+  "company_id": "L000000001",
+  "asx_code": "BHP",
+  "company_name": "BHP GROUP LIMITED",
+  "report_year": "2025",
+  "report_type": "annual",
+  "file_name": "L000000001_BHP_FY2025_annual.pdf",
+  "sasb_industry": "Metals & Mining",
+  "AASB_S2": {
+    "coverage_score": 52.74,
+    "depth_score": 74.03,
+    "quantification_targetability_score": 23.85,
+    "verifiability_internal_accuracy_score": 67.22,
+    "comparability_reporting_consistency_score": 9.66,
+    "AASB_S2_score": 50.53,
+    "item_count": 236
+  },
+  "AASB_S1": {
+    "coverage_score": 52.9,
+    "depth_score": 71.62,
+    "quantification_targetability_score": 20.0,
+    "verifiability_internal_accuracy_score": 68.11,
+    "comparability_reporting_consistency_score": 8.11,
+    "AASB_S1_score": 49.39,
+    "item_count": 155
+  },
+  "SASB": {
+    "coverage_score": 16.54,
+    "depth_score": 72.5,
+    "quantification_targetability_score": 24.29,
+    "verifiability_internal_accuracy_score": 72.75,
+    "comparability_reporting_consistency_score": 42.5,
+    "SASB_score": 45.93,
+    "item_count": 68
+  },
+  "GRI": {
+    "coverage_score": 34.85,
+    "depth_score": 71.7,
+    "quantification_targetability_score": 22.67,
+    "verifiability_internal_accuracy_score": 63.74,
+    "comparability_reporting_consistency_score": 15.49,
+    "GRI_score": 45.07,
+    "item_count": 132
+  },
+  "overall_score": 49.35,
+  "overall_coverage_score": 47.36,
+  "overall_depth_score": 73.29,
+  "overall_quantification_targetability_score": 23.2,
+  "overall_verifiability_internal_accuracy_score": 67.56,
+  "overall_comparability_reporting_consistency_score": 13.3,
+  "has_gri": true
+}

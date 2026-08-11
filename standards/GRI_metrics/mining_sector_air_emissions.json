@@ -1,0 +1,22 @@
+[
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-14.3.1",
+    "Topic": "Air emissions",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Nitrogen oxides (NO), sulfur oxides (SO), and other significant (significant air emissions9 relevant for the site, in kilograms or multiples)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "kilograms",
+    "Code": "GRI-305-14.3.2",
+    "Topic": "Air emissions",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

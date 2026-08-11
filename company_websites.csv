@@ -1,0 +1,251 @@
+asx_code,company_name,company_website,source
+BHP,BHP GROUP LIMITED,https://bhp.com/,partial_fillna
+NEM,NEWMONT CORPORATION,https://newmont.com/,full
+FMG,FORTESCUE LTD,https://www.fortescue.com/,partial_fillna
+RIO,RIO TINTO LIMITED,https://www.riotinto.com/,full
+NST,NORTHERN STAR RESOURCES LTD,https://www.nsrltd.com/,full
+EVN,EVOLUTION MINING LIMITED,https://www.evolutionmining.com/,full
+AMC,AMCOR PLC,https://www.amcor.com/,full
+AAI,ALCOA CORPORATION,https://www.alcoa.com/,partial_fillna
+GGR,GOLDEN GLOBE RESOURCES LTD.,https://www.goldengloberesources.com/,full
+RGL,RIVERSGOLD LIMITED,https://www.riversgold.com.au/,partial_fillna
+LGM,LEGACY MINERALS HOLDINGS LIMITED,https://legacyminerals.com.au/,partial_fillna
+MRZ,MONT ROYAL RESOURCES LIMITED,https://www.montroyalres.com/,full
+HMX,HAMMER METALS LIMITED,https://www.hammermetals.com.au/,partial_fillna
+LMS,LITCHFIELD MINERALS LIMITED,https://litchfieldminerals.com.au/,partial_fillna
+BPM,BPM MINERALS LIMITED,https://www.bpmminerals.com/,full
+ARI,ARIKA RESOURCES LIMITED,https://www.arika.com.au/,partial_fillna
+PNT,PANTHER METALS LTD,https://www.panthermetals.com.au/,partial_fillna
+RBR,RBR GROUP LIMITED,https://www.rbrgroup.com.au/,full
+LRD,LORD RESOURCES LIMITED,https://lordresources.com/,full
+RLC,REEDY LAGOON CORPORATION LIMITED,https://www.reedylagoon.com.au/,full
+VTA,VITA RESOURCES NL,https://vitaresources.au/,partial_fillna
+AOA,AUSMON RESOURCES LIMITED,https://www.ausmonresources.com.au/,full
+WDS,WOODSIDE ENERGY GROUP LTD,https://www.woodside.com/,partial_fillna
+STO,SANTOS LIMITED,https://www.santos.com/,partial_fillna
+NXG,NEXGEN ENERGY (CANADA) LTD,https://www.nexgenenergy.ca/,full
+YAL,YANCOAL AUSTRALIA LIMITED,https://www.yancoal.com.au/,full
+ALD,AMPOL LIMITED,https://www.ampol.com.au/,partial_fillna
+WHC,WHITEHAVEN COAL LIMITED,https://www.whitehavencoal.com.au/,full
+PDN,PALADIN ENERGY LTD,https://www.paladinenergy.com.au/,full
+NHC,NEW HOPE CORPORATION LIMITED,https://newhopegroup.com.au/,partial_fillna
+HHR,HARTSHEAD RESOURCES NL,https://hartshead-resources.com.au/,full
+ALM,ALMA METALS LIMITED,https://www.almametals.com.au/,full
+HE8,HELIOS ENERGY LTD,https://www.heliosenergyltd.com/,full
+JPR,JUPITER ENERGY LIMITED,https://www.jupiterenergy.com.au/,full
+P1E,PURE ONE CORPORATION LIMITED,https://pure1corp.com/,partial_fillna
+MNE,MACALLUM NEW ENERGY LIMITED,https://www.macnewenergy.com.au/,full
+ATS,AUSTRALIS OIL & GAS LIMITED,https://www.australisoil.com/,partial_fillna
+MAY,MELBANA ENERGY LIMITED,https://www.melbana.com/,full
+AOK,AUSTRALIAN OIL COMPANY LIMITED.,https://australianoilco.com.au/,full
+WEL,WINCHESTER ENERGY LTD,https://winchesterenergyltd.com/,full
+BUY,BOUNTY OIL & GAS NL,https://www.bountyoil.com/,full
+SAN,SAGALIO ENERGY LIMITED,https://www.feore.com/,partial_fillna
+KEY,KEY PETROLEUM LIMITED,https://www.keypetroleum.com.au/,full
+MEL,METGASCO LTD,https://www.metgasco.com.au/,partial_fillna
+WTC,WISETECH GLOBAL LIMITED,https://www.wisetechglobal.com/,partial_fillna
+XRO,XERO LIMITED,https://www.xero.com/,full
+NXT,NEXTDC LIMITED,https://www.nextdc.com/,full
+TNE,TECHNOLOGY ONE LIMITED,https://www.technologyonecorp.com/,full
+360,LIFE360 INC.,https://www.life360.com/,partial_fillna
+MAQ,MACQUARIE TECHNOLOGY GROUP LIMITED,https://www.macquarietechnologygroup.com/,partial_fillna
+MP1,MEGAPORT LIMITED,https://www.megaport.com/,full
+IRE,IRESS LIMITED,https://www.iress.com/,partial_fillna
+UBN,URBANISE.COM LIMITED,https://urbanise.com/,full
+FND,FINDI LIMITED,https://www.findi.co/,partial_fillna
+DCC,DIGITALX LIMITED,https://www.digitalx.com/,full
+SNS,SENSEN NETWORKS LIMITED,https://www.sensen.ai/,partial_fillna
+AI1,ADISYN LTD,https://adisyn.com/,full
+AR9,ARCHTIS LIMITED,https://www.archtis.com/,full
+DUB,DUBBER CORPORATION LIMITED,https://www.dubber.net/,full
+3DP,POINTERRA LIMITED,https://www.pointerra.com/,full
+LVE,LOVE GROUP GLOBAL LTD,https://www.lovegroup.co/,full
+CGO,CPT GLOBAL LIMITED,https://www.cptglobal.com/,partial_fillna
+PFM,PLATFORMO LTD,https://www.platformo.com.au/,full
+BGE,BRIDGE SAAS LIMITED,https://bridge.website/,full
+OAK,OAKRIDGE INTERNATIONAL LIMITED,https://www.oakridgeint.com/,full
+1TT,THRIVE TRIBE TECHNOLOGIES LIMITED,https://www.thrivetribetech.com/,full
+MQG,MACQUARIE GROUP LIMITED,https://www.macquarie.com/,full
+XYZ,"BLOCK, INC.",https://block.xyz/,partial_fillna
+SOL,WASHINGTON H. SOUL PATTINSON AND COMPANY LIMITED,https://soulpatts.com.au/,full
+ASX,ASX LIMITED,https://www.asx.com.au/,partial_fillna
+HUB,HUB24 LIMITED,https://www.hub24.com.au/,full
+NWL,NETWEALTH GROUP LIMITED,https://netwealth.com.au/,partial_fillna
+CGF,CHALLENGER LIMITED,https://www.challenger.com.au/,partial_fillna
+GQG,GQG PARTNERS INC.,https://gqgpartners.com/,full
+EZL,EUROZ HARTLEYS GROUP LIMITED,https://www.eurozhartleys.com/,partial_fillna
+PLT,PLENTI GROUP LIMITED,https://www.plenti.com.au/,full
+BTI,BAILADOR TECHNOLOGY INVESTMENTS LIMITED,https://www.bailador.com.au/,full
+FSA,FSA GROUP LIMITED,https://www.fsagroup.com.au/,partial_fillna
+OFX,OFX GROUP LIMITED,https://www.ofx.com/,full
+GOW,GOWING BROS LIMITED,https://www.gowings.com/,full
+PNC,PIONEER CREDIT LIMITED,https://www.pioneercredit.com.au/,full
+MME,MONEYME LIMITED,https://www.moneyme.com.au/,full
+ARC,ARC FUNDS LIMITED,https://www.arcfunds.com.au/,full
+EVE,EVE HEALTH GROUP LIMITED.,https://www.evehealthgroup.com.au/,full
+ABE,AUSTRALIAN BOND EXCHANGE HOLDINGS LIMITED,https://www.bondexchange.com.au/,full
+8IH,8I HOLDINGS LTD,https://8iholdings.com/,full
+OEQ,ORION EQUITIES LIMITED,https://www.orionequities.com.au/,full
+QUE,QUESTE COMMUNICATIONS LIMITED,https://www.queste.com.au/,full
+CSL,CSL LIMITED,https://www.csl.com.au/,full
+TLX,TELIX PHARMACEUTICALS LIMITED,https://www.telixpharma.com/,full
+MSB,MESOBLAST LIMITED,https://www.mesoblast.com/,partial_fillna
+NEU,NEUREN PHARMACEUTICALS LIMITED,https://www.neurenpharma.com/,full
+PYC,PYC THERAPEUTICS LIMITED,https://www.pyctx.com/,full
+CU6,CLARITY PHARMACEUTICALS LTD,https://www.claritypharmaceuticals.com/,full
+IMM,IMMUTEP LIMITED,https://www.immutep.com/,full
+CUV,CLINUVEL PHARMACEUTICALS LIMITED,https://www.clinuvel.com/,full
+CTE,CRYOSITE LIMITED,https://www.cryosite.com/,full
+PIQ,PROTEOMICS INTERNATIONAL LABORATORIES LTD,https://www.proteomics.com.au/,full
+ENP,ENTROPY NEURODYNAMICS LIMITED,https://entropyneurodynamics.com/,full
+SNT,SYNTARA LIMITED,https://www.syntaratx.com.au/,full
+MVP,MEDICAL DEVELOPMENTS INTERNATIONAL LIMITED,https://www.medicaldev.com/,full
+BDX,BCAL DIAGNOSTICS LIMITED,https://www.bcaldiagnostics.com/,full
+NXN,NEXSEN LIMITED,https://www.nexsen.bio/,full
+ADO,ANTEOTECH LTD,https://www.anteotech.com/,full
+CHM,CHIMERIC THERAPEUTICS LIMITED,https://www.chimerictherapeutics.com/,full
+ZLD,ZELIRA THERAPEUTICS LIMITED,https://zeliratx.com/,partial_fillna
+ACR,ACRUX LIMITED,https://www.acrux.com.au/,partial_fillna
+RGT,ARGENT BIOPHARMA LIMITED,https://argentbiopharma.com/,partial_fillna
+BP8,BPH GLOBAL LTD,https://bphglobal.com/,full
+ANR,ANATARA LIFESCIENCES LTD,https://anataralifesciences.com/,partial_fillna
+RMD,RESMED INC,https://www.resmed.com/,full
+SIG,SIGMA HEALTHCARE LIMITED,https://www.sigmahealthcare.com.au/,partial_fillna
+FPH,FISHER & PAYKEL HEALTHCARE CORPORATION LIMITED,https://www.fphcare.com/,full
+PME,PRO MEDICUS LIMITED,https://www.promedicus.com.au/,full
+COH,COCHLEAR LIMITED,https://www.cochlear.com/,partial_fillna
+SHL,SONIC HEALTHCARE LIMITED,https://www.sonichealthcare.com/,partial_fillna
+RHC,RAMSAY HEALTH CARE LIMITED,https://www.ramsayhealth.com.au/,full
+ANN,ANSELL LIMITED,https://www.ansell.com/,full
+CYC,CYCLOPHARM LIMITED,https://www.cyclopharm.com/,full
+OIL,OPTISCAN IMAGING LIMITED,https://www.optiscan.com/,full
+SHG,SINGULAR HEALTH GROUP LTD,https://singular.health/,full
+M7T,MACH7 TECHNOLOGIES LIMITED,https://www.mach7t.com/,full
+RHY,RHYTHM BIOSCIENCES LIMITED,https://www.rhythmbio.com/,full
+DOC,DOCTOR CARE ANYWHERE GROUP PLC,https://doctorcareanywhere.com/,full
+CMP,COMPUMEDICS LIMITED,https://www.compumedics.com/,full
+CC5,CLEVER CULTURE SYSTEMS LIMITED,https://www.cleverculturesystems.com/,full
+VFX,VISIONFLEX GROUP LIMITED,https://www.vfx-group.com/,full
+ENL,ENLITIC INC.,https://enlitic.com/,full
+GLH,GLOBAL HEALTH LIMITED,https://www.global-health.com/,full
+OSX,OSTEOPORE LIMITED,https://www.osteopore.com/,full
+TD1,TALI DIGITAL LIMITED,https://talidigital.com/,partial_fillna
+CTQ,CARETEQ LIMITED,https://www.careteq.com.au/,full
+SGH,SGH LIMITED,https://sghl.com.au/,full
+REH,REECE LIMITED,https://group.reece.com/,partial_fillna
+IFT,INFRATIL LIMITED.,https://www.infratil.com/,full
+WOR,WORLEY LIMITED,https://www.worley.com/,partial_fillna
+VNT,VENTIA SERVICES GROUP LIMITED,https://www.ventia.com/,full
+DRO,DRONESHIELD LIMITED,https://www.droneshield.com/,full
+MND,MONADELPHOUS GROUP LIMITED,https://www.monadelphous.com.au/,full
+FBU,FLETCHER BUILDING LIMITED,https://www.fletcherbuilding.com/,full
+ACF,ACROW LIMITED,https://www.acrow.com.au/,partial_fillna
+XRF,XRF SCIENTIFIC LIMITED,https://www.xrfscientific.com/,partial_fillna
+3DA,AMAERO LTD,https://amaeroinc.com/,full
+KOV,KORVEST LTD,https://www.korvest.com.au/,full
+SGI,STEALTH GROUP HOLDINGS LTD,https://stealthgi.com/,full
+ECL,EXCELSIOR CAPITAL LTD,https://www.excelsiorcapital.com.au/,full
+ANG,AUSTIN ENGINEERING LIMITED,https://www.austineng.com.au/,full
+SND,SAUNDERS INTERNATIONAL LIMITED,https://www.saundersint.com/,partial_fillna
+EGY,ENERGY TECHNOLOGIES LIMITED,https://www.energytechnologies.com.au/,full
+REM,REMSENSE TECHNOLOGIES LIMITED,https://remsense.com.au/,full
+14D,1414 DEGREES LIMITED,https://www.1414degrees.com.au/,full
+RFT,RECTIFIER TECHNOLOGIES LTD,https://www.rectifiertechnologies.com/,partial_fillna
+BMH,BAUMART HOLDINGS LIMITED,https://baumart.com.au/,partial_fillna
+MSI,MULTISTACK INTERNATIONAL LIMITED,https://www.multistack.com.au/,full
+BXB,BRAMBLES LIMITED,https://www.brambles.com/,partial_fillna
+CPU,COMPUTERSHARE LIMITED.,https://www.computershare.com/,full
+ALQ,ALS LIMITED,https://www.alsglobal.com/,full
+CWY,CLEANAWAY WASTE MANAGEMENT LIMITED,https://www.cleanaway.com.au/,partial_fillna
+DOW,DOWNER EDI LIMITED,https://www.downergroup.com/,full
+MAD,MADER GROUP LIMITED,https://www.madergroup.com.au/,partial_fillna
+SIQ,SMARTGROUP CORPORATION LTD,https://www.smartgroup.com.au/,partial_fillna
+C79,CHRYSOS CORPORATION LIMITED,https://www.chrysos.com.au/,full
+HIT,HITECH GROUP AUSTRALIA LIMITED,https://www.hitechaust.com/,partial_fillna
+ECT,ENVIRONMENTAL CLEAN TECHNOLOGIES LIMITED.,https://www.ectltd.com.au/,full
+AQN,AQUIRIAN LIMITED,https://www.aquirian.com/,full
+ASH,ASHLEY SERVICES GROUP LIMITED,https://www.ashleyservicesgroup.com.au/,full
+RTH,RAS TECHNOLOGY HOLDINGS LIMITED,https://racingandsports.company/,partial_fillna
+VRS,VERIS LIMITED,https://www.veris.com.au/,partial_fillna
+KLV,KLEVO REWARDS LIMITED,https://www.myrewardsinternational.com/,full
+CNQ,CLEAN TEQ WATER LIMITED,https://www.cleanteqwater.com/,full
+PET,PHOSLOCK ENVIRONMENTAL TECHNOLOGIES LIMITED,https://www.petwatersolutions.com/,full
+HMI,HIREMII LIMITED,https://www.hiremii.com/,partial_fillna
+H2G,GREENHY2 LIMITED,https://www.h2g.com.au/,full
+T3D,333D LIMITED,https://333d.co/,full
+PKD,PARKD LTD,https://www.parkdgroup.com/,full
+MSG,MCS SERVICES LIMITED,https://mcsservices.com.au/,partial_fillna
+ALL,ARISTOCRAT LEISURE LIMITED,https://www.aristocrat.com/,full
+TLC,THE LOTTERY CORPORATION LIMITED,https://www.thelotterycorporation.com/,full
+LNW,LIGHT & WONDER INC.,https://www.lnw.com/,full
+FLT,FLIGHT CENTRE TRAVEL GROUP LIMITED,https://www.fctgl.com/,partial_fillna
+TAH,TABCORP HOLDINGS LIMITED,https://www.tabcorp.com.au/,partial_fillna
+GYG,GUZMAN Y GOMEZ LIMITED,https://www.guzmanygomez.com.au/,full
+DMP,DOMINO'S PIZZA ENTERPRISES LIMITED,https://www.dominos.com.au/,full
+IEL,IDP EDUCATION LIMITED,https://www.idp.com/,full
+HLO,HELLOWORLD TRAVEL LIMITED,https://www.helloworldlimited.com.au/,full
+BBT,BETR ENTERTAINMENT LIMITED,https://www.betr.com.au/,full
+GEM,G8 EDUCATION LIMITED,https://www.g8education.edu.au/,full
+CEH,COAST ENTERTAINMENT HOLDINGS LIMITED,https://www.coastentertainment.com.au/,partial_fillna
+WJL,WEBJET GROUP LIMITED,https://www.webjetgroup.com/,full
+BET,BETMAKERS TECHNOLOGY GROUP LTD,https://www.thebetmakers.com/,full
+RCT,REEF CASINO TRUST,https://www.reefcasino.com.au/,full
+VVA,VIVA LEISURE LIMITED,https://www.vivaleisure.com.au/,full
+TCO,TRANSMETRO CORPORATION LIMITED,https://www.metrohotels.com.au/,full
+MFD,MAYFIELD CHILDCARE LIMITED,https://www.mayfieldchildcare.com.au/,full
+KME,KIP MCGRATH EDUCATION CENTRES LIMITED,https://www.kipmcgrath.com/,full
+CLU,CLUEY LTD,https://clueylearning.com.au/,full
+AKG,ACADEMIES AUSTRALASIA GROUP LIMITED,https://www.academies.edu.au/,partial_fillna
+OLI,OLIVER'S REAL FOOD LIMITED,https://www.olivers.com.au/,partial_fillna
+REA,REA GROUP LTD,https://www.rea-group.com/,full
+NWS,NEWS CORPORATION..,https://www.newscorp.com/,full
+NWSLV,NEWS CORPORATION..,https://www.newscorp.com/,partial_fillna
+CAR,CAR GROUP LIMITED,https://www.cargroup.com/,full
+SEK,SEEK LIMITED,https://www.seek.com.au/,partial_fillna
+EVT,EVT LIMITED,https://www.evt.com/,partial_fillna
+NEC,NINE ENTERTAINMENT CO. HOLDINGS LIMITED,https://www.nineentertainment.com.au/,full
+OML,OOH!MEDIA LIMITED,https://www.oohmedia.com.au/,full
+A1N,ARN MEDIA LIMITED,https://arn.com.au/,full
+FDV,FRONTIER DIGITAL VENTURES LIMITED,https://www.frontierdv.com/,full
+SHO,SPORTSHERO LIMITED,https://sportshero.live/,full
+SEG,SPORTS ENTERTAINMENT GROUP LIMITED,https://www.sportsentertainmentnetwork.com.au/,partial_fillna
+RNT,RENT.COM.AU LIMITED,https://investors.rent.com.au/,full
+EGG,ENERO GROUP LIMITED,https://www.enero.com/,full
+PPL,PUREPROFILE LTD,https://business.pureprofile.com/,full
+GTN,GTN LIMITED,https://www.gtnetwork.com.au/,full
+UNT,UNITH LTD,https://www.unith.ai/,partial_fillna
+AD1,ADNEO LIMITED,https://www.adneo.com.au/,full
+OVT,OVANTI LIMITED,https://www.ovanti.com/,full
+RLG,ROOLIFE GROUP LTD,https://www.roolifegroup.com.au/,partial_fillna
+AER,AEERIS LTD,https://www.aeeris.com/,full
+XGL,XAMBLE GROUP LIMITED,https://www.xamble.com/,full
+GMG,GOODMAN GROUP,https://www.goodman.com/,full
+AOF,AUSTRALIAN UNITY OFFICE FUND,https://www.australianunityofficefund.com.au/,full
+WES,WESFARMERS LIMITED,https://www.wesfarmers.com.au/,full
+AUK,AUMAKE LIMITED.,https://www.aumake.com.au/,full
+A2M,THE A2 MILK COMPANY LIMITED,https://www.thea2milkcompany.com/,full
+ERG,ENECO REFRESH LTD,https://eneco-refresh.com.au/,full
+CDA,CODAN LIMITED,https://www.codan.com.au/,full
+CT1,CONSTELLATION TECHNOLOGIES LIMITED,https://constellationtechnologies.com.au/,partial_fillna
+TCL,TRANSURBAN GROUP,https://www.transurban.com.au/,full
+SRH,SAFEROADS HOLDINGS LIMITED,https://www.saferoads.com.au/,full
+LLC,LENDLEASE GROUP,https://www.lendlease.com/,partial_fillna
+IEQ,INTERNATIONAL EQUITIES CORPORATION LIMITED.,https://www.internationalequities.com.au/,full
+ORG,ORIGIN ENERGY LIMITED,https://www.originenergy.com.au/,full
+TML,TIMAH RESOURCES LIMITED,https://www.timahresources.com.au/,full
+BRG,BREVILLE GROUP LIMITED,https://www.brevillegroup.com.au/,full
+CYQ,CYCLIQ GROUP LTD,https://www.cycliq.com.au/,full
+TLS,TELSTRA GROUP LIMITED,https://www.telstra.com.au/,full
+HFY,HUBIFY LIMITED,https://www.hubify.com.au/,partial_fillna
+CBA,COMMONWEALTH BANK OF AUSTRALIA.,https://www.commbank.com.au/,partial_fillna
+BBC,BNK BANKING CORPORATION LIMITED,https://www.bnk.com.au/,full
+QBE,QBE INSURANCE GROUP LIMITED,https://www.qbe.com/,full
+NOL,NOBLEOAK LIFE LIMITED,https://www.nobleoak.com.au/,full
+BXN,BIOXYNE LIMITED,https://www.bioxyne.com/,full
+HPC,THE HYDRATION PHARMACEUTICALS COMPANY LIMITED,https://hydralyte.com/,full
+ARB,ARB CORPORATION LIMITED.,https://www.arb.com.au/,full
+DDT,DATADOT TECHNOLOGY LIMITED,https://www.datadotdna.com/,partial_fillna
+WOW,WOOLWORTHS GROUP LIMITED,https://woolworthsgroup.com.au/,full
+TR8,TARRINA RESOURCES LIMITED,https://www.tarrina.com.au/,full
+WBT,WEEBIT NANO LTD,https://www.weebit-nano.com/,partial_fillna
+BLG,BLUGLASS LIMITED,https://www.bluglass.com.au/,full

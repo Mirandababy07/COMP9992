@@ -1,0 +1,192 @@
+[
+  {
+    "Metric": "Total energy consumed",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Gigajoules (GJ)",
+    "Code": "SASB-RT-IG-130a.1.1",
+    "Topic": "Energy Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of energy consumed from grid electricity",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-RT-IG-130a.1.2",
+    "Topic": "Energy Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of energy consumed from renewable resources",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-RT-IG-130a.1.3",
+    "Topic": "Energy Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total recordable incident rate (TRIR)",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-RT-IG-320a.1.1",
+    "Topic": "Workforce Health & Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Fatality rate",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-RT-IG-320a.1.2",
+    "Topic": "Workforce Health & Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Near miss frequency rate (NMFR) for (a) direct employees",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-RT-IG-320a.1.3",
+    "Topic": "Workforce Health & Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Near miss frequency rate (NMFR) for (b) contract employees",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-RT-IG-320a.1.4",
+    "Topic": "Workforce Health & Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Sales-weighted fleet fuel efficiency for medium- and heavy-duty vehicles",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Litres per 100 tonnekilometres",
+    "Code": "SASB-RT-IG-410a.1",
+    "Topic": "Fuel Economy & Emissions in Use-phase",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Sales-weighted fuel efficiency for nonroad equipment",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Litres per hour",
+    "Code": "SASB-RT-IG-410a.2",
+    "Topic": "Fuel Economy & Emissions in Use-phase",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Sales-weighted fuel efficiency for stationary generators",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Kilojoules per litre",
+    "Code": "SASB-RT-IG-410a.3",
+    "Topic": "Fuel Economy & Emissions in Use-phase",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Sales-weighted emissions of (1) nitrogen oxides (NOx )",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Grammes per kilojoule",
+    "Code": "SASB-RT-IG-410a.4.1",
+    "Topic": "Fuel Economy & Emissions in Use-phase",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Sales-weighted emissions of (2) particulate matter\n(PM) for: (a) marine diesel engines",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Grammes per kilojoule",
+    "Code": "SASB-RT-IG-410a.4.2",
+    "Topic": "Fuel Economy & Emissions in Use-phase",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Sales-weighted emissions of (2) particulate matter\n(PM) for: (b)\nlocomotive diesel engines",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Grammes per kilojoule",
+    "Code": "SASB-RT-IG-410a.4.3",
+    "Topic": "Fuel Economy & Emissions in Use-phase",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Sales-weighted emissions of (2) particulate matter\n(PM) for: (c) on-road\nmedium- and heavy-duty engines",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Grammes per kilojoule",
+    "Code": "SASB-RT-IG-410a.4.4",
+    "Topic": "Fuel Economy & Emissions in Use-phase",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Sales-weighted emissions of (2) particulate matter\n(PM) for: (d)\nother non-road diesel engines 1",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Grammes per kilojoule",
+    "Code": "SASB-RT-IG-410a.4.5",
+    "Topic": "Fuel Economy & Emissions in Use-phase",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of the management of risks associated with the use of critical materials",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-RT-IG-440a.1",
+    "Topic": "Materials Sourcing",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Revenue from remanufactured products and remanufacturing services",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "SASB-RT-IG-440b.1",
+    "Topic": "Remanufacturi ng Design & Services",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of units produced by product category",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-RT-IG-000.A",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of employees",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-RT-IG-000.B",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

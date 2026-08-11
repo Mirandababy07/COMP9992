@@ -1,0 +1,40 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment file
+.env
+
+# macOS
+.DS_Store
+
+# Local folders
+# data/draft/
+# data/FY2024/
+# data/FY2025/
+# data/part1_result
+# data/standards_pdf/
+data/
+debug/
+oldData_useless/
+sample/
+GRI_Standards/
+ASRS/
+AASB draft/
+CN_formyself/
+prompt_history/
+manifests_by_GICS/
+manifests_by_industry/
+finance draft/
+drafts/
+8parts/
+outputs/_checkpoints_euler/
+outputs/_non_hippo_emb_cache/
+outputs/unit_llm_audit/
+outputs/parsed_csv/
+outputs/parsed_csv_gt/
+outputs/qc_reports/
+outputs/unit_mapping_suggestions.json
+outputs/parsed_csv_gt.zip
+outputs/report_scores_json.zip
+

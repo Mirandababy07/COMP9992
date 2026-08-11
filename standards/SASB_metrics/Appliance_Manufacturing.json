@@ -1,0 +1,82 @@
+[
+  {
+    "Metric": "(1) Number of recalls issued",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-CG-AM-250a.1.1",
+    "Topic": "Product Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) Total units recalled",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-CG-AM-250a.1.2",
+    "Topic": "Product Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Discussion of process to identify and manage safety risks associated with the use of its products",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-CG-AM-250a.2",
+    "Topic": "Product Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total amount of monetary losses because of legal proceedings associated with product safety",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "SASB-CG-AM-250a.3",
+    "Topic": "Product Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of eligible products by revenue certified to an energy efficiency certification",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%) by revenue",
+    "Code": "SASB-CG-AM-410a.1",
+    "Topic": "Product Lifecycle Environmental Impacts",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of eligible products by revenue certified to an environmental product lifecycle standard",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%) by revenue",
+    "Code": "SASB-CG-AM-410a.2",
+    "Topic": "Product Lifecycle Environmental Impacts",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of efforts to manage products end-of-life impacts",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-CG-AM-410a.3",
+    "Topic": "Product Lifecycle Environmental Impacts",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Annual production",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number of units",
+    "Code": "SASB-CG-AM-000.A",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

@@ -1,0 +1,52 @@
+{
+  "company_id": "L000000034",
+  "asx_code": "JPR",
+  "company_name": "JUPITER ENERGY LIMITED",
+  "report_year": "2025",
+  "report_type": "annual",
+  "file_name": "L000000034_JPR_FY2025_annual.pdf",
+  "sasb_industry": "Oil & Gas – Exploration & Production",
+  "AASB_S2": {
+    "coverage_score": 8.06,
+    "depth_score": 70.71,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 63.57,
+    "comparability_reporting_consistency_score": 7.14,
+    "AASB_S2_score": 32.77,
+    "item_count": 236
+  },
+  "AASB_S1": {
+    "coverage_score": 13.87,
+    "depth_score": 52.91,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 57.67,
+    "comparability_reporting_consistency_score": 3.49,
+    "AASB_S1_score": 28.82,
+    "item_count": 155
+  },
+  "SASB": {
+    "coverage_score": 8.62,
+    "depth_score": 52.78,
+    "quantification_targetability_score": 15.0,
+    "verifiability_internal_accuracy_score": 56.11,
+    "comparability_reporting_consistency_score": 16.67,
+    "SASB_score": 31.41,
+    "item_count": 62
+  },
+  "GRI": {
+    "coverage_score": 11.64,
+    "depth_score": 78.7,
+    "quantification_targetability_score": 30.0,
+    "verifiability_internal_accuracy_score": 63.89,
+    "comparability_reporting_consistency_score": 9.26,
+    "GRI_score": 41.55,
+    "item_count": 117
+  },
+  "overall_score": 32.92,
+  "overall_coverage_score": 9.35,
+  "overall_depth_score": 67.05,
+  "overall_quantification_targetability_score": 4.5,
+  "overall_verifiability_internal_accuracy_score": 61.97,
+  "overall_comparability_reporting_consistency_score": 7.76,
+  "has_gri": true
+}

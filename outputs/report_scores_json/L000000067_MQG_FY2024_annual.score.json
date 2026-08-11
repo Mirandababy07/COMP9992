@@ -1,0 +1,52 @@
+{
+  "company_id": "L000000067",
+  "asx_code": "MQG",
+  "company_name": "MACQUARIE GROUP LIMITED",
+  "report_year": "2024",
+  "report_type": "annual",
+  "file_name": "L000000067_MQG_FY2024_annual.pdf",
+  "sasb_industry": "Investment Banking & Brokerage",
+  "AASB_S2": {
+    "coverage_score": 44.32,
+    "depth_score": 58.29,
+    "quantification_targetability_score": 28.57,
+    "verifiability_internal_accuracy_score": 58.07,
+    "comparability_reporting_consistency_score": 13.1,
+    "AASB_S2_score": 44.28,
+    "item_count": 236
+  },
+  "AASB_S1": {
+    "coverage_score": 42.69,
+    "depth_score": 59.22,
+    "quantification_targetability_score": 53.33,
+    "verifiability_internal_accuracy_score": 57.91,
+    "comparability_reporting_consistency_score": 7.38,
+    "AASB_S1_score": 48.4,
+    "item_count": 155
+  },
+  "SASB": {
+    "coverage_score": 40.0,
+    "depth_score": 71.88,
+    "quantification_targetability_score": 12.38,
+    "verifiability_internal_accuracy_score": 63.75,
+    "comparability_reporting_consistency_score": 16.67,
+    "SASB_score": 44.46,
+    "item_count": 30
+  },
+  "GRI": {
+    "coverage_score": 0.0,
+    "depth_score": 0.0,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 0.0,
+    "comparability_reporting_consistency_score": 0.0,
+    "GRI_score": 0.0,
+    "item_count": 0
+  },
+  "overall_score": 45.13,
+  "overall_coverage_score": 43.35,
+  "overall_depth_score": 60.51,
+  "overall_quantification_targetability_score": 31.1,
+  "overall_verifiability_internal_accuracy_score": 58.89,
+  "overall_comparability_reporting_consistency_score": 12.49,
+  "has_gri": false
+}

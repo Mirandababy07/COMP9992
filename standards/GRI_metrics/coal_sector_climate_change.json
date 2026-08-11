@@ -1,0 +1,162 @@
+[
+  {
+    "Metric": "Management of material topics (management approach)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-12.1.1",
+    "Topic": "Climate change",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Transition plan for climate change mitigation (plan)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-102-12.1.2",
+    "Topic": "Climate change",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Climate change adaptation plan (plan)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-102-12.1.3",
+    "Topic": "Climate change",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Just transition (describe key policies, actions, scope, and outcomes)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-102-12.1.4",
+    "Topic": "Climate change",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "GHG emissions reduction targets and progress (percentage, targets and progress)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "%",
+    "Code": "GRI-102-12.1.5",
+    "Topic": "Climate change",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Scope 1 GHG emissions (gross emissions)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "tCO2e",
+    "Code": "GRI-102-12.1.6",
+    "Topic": "Climate change",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Scope 2 GHG emissions (gross emissions)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "tCO2e",
+    "Code": "GRI-102-12.1.7",
+    "Topic": "Climate change",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Scope 3 GHG emissions (gross emissions)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "tCO2e",
+    "Code": "GRI-102-12.1.8",
+    "Topic": "Climate change",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "GHG emissions intensity (intensity metric)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "intensity metric",
+    "Code": "GRI-102-12.1.9",
+    "Topic": "Climate change",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "GHG removals in the value chain (quantitative disclosure; unit: tCO2e)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "tCO2e",
+    "Code": "GRI-102-12.1.10",
+    "Topic": "Climate change",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Carbon credits (quantitative disclosure; unit: tCO2e)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "tCO2e",
+    "Code": "GRI-102-12.1.11",
+    "Topic": "Climate change",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Energy policies and commitments (describe key policies, actions, scope, and outcomes)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-103-12.1.12",
+    "Topic": "Climate change",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Energy consumption and self-generation within the organization (energy use/self-generation)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "MWh",
+    "Code": "GRI-103-12.1.13",
+    "Topic": "Climate change",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Upstream and downstream energy consumption (energy use/self-generation)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "MWh",
+    "Code": "GRI-103-12.1.14",
+    "Topic": "Climate change",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Energy intensity (intensity metric)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "intensity metric",
+    "Code": "GRI-103-12.1.15",
+    "Topic": "Climate change",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "CapEx investment allocation (percentage, breakdown, investment shares, by investment type)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "%",
+    "Code": "GRI-12-12.1.16",
+    "Topic": "Climate change",
+    "Type": "Additional sector disclosures",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

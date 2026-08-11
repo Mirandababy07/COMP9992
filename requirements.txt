@@ -1,0 +1,24 @@
+# COMP9991 — project dependencies
+# pip install -r requirements.txt
+#
+# Optional (website discovery only, after pip install):
+#   playwright install chromium
+
+# Core data & I/O
+pandas>=2.0
+openpyxl>=3.1
+requests>=2.28
+
+# Pipeline utilities
+beautifulsoup4>=4.12
+python-dotenv>=1.0
+
+# Euler excerpt path (batch_parse_manifest_p1_euler.py, comp9991_euler/)
+pydantic>=2.0
+loguru>=0.7
+
+# Web DB viewer (db_viewer.py)
+flask>=3.0
+
+# Website discovery (discover_company_websites_playwright.py)
+playwright>=1.40

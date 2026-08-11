@@ -1,0 +1,92 @@
+[
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-11.10.1",
+    "Topic": "Employment practices",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "New employee hires and employee turnover (hires and turnover by age, gender, and region, as applicable)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count; % (as applicable)",
+    "Code": "GRI-401-11.10.2",
+    "Topic": "Employment practices",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Benefits provided to full-time employees that are not provided",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-401-11.10.3",
+    "Topic": "Employment practices",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Parental leave (entitlements, take-up, and return-to-work/retention, as applicable)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-401-11.10.4",
+    "Topic": "Employment practices",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Minimum notice periods regarding operational changes (minimum notice periods and collective agreement coverage, as applicable)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-402-11.10.5",
+    "Topic": "Employment practices",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Average hours of training per year per employee (hours by employee category, as applicable)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "hours",
+    "Code": "GRI-404-11.10.6",
+    "Topic": "Employment practices",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Programs for upgrading employee skills and transition assistance programs (describe programs and support offered)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-404-11.10.7",
+    "Topic": "Employment practices",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "New suppliers screened using social criteria (number/percentage screened)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-414-11.10.8",
+    "Topic": "Employment practices",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Negative social impacts in the supply chain and actions taken (identified impacts and actions taken)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-414-11.10.9",
+    "Topic": "Employment practices",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

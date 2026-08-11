@@ -1,0 +1,232 @@
+[
+  {
+    "Metric": "Material climate-related risks explained",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RPT-01",
+    "Topic": "Climate-related General Requirements (Appendix D)",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Material climate-related opportunities explained",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RPT-02",
+    "Topic": "Climate-related General Requirements (Appendix D)",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Reporting entity for climate-related disclosures is the same as for the related financial statements disclosed, unless otherwise permitted by law",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RPT-03",
+    "Topic": "Climate-related General Requirements (Appendix D)",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Financial statements to which the climate-related disclosures relate identified",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RPT-04",
+    "Topic": "Climate-related General Requirements (Appendix D)",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Connected information across governance, strategy, risk management, metrics and targets disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RPT-05",
+    "Topic": "Climate-related General Requirements (Appendix D)",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Connections between climate-related disclosures and related financial statements disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RPT-06",
+    "Topic": "Climate-related General Requirements (Appendix D)",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Consistency of data and assumptions with related financial statements disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RPT-07",
+    "Topic": "Climate-related General Requirements (Appendix D)",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Presentation currency used for disclosed currency-denominated climate-related information disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RPT-08",
+    "Topic": "Climate-related General Requirements (Appendix D)",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Location of climate-related disclosures within general purpose financial reports disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RPT-09",
+    "Topic": "Climate-related General Requirements (Appendix D)",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Cross-reference to another report used for climate-related disclosures disclosed, if applicable",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RPT-10",
+    "Topic": "Climate-related General Requirements (Appendix D)",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Climate-related disclosures are reported for the same reporting period as the related financial statements",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RPT-11",
+    "Topic": "Climate-related General Requirements (Appendix D)",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Longer or shorter reporting period and reason disclosed, if applicable",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RPT-12",
+    "Topic": "Climate-related General Requirements (Appendix D)",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Comparative information for prior period disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RPT-13",
+    "Topic": "Climate-related General Requirements (Appendix D)",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Explicit and unreserved statement of compliance with AASB S2 disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RPT-14",
+    "Topic": "Climate-related General Requirements (Appendix D)",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Legal restriction on disclosure explained, if applicable",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RPT-15",
+    "Topic": "Climate-related General Requirements (Appendix D)",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Commercial sensitivity exemption used and explained, if applicable",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RPT-16",
+    "Topic": "Climate-related General Requirements (Appendix D)",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Significant judgements made in preparing climate-related disclosures disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RPT-17",
+    "Topic": "Climate-related General Requirements (Appendix D)",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Amounts subject to significant measurement uncertainty identified",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RPT-18",
+    "Topic": "Climate-related General Requirements (Appendix D)",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Sources of measurement uncertainty disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RPT-19",
+    "Topic": "Climate-related General Requirements (Appendix D)",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Assumptions, approximations and judgements used in measuring uncertain amounts disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RPT-20",
+    "Topic": "Climate-related General Requirements (Appendix D)",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Correction of prior-period climate-related disclosure errors disclosed, if applicable",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RPT-21",
+    "Topic": "Climate-related General Requirements (Appendix D)",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Nature of prior-period climate-related disclosure error disclosed, if applicable",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RPT-22",
+    "Topic": "Climate-related General Requirements (Appendix D)",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Impracticability of restatement explained, if applicable",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-RPT-23",
+    "Topic": "Climate-related General Requirements (Appendix D)",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

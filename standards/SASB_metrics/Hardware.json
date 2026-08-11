@@ -1,0 +1,122 @@
+[
+  {
+    "Metric": "Description of approach to identifying and addressing data security risks in products",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-TC - HW - 230a.1",
+    "Topic": "Product Security",
+    "Type": "Discolosure Topics & metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of (1) gender and (2) diversity group representation for (a) executive management, (b) non - executive management, (c) technical employees and (d) all other employees",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-TC - HW - 330a.1",
+    "Topic": "Employee Diversity & Inclusion",
+    "Type": "Discolosure Topics & metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of products by revenue that contain IEC 62474 declarable substances",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-TC-HW-410a.1",
+    "Topic": "Product Lifecycle Management",
+    "Type": "Discolosure Topics & metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Processor energy efficiency at a system-level for (1) servers",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Various, by product category",
+    "Code": "SASB-TC-SC-410a.2.1",
+    "Topic": "Product Lifecycle Management",
+    "Type": "Discolosure Topics & metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Processor energy efficiency at a system-level for (2) desktops",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Various, by product category",
+    "Code": "SASB-TC-SC-410a.2.2",
+    "Topic": "Product Lifecycle Management",
+    "Type": "Discolosure Topics & metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Processor energy efficiency at a system-level for (3) laptops",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Various, by product category",
+    "Code": "SASB-TC-SC-410a.2.3",
+    "Topic": "Product Lifecycle Management",
+    "Type": "Discolosure Topics & metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of Tier 1 supplier facilities audited in the RBA Validated Audit Process (VAP) or equivalent, by (a) all facilities and (b) high - risk facilities",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-TC - HW - 430a.1",
+    "Topic": "Supply Chain Management",
+    "Type": "Discolosure Topics & metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Tier 1 suppliers’ (1) non - conformance rate with the RBA Validated Audit Process (VAP) or equivalent, and (2) associated corrective action rate for (a) priority non - conformances and (b) other non - conformances",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-TC - HW - 430a.2",
+    "Topic": "Supply Chain Management",
+    "Type": "Discolosure Topics & metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of the management of risks associated with the use of critical materials",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-TC-HW-440a.1",
+    "Topic": "Materials Sourcing",
+    "Type": "Discolosure Topics & metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of units produced by product category",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-TC - HW - 000.A",
+    "Topic": null,
+    "Type": "Activity metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Area of manufacturing facilities",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Square metres",
+    "Code": "SASB-TC - HW - 000.B",
+    "Topic": null,
+    "Type": "Activity metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of production from owned facilities",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-TC - HW - 000.C",
+    "Topic": null,
+    "Type": "Activity metrics",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

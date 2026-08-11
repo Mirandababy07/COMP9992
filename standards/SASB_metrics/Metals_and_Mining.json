@@ -1,0 +1,682 @@
+[
+  {
+    "Metric": "(1) Gross global Scope 1 emissions",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t) CO2-e",
+    "Code": "SASB-EM-MM-110a.1.1",
+    "Topic": "Greenhouse Gas Emissions",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) Percentage covered under emissions-limiting regulations",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-EM-MM-110a.1.2",
+    "Topic": "Greenhouse Gas Emissions",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Discussion of long- and short-term strategy or plan to manage Scope 1 emissions, emissions reduction targets, and an analysis of performance against those targets",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-EM-MM-110a.2",
+    "Topic": "Greenhouse Gas Emissions",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Air emissions of the following pollutants: (1) CO",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-EM-MM-120a.1.1",
+    "Topic": "Air Quality",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Air emissions of the following pollutants: (2) NOx (excluding N2O)",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-EM-MM-120a.1.2",
+    "Topic": "Air Quality",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Air emissions of the following pollutants: (3) SOx",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-EM-MM-120a.1.3",
+    "Topic": "Air Quality",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Air emissions of the following pollutants: (4) particulate matter (PM10)",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-EM-MM-120a.1.4",
+    "Topic": "Air Quality",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Air emissions of the following pollutants: (5) mercury (Hg)",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-EM-MM-120a.1.5",
+    "Topic": "Air Quality",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Air emissions of the following pollutants: (6) lead (Pb)",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-EM-MM-120a.1.6",
+    "Topic": "Air Quality",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Air emissions of the following pollutants: (7) volatile organic compounds (VOCs)",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-EM-MM-120a.1.7",
+    "Topic": "Air Quality",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Total energy consumed",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Gigajoules (GJ), Percentage (%)",
+    "Code": "SASB-EM-MM-130a.1.1",
+    "Topic": "Energy Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) Percentage grid electricity",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Gigajoules (GJ), Percentage (%)",
+    "Code": "SASB-EM-MM-130a.1.2",
+    "Topic": "Energy Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(3) Percentage renewable",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Gigajoules (GJ), Percentage (%)",
+    "Code": "SASB-EM-MM-130a.1.3",
+    "Topic": "Energy Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Total water withdrawn",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Thousand cubic metres (m3), Percentage (%)",
+    "Code": "SASB-EM-MM-140a.1.1",
+    "Topic": "Water Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) Total water consumed; percentage of each in regions with High or Extremely High Baseline Water Stress",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Thousand cubic metres (m3), Percentage (%)",
+    "Code": "SASB-EM-MM-140a.1.2",
+    "Topic": "Water Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of incidents of non-compliance associated with water quality permits, standards and regulations",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-EM-MM-140a.2",
+    "Topic": "Water Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total weight of non-mineral waste generated",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-EM-MM-150a.4",
+    "Topic": "Waste & Hazardous Materials Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total weight of tailings produced",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-EM-MM-150a.5",
+    "Topic": "Waste & Hazardous Materials Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total weight of waste rock generated",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-EM-MM-150a.6",
+    "Topic": "Waste & Hazardous Materials Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total weight of hazardous waste generated",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-EM-MM-150a.7",
+    "Topic": "Waste & Hazardous Materials Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total weight of hazardous waste recycled",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-EM-MM-150a.8",
+    "Topic": "Waste & Hazardous Materials Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of significant incidents associated with hazardous materials and waste management",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-EM-MM-150a.9",
+    "Topic": "Waste & Hazardous Materials Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of waste and hazardous materials management policies and procedures for active and inactive operations",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-EM-MM-150a.10",
+    "Topic": "Waste & Hazardous Materials Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of environmental management policies and practices for active sites",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-EM-MM-160a.1",
+    "Topic": "Biodiversity Impacts",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of mine sites where acid rock drainage is: (1) predicted to occur",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-EM-MM-160a.2.1",
+    "Topic": "Biodiversity Impacts",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of mine sites where acid rock drainage is: (2) actively mitigated",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-EM-MM-160a.2.2",
+    "Topic": "Biodiversity Impacts",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of mine sites where acid rock drainage is: (3) under treatment or remediation",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-EM-MM-160a.2.3",
+    "Topic": "Biodiversity Impacts",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of (1) proved reserves in or near sites with protected conservation status or endangered species habitat",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-EM-MM-160a.3.1",
+    "Topic": "Biodiversity Impacts",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of (2) probable reserves in or near sites with protected conservation status or endangered species habitat",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-EM-MM-160a.3.2",
+    "Topic": "Biodiversity Impacts",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of (1) proved reserves in or near areas of conflict",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-EM-MM-210a.1.1",
+    "Topic": "Security, Human Rights & Rights of Indigenous Peoples",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of (2) probable reserves in or near areas of conflict",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-EM-MM-210a.1.2",
+    "Topic": "Security, Human Rights & Rights of Indigenous Peoples",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of (1) proved reserves in or near indigenous land",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-EM-MM-210a.2.1",
+    "Topic": "Security, Human Rights & Rights of Indigenous Peoples",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of (2) probable reserves in or near indigenous land",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-EM-MM-210a.2.2",
+    "Topic": "Security, Human Rights & Rights of Indigenous Peoples",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Discussion of engagement processes and due diligence practices with respect to human rights, indigenous rights, and operation in areas of conflict",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-EM-MM-210a.3",
+    "Topic": "Security, Human Rights & Rights of Indigenous Peoples",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Discussion of process to manage risks and opportunities associated with community rights and interests",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-EM-MM-210b.1",
+    "Topic": "Community Relations",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Number of non-technical delays",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-EM-MM-210b.2.1",
+    "Topic": "Community Relations",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) Duration of non-technical delays",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Days",
+    "Code": "SASB-EM-MM-210b.2.2",
+    "Topic": "Community Relations",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of active workforce employed under collective agreements",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-EM-MM-310a.1",
+    "Topic": "Labour Practices",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Number of strikes and lockouts",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-EM-MM-310a.2.1",
+    "Topic": "Labour Practices",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) Duration of strikes and lockouts",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Days",
+    "Code": "SASB-EM-MM-310a.2.2",
+    "Topic": "Labour Practices",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) All-incidence rate for (a) direct employees",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-EM-MM-320a.1.1",
+    "Topic": "Workforce Health & Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) All-incidence rate for (b) contract employees",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-EM-MM-320a.1.2",
+    "Topic": "Workforce Health & Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) Fatality rate for (a) direct employees",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-EM-MM-320a.1.3",
+    "Topic": "Workforce Health & Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) Fatality rate for (b) contract employees",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-EM-MM-320a.1.4",
+    "Topic": "Workforce Health & Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(3) Near miss frequency rate (NMFR) for (a) direct employees",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-EM-MM-320a.1.5",
+    "Topic": "Workforce Health & Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(3) Near miss frequency rate (NMFR) for (b) contract employees",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-EM-MM-320a.1.6",
+    "Topic": "Workforce Health & Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(4) Average hours of health, safety, and emergency response training for (a) direct employees",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-EM-MM-320a.1.7",
+    "Topic": "Workforce Health & Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(4) Average hours of health, safety, and emergency response training for (b) contract employees",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-EM-MM-320a.1.8",
+    "Topic": "Workforce Health & Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of the management system for prevention of corruption and bribery throughout the value chain",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-EM-MM-510a.1",
+    "Topic": "Business Ethics & Transparency",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Production in countries that have the 20 lowest rankings in Transparency International's Corruption Perception Index",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t) saleable",
+    "Code": "SASB-EM-MM-510a.2",
+    "Topic": "Business Ethics & Transparency",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Tailings storage facility inventory table: (1) facility name",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Various",
+    "Code": "SASB-EM-MM-540a.1.1",
+    "Topic": "Tailings Storage Facilities Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Tailings storage facility inventory table: (2) location",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Various",
+    "Code": "SASB-EM-MM-540a.1.2",
+    "Topic": "Tailings Storage Facilities Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Tailings storage facility inventory table: (3) ownership status",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Various",
+    "Code": "SASB-EM-MM-540a.1.3",
+    "Topic": "Tailings Storage Facilities Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Tailings storage facility inventory table: (4) operational status",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Various",
+    "Code": "SASB-EM-MM-540a.1.4",
+    "Topic": "Tailings Storage Facilities Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Tailings storage facility inventory table: (5) construction method",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Various",
+    "Code": "SASB-EM-MM-540a.1.5",
+    "Topic": "Tailings Storage Facilities Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Tailings storage facility inventory table: (6) maximum permitted storage capacity",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Various",
+    "Code": "SASB-EM-MM-540a.1.6",
+    "Topic": "Tailings Storage Facilities Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Tailings storage facility inventory table: (7) current amount of tailings stored",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Various",
+    "Code": "SASB-EM-MM-540a.1.7",
+    "Topic": "Tailings Storage Facilities Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Tailings storage facility inventory table: (8) consequence classification",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Various",
+    "Code": "SASB-EM-MM-540a.1.8",
+    "Topic": "Tailings Storage Facilities Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Tailings storage facility inventory table: (9) date of most recent independent technical review",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Various",
+    "Code": "SASB-EM-MM-540a.1.9",
+    "Topic": "Tailings Storage Facilities Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Tailings storage facility inventory table: (10) material findings",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Various",
+    "Code": "SASB-EM-MM-540a.1.10",
+    "Topic": "Tailings Storage Facilities Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Tailings storage facility inventory table: (11) mitigation measures",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Various",
+    "Code": "SASB-EM-MM-540a.1.11",
+    "Topic": "Tailings Storage Facilities Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Tailings storage facility inventory table: (12) site-specific EPRP",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Various",
+    "Code": "SASB-EM-MM-540a.1.12",
+    "Topic": "Tailings Storage Facilities Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Summary of tailings management systems and governance structure used to monitor and maintain the stability of tailings storage facilities",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-EM-MM-540a.2",
+    "Topic": "Tailings Storage Facilities Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Approach to development of Emergency Preparedness and Response Plans (EPRPs) for tailings storage facilities",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-EM-MM-540a.3",
+    "Topic": "Tailings Storage Facilities Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Production of (1) metal ores",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t) saleable",
+    "Code": "SASB-EM-MM-000.A.1",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Production of (2) finished metal products",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t) saleable",
+    "Code": "SASB-EM-MM-000.A.2",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total number of employees",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Percentage (%)",
+    "Code": "SASB-EM-MM-000.B.1",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage contractors",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Percentage (%)",
+    "Code": "SASB-EM-MM-000.B.2",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

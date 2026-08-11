@@ -1,0 +1,82 @@
+[
+  {
+    "Metric": "Management of material topics (management approach)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-12.21.1",
+    "Topic": "Payments to governments",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Direct economic value generated and distributed (monetary value)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "currency",
+    "Code": "GRI-201-12.21.2",
+    "Topic": "Payments to governments",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Financial assistance received from government (total value and type of assistance received)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "currency",
+    "Code": "GRI-201-12.21.3",
+    "Topic": "Payments to governments",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Approach to tax (approach)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-207-12.21.4",
+    "Topic": "Payments to governments",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Tax governance, control, and risk management (governance, control framework, and tax risk management processes)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-207-12.21.5",
+    "Topic": "Payments to governments",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Stakeholder engagement and management of concerns related to tax (management approach)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-207-12.21.6",
+    "Topic": "Payments to governments",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Country-by-country reporting (describe key policies, actions, scope, and outcomes)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-207-12.21.7",
+    "Topic": "Payments to governments",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "State coal purchases (monetary value)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "currency",
+    "Code": "GRI-12-12.21.8",
+    "Topic": "Payments to governments",
+    "Type": "Additional sector disclosures",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

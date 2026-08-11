@@ -1,0 +1,292 @@
+[
+  {
+    "Metric": "(1) Total energy consumed",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Gigajoules (GJ)",
+    "Code": "SASB-TC-TL-130a.1.1",
+    "Topic": "Environmental Footprint of Operations",
+    "Type": "Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) percentage grid electricity",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-TC-TL-130a.1.2",
+    "Topic": "Environmental Footprint of Operations",
+    "Type": "Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": " (3) percentage renewable",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-TC-TL-130a.1.3",
+    "Topic": "Environmental Footprint of Operations",
+    "Type": "Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of policies and practices relating to targeted advertising and customer privacy",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-TC-TL-220a.1",
+    "Topic": "Data Privacy",
+    "Type": "Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of customers whose information is used for secondary purposes",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-TC-TL-220a.2",
+    "Topic": "Data Privacy",
+    "Type": "Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total amount of monetary losses as a result of legal proceedings associated with customer privacy",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "SASB-TC-TL-220a.3",
+    "Topic": "Data Privacy",
+    "Type": "Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Number of law enforcement requests for customer information, ",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-TC-TL-220a.4.1",
+    "Topic": "Data Privacy",
+    "Type": "Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) number of customers whose information was requested, ",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-TC-TL-220a.4.2",
+    "Topic": "Data Privacy",
+    "Type": "Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(3) percentage resulting in disclosure",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-TC-TL-220a.4.3",
+    "Topic": "Data Privacy",
+    "Type": "Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Number of data breaches",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-TC-TL-230a.1.1",
+    "Topic": "Data Security",
+    "Type": "Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) percentage that are personal data breaches",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-TC-TL-230a.1.2",
+    "Topic": "Data Security",
+    "Type": "Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(3) number of customers affected",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-TC-TL-230a.1.3",
+    "Topic": "Data Security",
+    "Type": "Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of approach to identifying and addressing data security risks, including use of third-party cybersecurity standards",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-TC-TL-230a.2",
+    "Topic": "Data Security",
+    "Type": "Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Materials recovered through take-back programmes, ",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-TC-TL-440a.1.1",
+    "Topic": "Product End-of-life Management",
+    "Type": "Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "percentage of recovered materials that were (2) reused, ",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-TC-TL-440a.1.2",
+    "Topic": "Product End-of-life Management",
+    "Type": "Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "percentage of recovered materials that were (3) recycled",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-TC-TL-440a.1.3",
+    "Topic": "Product End-of-life Management",
+    "Type": "Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "percentage of recovered materials that were (4) landfilled",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-TC-TL-440a.1.4",
+    "Topic": "Product End-of-life Management",
+    "Type": "Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total amount of monetary losses as a result of legal proceedings associated with anti-competitive behaviour regulations",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "SASB-TC-TL-520a.1",
+    "Topic": "Competitive Behaviour & Open Internet",
+    "Type": "Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Average actual sustained download speed of (1) owned and commercially-associated content",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Megabits per second (Mbps)",
+    "Code": "SASB-TC-TL-520a.2.1",
+    "Topic": "Competitive Behaviour & Open Internet",
+    "Type": "Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Average actual sustained download speed of (2) non-associated content",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Megabits per second (Mbps)",
+    "Code": "SASB-TC-TL-520a.2.2",
+    "Topic": "Competitive Behaviour & Open Internet",
+    "Type": "Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of risks and opportunities associated with net neutrality, paid peering, zero-rating, and related practices",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-TC-TL-520a.3",
+    "Topic": "Competitive Behaviour & Open Internet",
+    "Type": "Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) System average interruption duration",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Minutes",
+    "Code": "SASB-TC-TL-550a.1.1",
+    "Topic": "Managing Systemic Risks from Technology Disruptions",
+    "Type": "Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) system average interruption frequency",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-TC-TL-550a.1.2",
+    "Topic": "Managing Systemic Risks from Technology Disruptions",
+    "Type": "Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(3) customer average interruption duration",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Minutes",
+    "Code": "SASB-TC-TL-550a.1.3",
+    "Topic": "Managing Systemic Risks from Technology Disruptions",
+    "Type": "Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Discussion of systems to provide unimpeded service during service disruptions",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-TC-TL-550a.2",
+    "Topic": "Managing Systemic Risks from Technology Disruptions",
+    "Type": "Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of wireless subscribers",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-TC-TL-000.A",
+    "Topic": null,
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of wireline subscribers",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-TC-TL-000.B",
+    "Topic": null,
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of broadband subscribers",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-TC-TL-000.C",
+    "Topic": null,
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Network traffic",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Petabytes",
+    "Code": "SASB-TC-TL-000.D",
+    "Topic": null,
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

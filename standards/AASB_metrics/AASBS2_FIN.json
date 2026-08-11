@@ -1,0 +1,192 @@
+[
+  {
+    "Metric": "Absolute gross financed emissions for asset management activities disclosed, if applicable",
+    "Framework": "AASB S2",
+    "Category": "Quantitative",
+    "Unit": "metric tonnes CO2e",
+    "Code": "AASBS2-FIN-01",
+    "Topic": "Climate Metrics and Targets - Financed Emissions",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Assets under management included in financed emissions disclosure disclosed, if applicable",
+    "Framework": "AASB S2",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "AASBS2-FIN-02",
+    "Topic": "Climate Metrics and Targets - Financed Emissions",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of total assets under management included in financed emissions calculation disclosed, if applicable",
+    "Framework": "AASB S2",
+    "Category": "Quantitative",
+    "Unit": "%",
+    "Code": "AASBS2-FIN-03",
+    "Topic": "Climate Metrics and Targets - Financed Emissions",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Exclusions from financed emissions calculation for asset management activities explained, if applicable",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-FIN-04",
+    "Topic": "Climate Metrics and Targets - Financed Emissions",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Methodology used to calculate financed emissions for asset management activities disclosed, if applicable",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-FIN-05",
+    "Topic": "Climate Metrics and Targets - Financed Emissions",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Absolute gross financed emissions for commercial banking activities by industry and asset class disclosed, if applicable",
+    "Framework": "AASB S2",
+    "Category": "Quantitative",
+    "Unit": "metric tonnes CO2e",
+    "Code": "AASBS2-FIN-06",
+    "Topic": "Climate Metrics and Targets - Financed Emissions",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Gross exposure for commercial banking activities by industry and asset class disclosed, if applicable",
+    "Framework": "AASB S2",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "AASBS2-FIN-07",
+    "Topic": "Climate Metrics and Targets - Financed Emissions",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of gross exposure included in commercial banking financed emissions calculation disclosed, if applicable",
+    "Framework": "AASB S2",
+    "Category": "Quantitative",
+    "Unit": "%",
+    "Code": "AASBS2-FIN-08",
+    "Topic": "Climate Metrics and Targets - Financed Emissions",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of undrawn loan commitments included in commercial banking financed emissions calculation disclosed, if applicable",
+    "Framework": "AASB S2",
+    "Category": "Quantitative",
+    "Unit": "%",
+    "Code": "AASBS2-FIN-09",
+    "Topic": "Climate Metrics and Targets - Financed Emissions",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Exclusions from commercial banking financed emissions calculation explained, if applicable",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-FIN-10",
+    "Topic": "Climate Metrics and Targets - Financed Emissions",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Methodology used to calculate financed emissions for commercial banking activities disclosed, if applicable",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-FIN-11",
+    "Topic": "Climate Metrics and Targets - Financed Emissions",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Industry-classification system used for commercial banking financed emissions disclosures identified, if applicable",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-FIN-12",
+    "Topic": "Climate Metrics and Targets - Financed Emissions",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Absolute gross financed emissions for insurance activities by industry and asset class disclosed, if applicable",
+    "Framework": "AASB S2",
+    "Category": "Quantitative",
+    "Unit": "metric tonnes CO2e",
+    "Code": "AASBS2-FIN-13",
+    "Topic": "Climate Metrics and Targets - Financed Emissions",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Gross exposure for insurance activities by industry and asset class disclosed, if applicable",
+    "Framework": "AASB S2",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "AASBS2-FIN-14",
+    "Topic": "Climate Metrics and Targets - Financed Emissions",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of gross exposure included in insurance financed emissions calculation disclosed, if applicable",
+    "Framework": "AASB S2",
+    "Category": "Quantitative",
+    "Unit": "%",
+    "Code": "AASBS2-FIN-15",
+    "Topic": "Climate Metrics and Targets - Financed Emissions",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of undrawn loan commitments included in insurance financed emissions calculation disclosed, if applicable",
+    "Framework": "AASB S2",
+    "Category": "Quantitative",
+    "Unit": "%",
+    "Code": "AASBS2-FIN-16",
+    "Topic": "Climate Metrics and Targets - Financed Emissions",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Exclusions from insurance financed emissions calculation explained, if applicable",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-FIN-17",
+    "Topic": "Climate Metrics and Targets - Financed Emissions",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Methodology used to calculate financed emissions for insurance activities disclosed, if applicable",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-FIN-18",
+    "Topic": "Climate Metrics and Targets - Financed Emissions",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Industry-classification system used for insurance financed emissions disclosures identified, if applicable",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-FIN-19",
+    "Topic": "Climate Metrics and Targets - Financed Emissions",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

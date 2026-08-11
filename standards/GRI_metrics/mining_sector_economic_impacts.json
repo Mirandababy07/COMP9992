@@ -1,0 +1,62 @@
+[
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-14.9.1",
+    "Topic": "Economic impacts",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Direct economic value generated and distributed (community investments by mine site; unit: currency)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "currency",
+    "Code": "GRI-201-14.9.2",
+    "Topic": "Economic impacts",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Infrastructure investments and services supported (whether a community needs assessment was conducted to determine the need for infrastructure and services, and...)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-203-14.9.3",
+    "Topic": "Economic impacts",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Significant indirect economic impacts (the number, total spend, and description of education and skills programs deployed for workers who are not...)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-203-14.9.4",
+    "Topic": "Economic impacts",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Proportion of spending on local suppliers (percentage of procurement budget spent on local suppliers by mine site; unit: %)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "%",
+    "Code": "GRI-204-14.9.5",
+    "Topic": "Economic impacts",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Local employment (percentage of workers hired from the local community at the mine-site level, broken down by gender, and...)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "%; count",
+    "Code": "GRI-14-14.9.6",
+    "Topic": "Economic impacts",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

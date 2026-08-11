@@ -1,0 +1,622 @@
+[
+  {
+    "Metric": "(1) Gross global Scope 1 emissions",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes CO2-e (t)",
+    "Code": "SASB-EM-EP-110a.1.1",
+    "Topic": "Greenhouse Gas Emissions",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) Percentage methane",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-EM-EP-110a.1.2",
+    "Topic": "Greenhouse Gas Emissions",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(3) Percentage covered under emissions-limiting regulations",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-EM-EP-110a.1.3",
+    "Topic": "Greenhouse Gas Emissions",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Amount of gross global Scope 1 emissions from: (1) flared hydrocarbons",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes CO2-e",
+    "Code": "SASB-EM-EP-110a.2.1",
+    "Topic": "Greenhouse Gas Emissions",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Amount of gross global Scope 1 emissions from: (2) other combustion",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes CO2-e",
+    "Code": "SASB-EM-EP-110a.2.2",
+    "Topic": "Greenhouse Gas Emissions",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Amount of gross global Scope 1 emissions from: (3) process emissions",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes CO2-e",
+    "Code": "SASB-EM-EP-110a.2.3",
+    "Topic": "Greenhouse Gas Emissions",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Amount of gross global Scope 1 emissions from: (4) other vented emissions",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes CO2-e",
+    "Code": "SASB-EM-EP-110a.2.4",
+    "Topic": "Greenhouse Gas Emissions",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Amount of gross global Scope 1 emissions from: (5) fugitive emissions",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes CO2-e",
+    "Code": "SASB-EM-EP-110a.2.5",
+    "Topic": "Greenhouse Gas Emissions",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Discussion of long- and short-term strategy or plan to manage Scope 1 emissions, emissions reduction targets, and an analysis of performance against those targets",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-EM-EP-110a.3",
+    "Topic": "Greenhouse Gas Emissions",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Air emissions of the following pollutants: (1) NOx (excluding N2O)",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-EM-EP-120a.1.1",
+    "Topic": "Air Quality",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Air emissions of the following pollutants: (2) SOx",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-EM-EP-120a.1.2",
+    "Topic": "Air Quality",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Air emissions of the following pollutants: (3) volatile organic compounds (VOCs)",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-EM-EP-120a.1.3",
+    "Topic": "Air Quality",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Air emissions of the following pollutants: (4) particulate matter (PM10)",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-EM-EP-120a.1.4",
+    "Topic": "Air Quality",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Total water withdrawn",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Thousand cubic metres (m3), Percentage (%)",
+    "Code": "SASB-EM-EP-140a.1.1",
+    "Topic": "Water Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) total water consumed; percentage of each in regions with High or Extremely High Baseline Water Stress",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Thousand cubic metres (m3), Percentage (%)",
+    "Code": "SASB-EM-EP-140a.1.2",
+    "Topic": "Water Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Volume of produced water and flowback generated",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Thousand cubic metres (m3), Percentage (%), Metric tonnes (t)",
+    "Code": "SASB-EM-EP-140a.2.1",
+    "Topic": "Water Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage (1) discharged",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Thousand cubic metres (m3), Percentage (%), Metric tonnes (t)",
+    "Code": "SASB-EM-EP-140a.2.2",
+    "Topic": "Water Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage (2) injected",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Thousand cubic metres (m3), Percentage (%), Metric tonnes (t)",
+    "Code": "SASB-EM-EP-140a.2.3",
+    "Topic": "Water Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage (3) recycled",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Thousand cubic metres (m3), Percentage (%), Metric tonnes (t)",
+    "Code": "SASB-EM-EP-140a.2.4",
+    "Topic": "Water Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Hydrocarbon content in discharged water",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Thousand cubic metres (m3), Percentage (%), Metric tonnes (t)",
+    "Code": "SASB-EM-EP-140a.2.5",
+    "Topic": "Water Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of hydraulically fractured wells for which there is public disclosure of all fracturing fluid chemicals used",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-EM-EP-140a.3",
+    "Topic": "Water Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of hydraulic fracturing sites where ground or surface water quality deteriorated compared to a baseline",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-EM-EP-140a.4",
+    "Topic": "Water Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of environmental management policies and practices for active sites",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-EM-EP-160a.1",
+    "Topic": "Biodiversity Impacts",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Number of hydrocarbon spills",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Barrels (bbls)",
+    "Code": "SASB-EM-EP-160a.2.1",
+    "Topic": "Biodiversity Impacts",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) Aggregate volume of hydrocarbon spills",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Barrels (bbls)",
+    "Code": "SASB-EM-EP-160a.2.2",
+    "Topic": "Biodiversity Impacts",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(3) Volume in Arctic",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Barrels (bbls)",
+    "Code": "SASB-EM-EP-160a.2.3",
+    "Topic": "Biodiversity Impacts",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(4) Volume impacting shorelines with ESI rankings 8-10",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Barrels (bbls)",
+    "Code": "SASB-EM-EP-160a.2.4",
+    "Topic": "Biodiversity Impacts",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(5) Volume recovered",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Barrels (bbls)",
+    "Code": "SASB-EM-EP-160a.2.5",
+    "Topic": "Biodiversity Impacts",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of (1) proved reserves in or near sites with protected conservation status or endangered species habitat",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-EM-EP-160a.3.1",
+    "Topic": "Biodiversity Impacts",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of (2) probable reserves in or near sites with protected conservation status or endangered species habitat",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-EM-EP-160a.3.2",
+    "Topic": "Biodiversity Impacts",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of (1) proved reserves in or near areas of conflict",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-EM-EP-210a.1.1",
+    "Topic": "Security, Human Rights & Rights of Indigenous Peoples",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of (2) probable reserves in or near areas of conflict",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-EM-EP-210a.1.2",
+    "Topic": "Security, Human Rights & Rights of Indigenous Peoples",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of (1) proved reserves in or near indigenous land",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-EM-EP-210a.2.1",
+    "Topic": "Security, Human Rights & Rights of Indigenous Peoples",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of (2) probable reserves in or near indigenous land",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-EM-EP-210a.2.2",
+    "Topic": "Security, Human Rights & Rights of Indigenous Peoples",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Discussion of engagement processes and due diligence practices with respect to human rights, indigenous rights, and operation in areas of conflict",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-EM-EP-210a.3",
+    "Topic": "Security, Human Rights & Rights of Indigenous Peoples",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Discussion of process to manage risks and opportunities associated with community rights and interests",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-EM-EP-210b.1",
+    "Topic": "Community Relations",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Number of non-technical delays",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Days",
+    "Code": "SASB-EM-EP-210b.2.1",
+    "Topic": "Community Relations",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) Duration of non-technical delays",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Days",
+    "Code": "SASB-EM-EP-210b.2.2",
+    "Topic": "Community Relations",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Total recordable incident rate (TRIR) for (a) direct employees",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate, Hours (h)",
+    "Code": "SASB-EM-EP-320a.1.1",
+    "Topic": "Workforce Health & Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Total recordable incident rate (TRIR) for (b) contract employees",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate, Hours (h)",
+    "Code": "SASB-EM-EP-320a.1.2",
+    "Topic": "Workforce Health & Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) Fatality rate for (a) direct employees",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate, Hours (h)",
+    "Code": "SASB-EM-EP-320a.1.3",
+    "Topic": "Workforce Health & Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) Fatality rate for (b) contract employees",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate, Hours (h)",
+    "Code": "SASB-EM-EP-320a.1.4",
+    "Topic": "Workforce Health & Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(3) Near miss frequency rate (NMFR) for (a) direct employees",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate, Hours (h)",
+    "Code": "SASB-EM-EP-320a.1.5",
+    "Topic": "Workforce Health & Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(3) Near miss frequency rate (NMFR) for (b) contract employees",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate, Hours (h)",
+    "Code": "SASB-EM-EP-320a.1.6",
+    "Topic": "Workforce Health & Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(4) Average hours of health, safety, and emergency response training for (a) direct employees",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate, Hours (h)",
+    "Code": "SASB-EM-EP-320a.1.7",
+    "Topic": "Workforce Health & Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(4) Average hours of health, safety, and emergency response training for (b) contract employees",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate, Hours (h)",
+    "Code": "SASB-EM-EP-320a.1.8",
+    "Topic": "Workforce Health & Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Discussion of management systems used to integrate a culture of safety throughout the exploration and production lifecycle",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-EM-EP-320a.2",
+    "Topic": "Workforce Health & Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Sensitivity of hydrocarbon reserve levels to future price projection scenarios that account for a price on carbon emissions",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Million barrels (MMbbls), Million standard cubic feet (MMscf)",
+    "Code": "SASB-EM-EP-420a.1",
+    "Topic": "Reserves Valuation & Capital Expenditures",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Estimated carbon dioxide emissions embedded in proved hydrocarbon reserves",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t) CO2-e",
+    "Code": "SASB-EM-EP-420a.2",
+    "Topic": "Reserves Valuation & Capital Expenditures",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Amount invested in renewable energy",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "SASB-EM-EP-420a.3.1",
+    "Topic": "Reserves Valuation & Capital Expenditures",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) Revenue generated by renewable energy sales",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "SASB-EM-EP-420a.3.2",
+    "Topic": "Reserves Valuation & Capital Expenditures",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Discussion of how price and demand for hydrocarbons or climate regulation influence the capital expenditure strategy for exploration, acquisition and development of assets",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-EM-EP-420a.4",
+    "Topic": "Reserves Valuation & Capital Expenditures",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of (1) proved reserves in countries that have the 20 lowest rankings in Transparency International's Corruption Perception Index",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-EM-EP-510a.1.1",
+    "Topic": "Business Ethics & Transparency",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of (2) probable reserves in countries that have the 20 lowest rankings in Transparency International's Corruption Perception Index",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-EM-EP-510a.1.2",
+    "Topic": "Business Ethics & Transparency",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of the management system for prevention of corruption and bribery throughout the value chain",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-EM-EP-510a.2",
+    "Topic": "Business Ethics & Transparency",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Discussion of corporate positions related to government regulations or policy proposals that address environmental and social factors affecting the industry",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-EM-EP-530a.1",
+    "Topic": "Management of the Legal & Regulatory Environment",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Process Safety Event (PSE) rates for Loss of Primary Containment (LOPC) of greater consequence (Tier 1)",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-EM-EP-540a.1",
+    "Topic": "Critical Incident Risk Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of management systems used to identify and mitigate catastrophic and tail-end risks",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-EM-EP-540a.2",
+    "Topic": "Critical Incident Risk Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Production of: (1) oil",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Thousand barrels per day (Mbl/day); Million standard cubic feet per day (MMscf/day)",
+    "Code": "SASB-EM-EP-000.A.1",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Production of: (2) natural gas",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Thousand barrels per day (Mbl/day); Million standard cubic feet per day (MMscf/day)",
+    "Code": "SASB-EM-EP-000.A.2",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Production of: (3) synthetic oil",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Thousand barrels per day (Mbl/day); Million standard cubic feet per day (MMscf/day)",
+    "Code": "SASB-EM-EP-000.A.3",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Production of: (4) synthetic gas",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Thousand barrels per day (Mbl/day); Million standard cubic feet per day (MMscf/day)",
+    "Code": "SASB-EM-EP-000.A.4",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

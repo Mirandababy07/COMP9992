@@ -1,0 +1,32 @@
+[
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-13.11.1",
+    "Topic": "Animal health and welfare",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Animal health and welfare certification (percentage of production volume27 from sites of certified to third-party animal health and welfare standards,...)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "%",
+    "Code": "GRI-13-13.11.2",
+    "Topic": "Animal health and welfare",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Survival of aquatic animals (survival percentage of farmed aquatic animals and the main causes of mortality; unit: %)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "%",
+    "Code": "GRI-13-13.11.3",
+    "Topic": "Animal health and welfare",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

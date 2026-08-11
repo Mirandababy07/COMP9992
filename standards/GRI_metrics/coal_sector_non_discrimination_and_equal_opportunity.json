@@ -1,0 +1,82 @@
+[
+  {
+    "Metric": "Management of material topics (management approach)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-12.19.1",
+    "Topic": "Non-discrimination and equal opportunity",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Ratios of standard entry level wage by gender compared to local minimum wage (describe key policies, actions, scope, and outcomes)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-202-12.19.2",
+    "Topic": "Non-discrimination and equal opportunity",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Proportion of senior management hired from the local community (percentage)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "%",
+    "Code": "GRI-12-12.19.3",
+    "Topic": "Non-discrimination and equal opportunity",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Parental leave (describe key policies, actions, scope, and outcomes)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-401-12.19.4",
+    "Topic": "Non-discrimination and equal opportunity",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Average hours of training per year per employee (describe key policies, actions, scope, and outcomes)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-404-12.19.5",
+    "Topic": "Non-discrimination and equal opportunity",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Diversity of governance bodies and employees (composition by gender, age group, and other diversity indicators)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count; %",
+    "Code": "GRI-405-12.19.6",
+    "Topic": "Non-discrimination and equal opportunity",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Ratio of basic salary and remuneration of women to men (describe key policies, actions, scope, and outcomes)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-405-12.19.7",
+    "Topic": "Non-discrimination and equal opportunity",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Incidents of discrimination and corrective actions taken (count)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count",
+    "Code": "GRI-406-12.19.8",
+    "Topic": "Non-discrimination and equal opportunity",
+    "Type": "Topic Standard disclosures",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

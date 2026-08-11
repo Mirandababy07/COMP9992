@@ -1,0 +1,172 @@
+[
+  {
+    "Metric": "(1) Number of (a) halts related to public release of information",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-FN-EX-410a.1.1",
+    "Topic": "Promoting Transparent & Efficient Capital Markets",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) Average duration of (a) halts related to public release of information",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Minutes",
+    "Code": "SASB-FN-EX-410a.1.2",
+    "Topic": "Promoting Transparent & Efficient Capital Markets",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Number of (b) pauses related to volatility",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-FN-EX-410a.1.3",
+    "Topic": "Promoting Transparent & Efficient Capital Markets",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) Average duration of (b) pauses related to volatility",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Minutes",
+    "Code": "SASB-FN-EX-410a.1.4",
+    "Topic": "Promoting Transparent & Efficient Capital Markets",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of trades generated from automated trading systems",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-FN-EX-410a.2",
+    "Topic": "Promoting Transparent & Efficient Capital Markets",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of alert policy regarding timing and nature of public release of information",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-FN-EX-410a.3",
+    "Topic": "Promoting Transparent & Efficient Capital Markets",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of policy to encourage or require listed entities to publicly disclose environmental, social, and governance (ESG) information",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-FN-EX-410a.4",
+    "Topic": "Promoting Transparent & Efficient Capital Markets",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total amount of monetary losses as a result of legal proceedings associated with fraud, insider trading, antitrust, anti-competitive behaviour, market manipulation, malpractice, or other related financial industry laws or regulations",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "SASB-FN-EX-510a.1",
+    "Topic": "Managing Conflicts of Interest",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Discussion of processes for identifying and assessing conflicts of interest",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-FN-EX-510a.2",
+    "Topic": "Managing Conflicts of Interest",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Number of significant market disruptions",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-FN-EX-550a.1.1",
+    "Topic": "Managing Business Continuity & Technology Risks",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) Duration of downtime",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Hours (h)",
+    "Code": "SASB-FN-EX-550a.1.2",
+    "Topic": "Managing Business Continuity & Technology Risks",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Number of data breaches",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-FN-EX-550a.2.1",
+    "Topic": "Managing Business Continuity & Technology Risks",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) Percentage that are personal data breaches",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-FN-EX-550a.2.2",
+    "Topic": "Managing Business Continuity & Technology Risks",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(3) Number of customers affected",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-FN-EX-550a.2.3",
+    "Topic": "Managing Business Continuity & Technology Risks",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of efforts to prevent technology errors, security breaches, and market disruptions",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-FN-EX-550a.3",
+    "Topic": "Managing Business Continuity & Technology Risks",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Average daily number of trades executed, by product or asset class",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-FN-EX-000.A",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Average daily volume traded, by product or asset class",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "SASB-FN-EX-000.B",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "Metric": "Process safety events (total Tier 1 and Tier 2 events by business activity)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count; % (as applicable)",
+    "Code": "GRI-11-11.8.3",
+    "Topic": "Asset integrity and critical incident management",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Tailings facilities (list facilities, status, latest risk assessment, and management actions)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-11-11.8.4",
+    "Topic": "Asset integrity and critical incident management",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

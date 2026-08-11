@@ -1,0 +1,52 @@
+[
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-13.4.1",
+    "Topic": "Natural ecosystem conversion",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Deforestation- and conversion-free production (percentage of production volume from land owned, leased, or managed by determined to be deforestation- or...)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "%",
+    "Code": "GRI-13-13.4.2",
+    "Topic": "Natural ecosystem conversion",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Deforestation- and conversion-free sourcing (following by product:; the percentage of sourced volume determined to be deforestation- or conversion-free, and...)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "%",
+    "Code": "GRI-13-13.4.3",
+    "Topic": "Natural ecosystem conversion",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Natural ecosystems converted by the organization (size in hectares, location, and type15 of natural ecosystems converted since the cut-off date on land owned,...)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "hectares",
+    "Code": "GRI-13-13.4.4",
+    "Topic": "Natural ecosystem conversion",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Natural ecosystems converted by suppliers (size in hectares, location, and type of natural ecosystems converted since the cut-off date by suppliers or in...)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "hectares",
+    "Code": "GRI-13-13.4.5",
+    "Topic": "Natural ecosystem conversion",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

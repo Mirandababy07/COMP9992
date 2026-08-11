@@ -1,0 +1,112 @@
+[
+  {
+    "Metric": "Area of forestland certified to a third-party forest management standard",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Hectares (ha)",
+    "Code": "SASB-RR-FM-160a.1.1",
+    "Topic": "Ecosystem Services & Impacts",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of certified forestland certified to each standard",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-RR-FM-160a.1.2",
+    "Topic": "Ecosystem Services & Impacts",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Area of forestland with protected conservation status",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Hectares (ha)",
+    "Code": "SASB-RR-FM-160a.2",
+    "Topic": "Ecosystem Services & Impacts",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Area of forestland in endangered species habitat",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Hectares (ha)",
+    "Code": "SASB-RR-FM-160a.3",
+    "Topic": "Ecosystem Services & Impacts",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of approach to optimising opportunities from ecosystem services provided by forestlands",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-RR-FM-160a.4",
+    "Topic": "Ecosystem Services & Impacts",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Area of forestland in indigenous land",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Hectares (ha)",
+    "Code": "SASB-RR-FM-210a.1",
+    "Topic": "Rights of Indigenous Peoples",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of engagement processes and due diligence practices with respect to human rights, indigenous rights, and the local community",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-RR-FM-210a.2",
+    "Topic": "Rights of Indigenous Peoples",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of strategy to manage opportunities for and risks to forest management and timber production presented by climate change",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-RR-FM-450a.1",
+    "Topic": "Climate Change Adaptation",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Area of forestland owned, leased, or managed by the entity",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Hectares (ha)",
+    "Code": "SASB-RR-FM-000.A",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Aggregate standing timber inventory",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Cubic metres (m³)",
+    "Code": "SASB-RR-FM-000.B",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Timber harvest volume",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Cubic metres (m³)",
+    "Code": "SASB-RR-FM-000.C",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

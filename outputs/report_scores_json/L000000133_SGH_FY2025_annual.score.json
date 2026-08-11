@@ -1,0 +1,52 @@
+{
+  "company_id": "L000000133",
+  "asx_code": "SGH",
+  "company_name": "SGH LIMITED",
+  "report_year": "2025",
+  "report_type": "annual",
+  "file_name": "L000000133_SGH_FY2025_annual.pdf",
+  "sasb_industry": "Industrial Machinery & Goods",
+  "AASB_S2": {
+    "coverage_score": 37.67,
+    "depth_score": 69.01,
+    "quantification_targetability_score": 20.0,
+    "verifiability_internal_accuracy_score": 62.09,
+    "comparability_reporting_consistency_score": 11.64,
+    "AASB_S2_score": 43.91,
+    "item_count": 236
+  },
+  "AASB_S1": {
+    "coverage_score": 44.35,
+    "depth_score": 63.26,
+    "quantification_targetability_score": 30.0,
+    "verifiability_internal_accuracy_score": 59.85,
+    "comparability_reporting_consistency_score": 7.77,
+    "AASB_S1_score": 45.48,
+    "item_count": 155
+  },
+  "SASB": {
+    "coverage_score": 36.54,
+    "depth_score": 59.38,
+    "quantification_targetability_score": 11.43,
+    "verifiability_internal_accuracy_score": 61.25,
+    "comparability_reporting_consistency_score": 31.25,
+    "SASB_score": 41.73,
+    "item_count": 19
+  },
+  "GRI": {
+    "coverage_score": 0.0,
+    "depth_score": 0.0,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 0.0,
+    "comparability_reporting_consistency_score": 0.0,
+    "GRI_score": 0.0,
+    "item_count": 0
+  },
+  "overall_score": 43.89,
+  "overall_coverage_score": 38.84,
+  "overall_depth_score": 66.41,
+  "overall_quantification_targetability_score": 20.71,
+  "overall_verifiability_internal_accuracy_score": 61.52,
+  "overall_comparability_reporting_consistency_score": 13.81,
+  "has_gri": false
+}

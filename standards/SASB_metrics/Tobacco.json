@@ -1,0 +1,142 @@
+[
+  {
+    "Metric": "Gross revenue from (a) non-tobacco nicotine products",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "SASB-FB-TB-260a.1.1",
+    "Topic": "Public Health",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Gross revenue from (b) heated tobacco products",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "SASB-FB-TB-260a.1.2",
+    "Topic": "Public Health",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Revenue net of excise taxes from (a) non-tobacco nicotine products",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "SASB-FB-TB-260a.1.3",
+    "Topic": "Public Health",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Revenue net of excise taxes from (b) heated tobacco products",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "SASB-FB-TB-260a.1.4",
+    "Topic": "Public Health",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Discussion of the process to assess risks and opportunities associated with ‘tobacco harm reduction’ products",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-FB-TB-260a.2",
+    "Topic": "Public Health",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total amount of monetary losses as a result of legal proceedings associated with marketing, labelling, or advertising practices",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "SASB-FB-TB-270a.1",
+    "Topic": "Marketing Practices",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of the entity's marketing policy and relevant positions on Articles 11 and 13 of the World Health Organisation Framework Convention on Tobacco Control (WHO FCTC)",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-FB-TB-270a.2",
+    "Topic": "Marketing Practices",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Combustible tobacco product sales volume: (1) cigarette",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Metric tonnes (t)",
+    "Code": "SASB-FB-TB-000.A.1",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Combustible tobacco product sales volume: (2) cigar",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Metric tonnes (t)",
+    "Code": "SASB-FB-TB-000.A.2",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Combustible tobacco product sales volume: (3) other smoked tobacco products",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Metric tonnes (t)",
+    "Code": "SASB-FB-TB-000.A.3",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Non-combustible product sales volume: (1) traditional smokeless tobacco",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-FB-TB-000.B.1",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Non-combustible product sales volume: (2) non-tobacco nicotine products",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-FB-TB-000.B.2",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Non-combustible product sales volume: (3) heated tobacco products",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-FB-TB-000.B.3",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Non-combustible product sales volume: (4) nicotine replacement therapy products",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-FB-TB-000.B.4",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

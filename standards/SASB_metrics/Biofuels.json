@@ -1,0 +1,292 @@
+[
+  {
+    "Metric": "Air emissions of the following pollutants: (1) NOx (excluding N2O)",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-RR-BI-120a.1.1",
+    "Topic": "Air Quality",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Air emissions of the following pollutants: (2) SOx",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-RR-BI-120a.1.2",
+    "Topic": "Air Quality",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Air emissions of the following pollutants: (3) volatile organic compounds (VOCs)",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-RR-BI-120a.1.3",
+    "Topic": "Air Quality",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Air emissions of the following pollutants: (4) particulate matter (PM10)",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-RR-BI-120a.1.4",
+    "Topic": "Air Quality",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Air emissions of the following pollutants: (5) hazardous air pollutants (HAPs)",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-RR-BI-120a.1.5",
+    "Topic": "Air Quality",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of incidents of non-compliance associated with air quality permits, standards, and regulations",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-RR-BI-120a.2",
+    "Topic": "Air Quality",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total water withdrawn",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Thousand cubic metres (m³)",
+    "Code": "SASB-RR-BI-140a.1.1",
+    "Topic": "Water Management in Manufacturing",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total water consumed",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Thousand cubic metres (m³)",
+    "Code": "SASB-RR-BI-140a.1.2",
+    "Topic": "Water Management in Manufacturing",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of total water withdrawn in regions with High or Extremely High Baseline Water Stress",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-RR-BI-140a.1.3",
+    "Topic": "Water Management in Manufacturing",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of total water consumed in regions with High or Extremely High Baseline Water Stress",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-RR-BI-140a.1.4",
+    "Topic": "Water Management in Manufacturing",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of water management risks and discussion of strategies and practices to mitigate those risks",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-RR-BI-140a.2",
+    "Topic": "Water Management in Manufacturing",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of incidents of non-compliance associated with water quality permits, standards and regulations",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-RR-BI-140a.3",
+    "Topic": "Water Management in Manufacturing",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Lifecycle greenhouse gas (GHG) emissions for renewable fuel",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Grammes of CO2-e per megajoule (MJ)",
+    "Code": "SASB-RR-BI-410a.1.1",
+    "Topic": "Lifecycle Emissions Balance",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Lifecycle greenhouse gas (GHG) emissions for advanced biofuel",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Grammes of CO2-e per megajoule (MJ)",
+    "Code": "SASB-RR-BI-410a.1.2",
+    "Topic": "Lifecycle Emissions Balance",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Lifecycle greenhouse gas (GHG) emissions for biodiesel",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Grammes of CO2-e per megajoule (MJ)",
+    "Code": "SASB-RR-BI-410a.1.3",
+    "Topic": "Lifecycle Emissions Balance",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Lifecycle greenhouse gas (GHG) emissions for cellulosic biofuel",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Grammes of CO2-e per megajoule (MJ)",
+    "Code": "SASB-RR-BI-410a.1.4",
+    "Topic": "Lifecycle Emissions Balance",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Discussion of strategy to manage risks associated with environmental impacts of feedstock production",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-RR-BI-430a.1",
+    "Topic": "Sourcing & Environmental Impacts of Feedstock Production",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of biofuel production third-party certified to an environmental sustainability standard",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%) of litres",
+    "Code": "SASB-RR-BI-430a.2",
+    "Topic": "Sourcing & Environmental Impacts of Feedstock Production",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Amount of subsidies received through government programmes",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "SASB-RR-BI-530a.1",
+    "Topic": "Management of the Legal & Regulatory Environment",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Discussion of corporate positions related to government regulations or policy proposals that address environmental and social factors affecting the industry",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-RR-BI-530a.2",
+    "Topic": "Management of the Legal & Regulatory Environment",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Process Safety Incidents Count (PSIC)",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-RR-BI-540a.1.1",
+    "Topic": "Operational Safety, Emergency Preparedness & Response",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Process Safety Total Incident Rate (PSTIR)",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-RR-BI-540a.1.2",
+    "Topic": "Operational Safety, Emergency Preparedness & Response",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Process Safety Incident Severity Rate (PSISR)",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-RR-BI-540a.1.3",
+    "Topic": "Operational Safety, Emergency Preparedness & Response",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Biofuel production capacity",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Millions of litres (ML)",
+    "Code": "SASB-RR-BI-000.A",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Production of: (1) renewable fuel",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Millions of litres (ML)",
+    "Code": "SASB-RR-BI-000.B.1",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Production of: (2) advanced biofuel",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Millions of litres (ML)",
+    "Code": "SASB-RR-BI-000.B.2",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Production of: (3) biodiesel",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Millions of litres (ML)",
+    "Code": "SASB-RR-BI-000.B.3",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Production of: (4) cellulosic biofuel",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Millions of litres (ML)",
+    "Code": "SASB-RR-BI-000.B.4",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Amount of feedstock consumed in production",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tonnes (t)",
+    "Code": "SASB-RR-BI-000.C",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

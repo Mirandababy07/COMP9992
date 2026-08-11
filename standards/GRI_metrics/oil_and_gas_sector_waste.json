@@ -1,0 +1,62 @@
+[
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-11.5.1",
+    "Topic": "Waste",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Waste generation and significant waste-related impacts (describe waste streams and significant impacts)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-306-11.5.2",
+    "Topic": "Waste",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of significant waste-related impacts (describe approach, actions, and controls)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-306-11.5.3",
+    "Topic": "Waste",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Waste generated (total waste by type and disposal status, as applicable)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "metric tons; cubic meters (as applicable)",
+    "Code": "GRI-306-11.5.4",
+    "Topic": "Waste",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Waste diverted from disposal (waste diverted by recovery operation, as applicable)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "metric tons; cubic meters (as applicable)",
+    "Code": "GRI-306-11.5.5",
+    "Topic": "Waste",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Waste directed to disposal (waste directed to disposal by method, as applicable)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "metric tons; cubic meters (as applicable)",
+    "Code": "GRI-306-11.5.6",
+    "Topic": "Waste",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

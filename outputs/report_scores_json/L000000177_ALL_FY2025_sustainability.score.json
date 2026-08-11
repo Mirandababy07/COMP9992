@@ -1,0 +1,52 @@
+{
+  "company_id": "L000000177",
+  "asx_code": "ALL",
+  "company_name": "ARISTOCRAT LEISURE LIMITED",
+  "report_year": "2025",
+  "report_type": "sustainability",
+  "file_name": "L000000177_ALL_FY2025_sustainability.pdf",
+  "sasb_industry": "Casinos & Gaming",
+  "AASB_S2": {
+    "coverage_score": 45.39,
+    "depth_score": 76.36,
+    "quantification_targetability_score": 3.53,
+    "verifiability_internal_accuracy_score": 66.93,
+    "comparability_reporting_consistency_score": 16.58,
+    "AASB_S2_score": 45.72,
+    "item_count": 236
+  },
+  "AASB_S1": {
+    "coverage_score": 44.84,
+    "depth_score": 74.26,
+    "quantification_targetability_score": 2.5,
+    "verifiability_internal_accuracy_score": 62.02,
+    "comparability_reporting_consistency_score": 17.28,
+    "AASB_S1_score": 43.8,
+    "item_count": 155
+  },
+  "SASB": {
+    "coverage_score": 22.22,
+    "depth_score": 62.5,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 53.75,
+    "comparability_reporting_consistency_score": 12.5,
+    "SASB_score": 32.74,
+    "item_count": 13
+  },
+  "GRI": {
+    "coverage_score": 0.0,
+    "depth_score": 0.0,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 0.0,
+    "comparability_reporting_consistency_score": 0.0,
+    "GRI_score": 0.0,
+    "item_count": 0
+  },
+  "overall_score": 43.39,
+  "overall_coverage_score": 41.81,
+  "overall_depth_score": 73.86,
+  "overall_quantification_targetability_score": 2.79,
+  "overall_verifiability_internal_accuracy_score": 63.97,
+  "overall_comparability_reporting_consistency_score": 16.11,
+  "has_gri": false
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "Metric": "Percentage of rental fleet vehicles rated by NCAP with an overall 5-star safety rating, by region",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage (%)",
+    "Code": "SASB-TR-CR-250a.1",
+    "Topic": "Customer Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of vehicles recalled 1",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-TR-CR-250a.2",
+    "Topic": "Customer Safety",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Rental day-weighted average rental fleet fuel economy, by region",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Mpg, L/km, gCO₂/km, km/L",
+    "Code": "SASB-TR-CR-410a.1",
+    "Topic": "Fleet Fuel Economy & Utilisation",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Fleet utilisation rate",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Rate",
+    "Code": "SASB-TR-CR-410a.2",
+    "Topic": "Fleet Fuel Economy & Utilisation",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Average vehicle age",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Months",
+    "Code": "SASB-TR-CR-000.A",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total available rental days2",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Days",
+    "Code": "SASB-TR-CR-000.B",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Average rental fleet size3",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number of vehicles",
+    "Code": "SASB-TR-CR-000.C",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

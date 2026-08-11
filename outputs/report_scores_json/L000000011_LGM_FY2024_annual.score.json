@@ -1,0 +1,52 @@
+{
+  "company_id": "L000000011",
+  "asx_code": "LGM",
+  "company_name": "LEGACY MINERALS HOLDINGS LIMITED",
+  "report_year": "2024",
+  "report_type": "annual",
+  "file_name": "L000000011_LGM_FY2024_annual.pdf",
+  "sasb_industry": "Metals & Mining",
+  "AASB_S2": {
+    "coverage_score": 14.07,
+    "depth_score": 41.25,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 51.0,
+    "comparability_reporting_consistency_score": 0.83,
+    "AASB_S2_score": 24.6,
+    "item_count": 236
+  },
+  "AASB_S1": {
+    "coverage_score": 6.45,
+    "depth_score": 48.75,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 50.75,
+    "comparability_reporting_consistency_score": 2.5,
+    "AASB_S1_score": 24.3,
+    "item_count": 155
+  },
+  "SASB": {
+    "coverage_score": 4.31,
+    "depth_score": 20.0,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 56.0,
+    "comparability_reporting_consistency_score": 10.0,
+    "SASB_score": 20.08,
+    "item_count": 68
+  },
+  "GRI": {
+    "coverage_score": 7.76,
+    "depth_score": 31.94,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 53.61,
+    "comparability_reporting_consistency_score": 2.78,
+    "GRI_score": 22.01,
+    "item_count": 132
+  },
+  "overall_score": 23.84,
+  "overall_coverage_score": 11.32,
+  "overall_depth_score": 39.32,
+  "overall_quantification_targetability_score": 0.0,
+  "overall_verifiability_internal_accuracy_score": 51.72,
+  "overall_comparability_reporting_consistency_score": 2.19,
+  "has_gri": true
+}

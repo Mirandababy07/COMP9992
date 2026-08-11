@@ -1,0 +1,52 @@
+{
+  "company_id": "L000000035",
+  "asx_code": "P1E",
+  "company_name": "PURE ONE CORPORATION LIMITED",
+  "report_year": "2025",
+  "report_type": "annual",
+  "file_name": "L000000035_P1E_FY2025_annual.pdf",
+  "sasb_industry": "Fuel Cells & Industrial Batteries",
+  "AASB_S2": {
+    "coverage_score": 18.98,
+    "depth_score": 50.91,
+    "quantification_targetability_score": 37.5,
+    "verifiability_internal_accuracy_score": 56.83,
+    "comparability_reporting_consistency_score": 8.05,
+    "AASB_S2_score": 37.44,
+    "item_count": 236
+  },
+  "AASB_S1": {
+    "coverage_score": 18.95,
+    "depth_score": 45.26,
+    "quantification_targetability_score": 30.0,
+    "verifiability_internal_accuracy_score": 51.55,
+    "comparability_reporting_consistency_score": 3.19,
+    "AASB_S1_score": 33.0,
+    "item_count": 155
+  },
+  "SASB": {
+    "coverage_score": 13.64,
+    "depth_score": 50.0,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 50.0,
+    "comparability_reporting_consistency_score": 0.0,
+    "SASB_score": 25.91,
+    "item_count": 22
+  },
+  "GRI": {
+    "coverage_score": 0.0,
+    "depth_score": 0.0,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 0.0,
+    "comparability_reporting_consistency_score": 0.0,
+    "GRI_score": 0.0,
+    "item_count": 0
+  },
+  "overall_score": 34.82,
+  "overall_coverage_score": 18.17,
+  "overall_depth_score": 49.65,
+  "overall_quantification_targetability_score": 30.38,
+  "overall_verifiability_internal_accuracy_score": 54.75,
+  "overall_comparability_reporting_consistency_score": 5.87,
+  "has_gri": false
+}

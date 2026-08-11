@@ -1,0 +1,42 @@
+[
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-11.15.1",
+    "Topic": "Local communities",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Operations with local community engagement, impact",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": null,
+    "Code": "GRI-413-11.15.2",
+    "Topic": "Local communities",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Operations with significant actual and potential negative impacts",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-413-11.15.3",
+    "Topic": "Local communities",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Grievances from local communities (number and type of grievances; % addressed/resolved and remediated)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count; % (as applicable)",
+    "Code": "GRI-11-11.15.4",
+    "Topic": "Local communities",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

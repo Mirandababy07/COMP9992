@@ -1,0 +1,158 @@
+{
+  "Materials": [
+    "Metals & Mining",
+    "Coal Operations",
+    "Chemicals",
+    "Construction Materials",
+    "Iron & Steel Producers",
+    "Containers & Packaging",
+    "Building Products & Furnishings",
+    "Pulp & Paper Products",
+    "Agricultural Products",
+    "Forestry Management"
+  ],
+  "Energy": [
+    "Oil & Gas – Exploration & Production",
+    "Oil & Gas – Midstream",
+    "Oil & Gas – Refining & Marketing",
+    "Oil & Gas – Services",
+    "Coal Operations",
+    "Electric Utilities & Power Generators",
+    "Gas Utilities & Distributors",
+    "Biofuels",
+    "Solar Technology & Project Developers",
+    "Wind Technology & Project Developers",
+    "Fuel Cells & Industrial Batteries"
+  ],
+  "Capital Goods": [
+    "Aerospace & Defence",
+    "Industrial Machinery & Goods",
+    "Electrical & Electronic Equipment",
+    "Engineering & Construction Services",
+    "Auto Parts",
+    "Automobiles",
+    "Building Products & Furnishings",
+    "Appliance Manufacturing",
+    "Hardware",
+    "Electronic Manufacturing Services & Original Design Manufacturing"
+  ],
+  "Media & Entertainment": [
+    "Media & Entertainment",
+    "Internet Media & Services",
+    "Advertising & Marketing"
+  ],
+  "Commercial & Professional Services": [
+    "Professional & Commercial Services",
+    "Education",
+    "Waste Management"
+  ],
+  "Consumer Services": [
+    "Hotels & Lodging",
+    "Restaurants",
+    "Casinos & Gaming",
+    "Leisure Facilities",
+    "Cruise Lines",
+    "Education"
+  ],
+  "Health Care Equipment & Services": [
+    "Health Care Delivery",
+    "Medical Equipment & Supplies",
+    "Health Care Distributors",
+    "Managed Care"
+  ],
+  "Pharmaceuticals, Biotechnology & Life Sciences": [
+    "Biotechnology & Pharmaceuticals",
+    "Drug Retailers"
+  ],
+  "Financial Services": [
+    "Asset Management & Custody Activities",
+    "Consumer Finance",
+    "Investment Banking & Brokerage",
+    "Mortgage Finance",
+    "Security & Commodity Exchanges"
+  ],
+  "Software & Services": [
+    "Software & IT Services",
+    "Internet Media & Services",
+    "Professional & Commercial Services"
+  ],
+  "Consumer Durables & Apparel": [
+    "Apparel, Accessories & Footwear",
+    "Automobiles",
+    "Auto Parts",
+    "Household & Personal Products",
+    "Toys & Sporting Goods",
+    "Appliance Manufacturing"
+  ],
+  "Consumer Staples Distribution & Retail": [
+    "Food Retailers & Distributors",
+    "Drug Retailers",
+    "E-Commerce",
+    "Multiline and Specialty Retailers & Distributors"
+  ],
+  "Automobiles & Components": [
+    "Automobiles",
+    "Auto Parts"
+  ],
+  "Household & Personal Products": [
+    "Household & Personal Products",
+    "Non-Alcoholic Beverages"
+  ],
+  "Insurance": [
+    "Insurance"
+  ],
+  "Banks": [
+    "Commercial Banks"
+  ],
+  "Telecommunication Services": [
+    "Telecommunication Services"
+  ],
+  "Food, Beverage & Tobacco": [
+    "Alcoholic Beverages",
+    "Non-Alcoholic Beverages",
+    "Tobacco",
+    "Processed Foods",
+    "Meat, Poultry & Dairy",
+    "Food Retailers & Distributors",
+    "Restaurants"
+  ],
+  "Utilities": [
+    "Electric Utilities & Power Generators",
+    "Gas Utilities & Distributors",
+    "Water Utilities & Services"
+  ],
+  "Real Estate Management & Development": [
+    "Real Estate",
+    "Home Builders",
+    "Real Estate Services"
+  ],
+  "Transportation": [
+    "Airlines",
+    "Air Freight & Logistics",
+    "Marine Transportation",
+    "Rail Transportation",
+    "Road Transportation",
+    "Car Rental & Leasing"
+  ],
+  "Technology Hardware & Equipment": [
+    "Hardware",
+    "Electrical & Electronic Equipment",
+    "Electronic Manufacturing Services & Original Design Manufacturing",
+    "Semiconductors"
+  ],
+  "Consumer Discretionary Distribution & Retail": [
+    "Multiline and Specialty Retailers & Distributors",
+    "E-Commerce",
+    "Apparel, Accessories & Footwear",
+    "Automobiles"
+  ],
+  "Equity Real Estate Investment Trusts (REITs)": [
+    "Real Estate",
+    "Real Estate Services"
+  ],
+  "Semiconductors & Semiconductor Equipment": [
+    "Semiconductors",
+    "Hardware",
+    "Electrical & Electronic Equipment"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "company_id": "L000000032",
+  "asx_code": "ALM",
+  "company_name": "ALMA METALS LIMITED",
+  "report_year": "2025",
+  "report_type": "annual",
+  "file_name": "L000000032_ALM_FY2025_annual.pdf",
+  "sasb_industry": "Metals & Mining",
+  "AASB_S2": {
+    "coverage_score": 6.74,
+    "depth_score": 48.28,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 57.07,
+    "comparability_reporting_consistency_score": 6.9,
+    "AASB_S2_score": 26.3,
+    "item_count": 236
+  },
+  "AASB_S1": {
+    "coverage_score": 16.77,
+    "depth_score": 37.02,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 56.44,
+    "comparability_reporting_consistency_score": 1.92,
+    "AASB_S1_score": 25.9,
+    "item_count": 155
+  },
+  "SASB": {
+    "coverage_score": 12.9,
+    "depth_score": 57.81,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 61.25,
+    "comparability_reporting_consistency_score": 0.0,
+    "SASB_score": 30.1,
+    "item_count": 68
+  },
+  "GRI": {
+    "coverage_score": 14.83,
+    "depth_score": 65.71,
+    "quantification_targetability_score": 2.5,
+    "verifiability_internal_accuracy_score": 64.14,
+    "comparability_reporting_consistency_score": 0.0,
+    "GRI_score": 33.39,
+    "item_count": 132
+  },
+  "overall_score": 27.33,
+  "overall_coverage_score": 9.67,
+  "overall_depth_score": 49.28,
+  "overall_quantification_targetability_score": 0.25,
+  "overall_verifiability_internal_accuracy_score": 58.1,
+  "overall_comparability_reporting_consistency_score": 4.77,
+  "has_gri": true
+}

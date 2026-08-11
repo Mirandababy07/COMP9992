@@ -1,0 +1,52 @@
+{
+  "company_id": "L000000031",
+  "asx_code": "HHR",
+  "company_name": "HARTSHEAD RESOURCES NL",
+  "report_year": "2024",
+  "report_type": "annual",
+  "file_name": "L000000031_HHR_FY2024_annual.pdf",
+  "sasb_industry": "Oil & Gas – Exploration & Production",
+  "AASB_S2": {
+    "coverage_score": 28.74,
+    "depth_score": 41.39,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 52.62,
+    "comparability_reporting_consistency_score": 4.51,
+    "AASB_S2_score": 29.07,
+    "item_count": 236
+  },
+  "AASB_S1": {
+    "coverage_score": 35.32,
+    "depth_score": 44.5,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 54.36,
+    "comparability_reporting_consistency_score": 5.96,
+    "AASB_S1_score": 31.92,
+    "item_count": 155
+  },
+  "SASB": {
+    "coverage_score": 20.75,
+    "depth_score": 48.86,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 52.73,
+    "comparability_reporting_consistency_score": 6.82,
+    "SASB_score": 28.83,
+    "item_count": 62
+  },
+  "GRI": {
+    "coverage_score": 26.8,
+    "depth_score": 55.08,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 56.69,
+    "comparability_reporting_consistency_score": 3.39,
+    "GRI_score": 32.23,
+    "item_count": 117
+  },
+  "overall_score": 29.79,
+  "overall_coverage_score": 28.73,
+  "overall_depth_score": 43.97,
+  "overall_quantification_targetability_score": 0.0,
+  "overall_verifiability_internal_accuracy_score": 53.3,
+  "overall_comparability_reporting_consistency_score": 4.85,
+  "has_gri": true
+}

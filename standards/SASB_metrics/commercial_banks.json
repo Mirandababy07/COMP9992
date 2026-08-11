@@ -1,0 +1,292 @@
+[
+  {
+    "Metric": "(1) Number of data breache",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Percentage (%)",
+    "Code": "SASB-FN-CB-230a.1.1",
+    "Topic": "Data Security",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) percentage that are personal data breaches",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Percentage (%)",
+    "Code": "SASB-FN-CB-230a.1.2",
+    "Topic": "Data Security",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(3) number of account holders affected",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Percentage (%)",
+    "Code": "SASB-FN-CB-230a.1.3",
+    "Topic": "Data Security",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of approach to identifying and addressing data security risks",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-FN-CB-230a.2",
+    "Topic": "Data Security",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Number of loans outstanding that qualify for programmes designed to promote small business and community development 2",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Presentation currency",
+    "Code": "SASB-FN-CB-240a.1.1",
+    "Topic": "Financial Inclusion & Capacity Building",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": " (2) amount of loans outstanding that qualify for programmes designed to promote small business and community development ",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Presentation currency",
+    "Code": "SASB-FN-CB-240a.1.2",
+    "Topic": "Financial Inclusion & Capacity Building",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Number of past due and nonaccrual loans or loans subject to forbearance that qualify for programmes designed to promote small business and community development",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Presentation currency",
+    "Code": "SASB-FN-CB-240a.2.1",
+    "Topic": "Financial Inclusion & Capacity Building",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": " (2) amount of past due and nonaccrual loans or loans subject to forbearance that qualify for programmes designed to promote small business and community development",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Presentation currency",
+    "Code": "SASB-FN-CB-240a.2.2",
+    "Topic": "Financial Inclusion & Capacity Building",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of no-cost retail checking accounts provided to previously unbanked or underbanked customers",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-FN-CB-240a.3",
+    "Topic": "Financial Inclusion & Capacity Building",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Number of participants in financial literacy initiatives for unbanked, underbanked, or underserved customers 3",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number",
+    "Code": "SASB-FN-CB-240a.4",
+    "Topic": "Financial Inclusion & Capacity Building",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of approach to incorporation of environmental, social and governance (ESG) factors in credit analysis",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-FN-CB-410a.2",
+    "Topic": "Incorporation of Environmental, Social, and Governance Factors in Credit Analysis",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Absolute gross financed emissions, disaggregated by (1) Scope 1",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tons (t) CO₂-e",
+    "Code": "SASB-FN-CB-410b.1.1",
+    "Topic": "Financed Emissions",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Absolute gross financed emissions, disaggregated by  (2) Scope 2 ",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tons (t) CO₂-e",
+    "Code": "SASB-FN-CB-410b.1.2",
+    "Topic": "Financed Emissions",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Absolute gross financed emissions, disaggregated by (3) Scope 3",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Metric tons (t) CO₂-e",
+    "Code": "SASB-FN-CB-410b.1.3",
+    "Topic": "Financed Emissions",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Gross exposure for each industry by asset class",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "SASB-FN-CB-410b.2",
+    "Topic": "Financed Emissions",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Percentage of gross exposure included in the financed emissions calculation",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Percentage %",
+    "Code": "SASB-FN-CB-410b.3",
+    "Topic": "Financed Emissions",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of the methodology used to calculate financed emissions",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-FN-CB-410b.4",
+    "Topic": "Financed Emissions",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Total amount of monetary losses as a result of legal proceedings associated with fraud, insider trading, antitrust, anticompetitive behaviour, market manipulation, malpractice, or other related financial industry laws or regulations 4",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "SASB-FN-CB-510a.1",
+    "Topic": "Business Ethics",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of whistleblower policies and procedures",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-FN-CB-510a.2",
+    "Topic": "Business Ethics",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Global Systemically Important Bank (GSIB) score, by category 5",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Basis points (bps)",
+    "Code": "SASB-FN-CB-550a.1",
+    "Topic": "Systemic Risk Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Description of approach to integrate results of mandatory and voluntary stress tests into capital adequacy planning, longterm corporate strategy, and other business activities",
+    "Framework": "SASB",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "SASB-FN-CB-550a.2",
+    "Topic": "Systemic Risk Management",
+    "Type": "Sustainability Disclosure Topics & Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Number of checking and savings accounts by segment: (a) personal and (b) small business",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Presentation currency",
+    "Code": "SASB-FN-CB-000.A.1",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) value of  checking and savings accounts by segment: (a) personal and (b) small business",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Presentation currency",
+    "Code": "SASB-FN-CB-000.A.2",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Number of loans by segment: (a) personal",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Presentation currency",
+    "Code": "SASB-FN-CB-000.B.1",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Number of loans by segment:（b) small business",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Presentation currency",
+    "Code": "SASB-FN-CB-000.B.2",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(1) Number of loans by segment: (c) corporate6",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Presentation currency",
+    "Code": "SASB-FN-CB-000.B.3",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) value of loans by segment: (a) personal",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Presentation currency",
+    "Code": "SASB-FN-CB-000.B.4",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) value of loans by segment: (b) small business",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Presentation currency",
+    "Code": "SASB-FN-CB-000.B.5",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "(2) value of loans by segment: (c) corporate6",
+    "Framework": "SASB",
+    "Category": "Quantitative",
+    "Unit": "Number, Presentation currency",
+    "Code": "SASB-FN-CB-000.B.6",
+    "Topic": "",
+    "Type": "Activity Metrics",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

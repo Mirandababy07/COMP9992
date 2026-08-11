@@ -1,0 +1,12 @@
+[
+  {
+    "Metric": "Significant spills (number, volume, and material impacts, as applicable)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "metric tons; cubic meters (as applicable)",
+    "Code": "GRI-306-11.8.2",
+    "Topic": "Topic Standard disclosures",
+    "Type": "Asset integrity and critical incident management",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

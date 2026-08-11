@@ -1,0 +1,52 @@
+{
+  "company_id": "L000000007",
+  "asx_code": "AMC",
+  "company_name": "AMCOR PLC",
+  "report_year": "2025",
+  "report_type": "sustainability",
+  "file_name": "L000000007_AMC_FY2025_sustainability.pdf",
+  "sasb_industry": "Containers & Packaging",
+  "AASB_S2": {
+    "coverage_score": 41.4,
+    "depth_score": 64.02,
+    "quantification_targetability_score": 58.57,
+    "verifiability_internal_accuracy_score": 64.93,
+    "comparability_reporting_consistency_score": 16.72,
+    "AASB_S2_score": 52.77,
+    "item_count": 236
+  },
+  "AASB_S1": {
+    "coverage_score": 47.9,
+    "depth_score": 62.78,
+    "quantification_targetability_score": 20.0,
+    "verifiability_internal_accuracy_score": 62.11,
+    "comparability_reporting_consistency_score": 10.53,
+    "AASB_S1_score": 45.11,
+    "item_count": 155
+  },
+  "SASB": {
+    "coverage_score": 48.61,
+    "depth_score": 64.66,
+    "quantification_targetability_score": 46.4,
+    "verifiability_internal_accuracy_score": 72.76,
+    "comparability_reporting_consistency_score": 73.62,
+    "SASB_score": 59.92,
+    "item_count": 36
+  },
+  "GRI": {
+    "coverage_score": 0.0,
+    "depth_score": 0.0,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 0.0,
+    "comparability_reporting_consistency_score": 0.0,
+    "GRI_score": 0.0,
+    "item_count": 0
+  },
+  "overall_score": 52.31,
+  "overall_coverage_score": 43.78,
+  "overall_depth_score": 63.87,
+  "overall_quantification_targetability_score": 49.03,
+  "overall_verifiability_internal_accuracy_score": 65.54,
+  "overall_comparability_reporting_consistency_score": 24.02,
+  "has_gri": false
+}

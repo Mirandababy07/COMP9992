@@ -1,0 +1,62 @@
+[
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-13.7.1",
+    "Topic": "Water and effluents",
+    "Type": "Management of the topic",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Interactions with water as a shared resource",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-303-13.7.2",
+    "Topic": "Water and effluents",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Management of water discharge-related impacts",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-303-13.7.3",
+    "Topic": "Water and effluents",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Water withdrawal",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "cubic meters",
+    "Code": "GRI-303-13.7.4",
+    "Topic": "Water and effluents",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Water discharge",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "cubic meters",
+    "Code": "GRI-303-13.7.5",
+    "Topic": "Water and effluents",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Water consumption",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "cubic meters",
+    "Code": "GRI-303-13.7.6",
+    "Topic": "Water and effluents",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

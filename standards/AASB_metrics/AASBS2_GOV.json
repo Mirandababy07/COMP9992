@@ -1,0 +1,182 @@
+[
+  {
+    "Metric": "Governance body(s) or individual(s) responsible for oversight of climate-related risks and opportunities identified",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-GOV-01",
+    "Topic": "Climate Governance",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "How responsibilities for climate-related risks and opportunities are formalised in governance documents (e.g. terms of reference, mandates, role descriptions or policies) disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-GOV-02",
+    "Topic": "Climate Governance",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "How appropriate climate-related skills and competencies are available or developed for governance oversight disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-GOV-03",
+    "Topic": "Climate Governance",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "How the governance body or individual is informed about climate-related risks and opportunities disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-GOV-04",
+    "Topic": "Climate Governance",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "How often the governance body or individual is informed about climate-related risks and opportunities disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-GOV-05",
+    "Topic": "Climate Governance",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "How climate-related risks and opportunities are considered in oversight of strategy disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-GOV-06",
+    "Topic": "Climate Governance",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "How climate-related risks and opportunities are considered in oversight of major transactions disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-GOV-07",
+    "Topic": "Climate Governance",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "How climate-related risks and opportunities are considered in oversight of risk management processes and related policies disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-GOV-08",
+    "Topic": "Climate Governance",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Whether trade-offs associated with climate-related risks and opportunities are considered by the governance body or individual disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-GOV-09",
+    "Topic": "Climate Governance",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "How the governance body or individual oversees the setting of climate-related targets disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-GOV-10",
+    "Topic": "Climate Governance",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "How the governance body or individual monitors progress towards climate-related targets disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-GOV-11",
+    "Topic": "Climate Governance",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Whether climate-related performance metrics are included in remuneration policies disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-GOV-12",
+    "Topic": "Climate Governance",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "How climate-related performance metrics are included in remuneration policies disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-GOV-13",
+    "Topic": "Climate Governance",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Whether responsibility for climate-related risks and opportunities is delegated to a specific management-level position or committee disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-GOV-14",
+    "Topic": "Climate Governance",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "How oversight is exercised over the delegated management-level position or committee disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-GOV-15",
+    "Topic": "Climate Governance",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Whether management uses controls and procedures to support oversight of climate-related risks and opportunities disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-GOV-16",
+    "Topic": "Climate Governance",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "How management controls and procedures are integrated with other internal functions disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-GOV-17",
+    "Topic": "Climate Governance",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Integrated governance disclosures used to avoid unnecessary duplication disclosed if applicable",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-GOV-18",
+    "Topic": "Climate Governance",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

@@ -1,0 +1,852 @@
+[
+  {
+    "Metric": "Climate-related risks that could reasonably be expected to affect the entity's prospects described",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-01",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Climate-related opportunities that could reasonably be expected to affect the entity's prospects described",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-02",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Whether each identified climate-related risk is classified as a physical risk disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-03",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Whether each identified climate-related risk is classified as a transition risk disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-04",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Short-term time horizon for identified climate-related risks disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-05",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Medium-term time horizon for identified climate-related risks disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-06",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Long-term time horizon for identified climate-related risks disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-07",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Short-term time horizon for identified climate-related opportunities disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-08",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Medium-term time horizon for identified climate-related opportunities disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-09",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Long-term time horizon for identified climate-related opportunities disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-10",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Definition of short term disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-11",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Definition of medium term disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-12",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Definition of long term disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-13",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "How the definitions of short, medium and long term are linked to strategic planning horizons disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-14",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Current effects of climate-related risks on the entity's business model disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-15",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Current effects of climate-related opportunities on the entity's business model disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-16",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Anticipated effects of climate-related risks on the entity's business model disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-17",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Anticipated effects of climate-related opportunities on the entity's business model disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-18",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Current effects of climate-related risks on the entity's value chain disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-19",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Current effects of climate-related opportunities on the entity's value chain disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-20",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Anticipated effects of climate-related risks on the entity's value chain disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-21",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Anticipated effects of climate-related opportunities on the entity's value chain disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-22",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Where climate-related risks are concentrated in the business model or value chain disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-23",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Where climate-related opportunities are concentrated in the business model or value chain disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-24",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Current changes to the entity's business model disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-25",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Anticipated changes to the entity's business model disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-26",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Current changes in resource allocation to address climate-related risks and opportunities disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-27",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Anticipated changes in resource allocation to address climate-related risks and opportunities disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-28",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Current direct mitigation efforts disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-29",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Anticipated direct mitigation efforts disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-30",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Current direct adaptation efforts disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-31",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Anticipated direct adaptation efforts disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-32",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Current indirect mitigation efforts through customers or supply chains disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-33",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Anticipated indirect mitigation efforts through customers or supply chains disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-34",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Current indirect adaptation efforts through customers or supply chains disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-35",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Anticipated indirect adaptation efforts through customers or supply chains disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-36",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Whether the entity has a climate-related transition plan disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-37",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Key assumptions used in developing the climate-related transition plan disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-38",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Dependencies on which the climate-related transition plan relies disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-39",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "How the entity plans to achieve climate-related targets disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-40",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "How the entity is currently resourcing activities undertaken in response to climate-related risks and opportunities disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-41",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "How the entity plans to resource activities undertaken in response to climate-related risks and opportunities disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-42",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Quantitative progress of climate-related plans disclosed",
+    "Framework": "AASB S2",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency / entity-specific quantitative unit",
+    "Code": "AASBS2-STR-43",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Qualitative progress of climate-related plans disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-44",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Narrative current financial effects of climate-related risks disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-45",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Narrative current financial effects of climate-related opportunities disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-46",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Narrative anticipated financial effects of climate-related risks disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-47",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Narrative anticipated financial effects of climate-related opportunities disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-48",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Quantified current financial effects of climate-related risks disclosed",
+    "Framework": "AASB S2",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "AASBS2-STR-49",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Quantified current financial effects of climate-related opportunities disclosed",
+    "Framework": "AASB S2",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "AASBS2-STR-50",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Quantified anticipated financial effects of climate-related risks disclosed",
+    "Framework": "AASB S2",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "AASBS2-STR-51",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Quantified anticipated financial effects of climate-related opportunities disclosed",
+    "Framework": "AASB S2",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "AASBS2-STR-52",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Climate-related risks and opportunities for which there is significant risk of material adjustment within the next annual reporting period disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-53",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Expected changes in financial position from climate-related risks and opportunities disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-54",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Investment and disposal plans relevant to climate-related strategy disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-55",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Planned funding sources for climate-related strategy disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-56",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Expected changes in financial performance from climate-related risks and opportunities disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-57",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Expected changes in cash flows from climate-related risks and opportunities disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-58",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Reason why quantitative climate-related financial effects are not provided disclosed if applicable",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-59",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Affected financial statement line items, totals or subtotals disclosed if applicable",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-60",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Combined financial effects of climate-related risks and opportunities disclosed if applicable",
+    "Framework": "AASB S2",
+    "Category": "Quantitative",
+    "Unit": "Presentation currency",
+    "Code": "AASBS2-STR-61",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Climate resilience assessment disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-62",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Implications of climate resilience assessment for strategy and business model disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-63",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Significant uncertainties considered in climate resilience assessment disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-64",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Capacity to adjust or adapt strategy and business model to climate change disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-65",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Availability and flexibility of existing financial resources to respond to climate-related effects disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-66",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Ability to redeploy, repurpose, upgrade or decommission existing assets disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-67",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Effect of current and planned investments in mitigation, adaptation and climate resilience opportunities disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-68",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Climate-related scenario analysis disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-69",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "How and when climate-related scenario analysis was carried out disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-70",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Climate-related scenarios used disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-71",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Sources of climate-related scenarios disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-72",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Whether a diverse range of climate-related scenarios was used disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-73",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Whether transition-risk scenarios were used disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-74",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Whether physical-risk scenarios were used disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-75",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Whether a climate-related scenario aligned with the latest international agreement on climate change was used disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-76",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Why the chosen climate-related scenarios are relevant disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-77",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Time horizons used in climate-related scenario analysis disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-78",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Scope of operations used in climate-related scenario analysis disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-79",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Climate-related policy assumptions used in scenario analysis disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-80",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Macroeconomic assumptions used in scenario analysis disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-81",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "National or regional assumptions used in scenario analysis disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-82",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Energy usage and mix assumptions used in scenario analysis disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-83",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Technology assumptions used in scenario analysis disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-84",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  },
+  {
+    "Metric": "Reporting period in which climate-related scenario analysis was carried out disclosed",
+    "Framework": "AASB S2",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "AASBS2-STR-85",
+    "Topic": "Climate Strategy",
+    "Type": "Climate-related Disclosures",
+    "ApplicabilityType": "mandatory"
+  }
+]

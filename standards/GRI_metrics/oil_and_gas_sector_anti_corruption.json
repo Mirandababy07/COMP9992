@@ -1,0 +1,62 @@
+[
+  {
+    "Metric": "Management of material topics",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-3-11.20.1",
+    "Topic": "Anti-corruption",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Operations assessed for risks related to corruption (number/percentage assessed and key risks)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count; % (as applicable)",
+    "Code": "GRI-205-11.20.2",
+    "Topic": "Anti-corruption",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Communication and training about anti-corruption policies and procedures (coverage and training provided)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-205-11.20.3",
+    "Topic": "Anti-corruption",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Confirmed incidents of corruption and actions taken (number of incidents and actions taken)",
+    "Framework": "GRI",
+    "Category": "Quantitative",
+    "Unit": "count; % (as applicable)",
+    "Code": "GRI-205-11.20.4",
+    "Topic": "Anti-corruption",
+    "Type": "Topic Standard disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Contract transparency (describe approach, publication status, reasons, and actions)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-11-11.20.5",
+    "Topic": "Anti-corruption",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  },
+  {
+    "Metric": "Beneficial ownership (list beneficial owners and explain identification approach)",
+    "Framework": "GRI",
+    "Category": "Discussion and Analysis",
+    "Unit": "n/a",
+    "Code": "GRI-11-11.20.6",
+    "Topic": "Anti-corruption",
+    "Type": "Additional sector disclosure",
+    "ApplicabilityType": "non_mandatory"
+  }
+]

@@ -1,0 +1,52 @@
+{
+  "company_id": "L000000067",
+  "asx_code": "MQG",
+  "company_name": "MACQUARIE GROUP LIMITED",
+  "report_year": "2025",
+  "report_type": "annual",
+  "file_name": "L000000067_MQG_FY2025_annual.pdf",
+  "sasb_industry": "Asset Management & Custody Activities",
+  "AASB_S2": {
+    "coverage_score": 42.72,
+    "depth_score": 74.58,
+    "quantification_targetability_score": 37.04,
+    "verifiability_internal_accuracy_score": 66.91,
+    "comparability_reporting_consistency_score": 20.08,
+    "AASB_S2_score": 51.74,
+    "item_count": 236
+  },
+  "AASB_S1": {
+    "coverage_score": 39.87,
+    "depth_score": 66.88,
+    "quantification_targetability_score": 16.67,
+    "verifiability_internal_accuracy_score": 63.59,
+    "comparability_reporting_consistency_score": 7.26,
+    "AASB_S1_score": 43.3,
+    "item_count": 155
+  },
+  "SASB": {
+    "coverage_score": 28.0,
+    "depth_score": 76.79,
+    "quantification_targetability_score": 1.67,
+    "verifiability_internal_accuracy_score": 59.29,
+    "comparability_reporting_consistency_score": 28.57,
+    "SASB_score": 40.37,
+    "item_count": 25
+  },
+  "GRI": {
+    "coverage_score": 0.0,
+    "depth_score": 0.0,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 0.0,
+    "comparability_reporting_consistency_score": 0.0,
+    "GRI_score": 0.0,
+    "item_count": 0
+  },
+  "overall_score": 48.35,
+  "overall_coverage_score": 39.94,
+  "overall_depth_score": 73.37,
+  "overall_quantification_targetability_score": 27.66,
+  "overall_verifiability_internal_accuracy_score": 65.1,
+  "overall_comparability_reporting_consistency_score": 18.79,
+  "has_gri": false
+}

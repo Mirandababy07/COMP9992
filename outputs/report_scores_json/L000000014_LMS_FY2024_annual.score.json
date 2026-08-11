@@ -1,0 +1,52 @@
+{
+  "company_id": "L000000014",
+  "asx_code": "LMS",
+  "company_name": "LITCHFIELD MINERALS LIMITED",
+  "report_year": "2024",
+  "report_type": "annual",
+  "file_name": "L000000014_LMS_FY2024_annual.pdf",
+  "sasb_industry": "Metals & Mining",
+  "AASB_S2": {
+    "coverage_score": 5.69,
+    "depth_score": 54.35,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 54.13,
+    "comparability_reporting_consistency_score": 0.0,
+    "AASB_S2_score": 25.82,
+    "item_count": 236
+  },
+  "AASB_S1": {
+    "coverage_score": 12.67,
+    "depth_score": 31.58,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 53.16,
+    "comparability_reporting_consistency_score": 0.0,
+    "AASB_S1_score": 22.77,
+    "item_count": 155
+  },
+  "SASB": {
+    "coverage_score": 6.73,
+    "depth_score": 67.86,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 52.86,
+    "comparability_reporting_consistency_score": 0.0,
+    "SASB_score": 28.47,
+    "item_count": 68
+  },
+  "GRI": {
+    "coverage_score": 12.26,
+    "depth_score": 56.73,
+    "quantification_targetability_score": 13.33,
+    "verifiability_internal_accuracy_score": 56.54,
+    "comparability_reporting_consistency_score": 3.85,
+    "GRI_score": 31.6,
+    "item_count": 132
+  },
+  "overall_score": 26.21,
+  "overall_coverage_score": 7.5,
+  "overall_depth_score": 52.52,
+  "overall_quantification_targetability_score": 1.33,
+  "overall_verifiability_internal_accuracy_score": 54.1,
+  "overall_comparability_reporting_consistency_score": 0.38,
+  "has_gri": true
+}

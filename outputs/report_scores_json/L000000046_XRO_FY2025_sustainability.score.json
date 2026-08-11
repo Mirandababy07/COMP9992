@@ -1,0 +1,52 @@
+{
+  "company_id": "L000000046",
+  "asx_code": "XRO",
+  "company_name": "XERO LIMITED",
+  "report_year": "2025",
+  "report_type": "sustainability",
+  "file_name": "L000000046_XRO_FY2025_sustainability.pdf",
+  "sasb_industry": "Software & IT Services",
+  "AASB_S2": {
+    "coverage_score": 42.36,
+    "depth_score": 64.27,
+    "quantification_targetability_score": 10.91,
+    "verifiability_internal_accuracy_score": 67.03,
+    "comparability_reporting_consistency_score": 11.3,
+    "AASB_S2_score": 43.51,
+    "item_count": 236
+  },
+  "AASB_S1": {
+    "coverage_score": 45.0,
+    "depth_score": 60.0,
+    "quantification_targetability_score": 6.67,
+    "verifiability_internal_accuracy_score": 64.41,
+    "comparability_reporting_consistency_score": 7.78,
+    "AASB_S1_score": 41.46,
+    "item_count": 155
+  },
+  "SASB": {
+    "coverage_score": 27.78,
+    "depth_score": 53.75,
+    "quantification_targetability_score": 28.75,
+    "verifiability_internal_accuracy_score": 65.25,
+    "comparability_reporting_consistency_score": 25.0,
+    "SASB_score": 42.26,
+    "item_count": 36
+  },
+  "GRI": {
+    "coverage_score": 0.0,
+    "depth_score": 0.0,
+    "quantification_targetability_score": 0.0,
+    "verifiability_internal_accuracy_score": 0.0,
+    "comparability_reporting_consistency_score": 0.0,
+    "GRI_score": 0.0,
+    "item_count": 0
+  },
+  "overall_score": 42.91,
+  "overall_coverage_score": 40.7,
+  "overall_depth_score": 61.84,
+  "overall_quantification_targetability_score": 12.74,
+  "overall_verifiability_internal_accuracy_score": 66.24,
+  "overall_comparability_reporting_consistency_score": 12.65,
+  "has_gri": false
+}
